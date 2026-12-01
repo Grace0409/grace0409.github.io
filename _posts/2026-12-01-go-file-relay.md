@@ -8,7 +8,7 @@ tags: [golang, backend, file-upload, web-security, render]
 
 파일을 업로드하면 다른 사람에게 전달할 수 있는 링크가 만들어지는 서비스는 내부적으로 어떻게 동작할까요? Go를 익히면서 웹 백엔드와 파일 업로드 보안을 직접 다뤄 보고 싶어 간단한 파일 공유 서비스 **File Relay**를 만들었습니다. 파일을 올리면 24시간 동안 쓸 수 있는 공유 링크가 나옵니다.
 
-웹 브라우저뿐 아니라 터미널에서도 파일을 주고받을 수 있도록 구성했고, Render 무료 서버에 배포한 뒤 실제 파일을 업로드하고 다운로드해 원본과 비교했습니다. :)
+웹 브라우저뿐 아니라 터미널에서도 파일을 주고받을 수 있도록 구성했고, Render 무료 서버에 배포한 뒤 실제 파일을 업로드하고 다운로드해 원본과 비교했습니다 :)
 
 - [File Relay 서비스 체험](https://grace0409-file-relay.onrender.com/)
 - [GitHub 전체 소스코드](https://github.com/Grace0409/grace0409.github.io/tree/main/go-file-share)
