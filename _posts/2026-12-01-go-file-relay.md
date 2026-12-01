@@ -13,7 +13,9 @@ tags: [golang, backend, file-upload, web-security, render]
 - [File Relay 서비스 체험](https://grace0409-file-relay.onrender.com/)
 - [GitHub 전체 소스코드](https://github.com/Grace0409/grace0409.github.io/tree/main/go-file-share)
 
-![실제 배포된 File Relay 웹 UI](/assets/img/go-file-relay/site.png)
+본문의 캡처 화면은 누르면 원본 크기로 볼 수 있습니다.
+
+[![실제 배포된 File Relay 웹 UI](/assets/img/go-file-relay/site.png)](/assets/img/go-file-relay/site.png)
 
 *실제 서비스 화면. 업로드 토큰과 파일을 입력하면 공유 링크가 생성됩니다.*
 
@@ -140,7 +142,7 @@ Docker를 사용해 Go 실행 파일을 빌드하고, 실행 컨테이너에서�
 
 최초 배포 과정에서 Render가 8080 포트를 감지한 뒤 네트워크 설정을 갱신하면서 서버를 재시작했습니다. 서버가 실행됐다는 로그만 확인하지 않고, 최종 배포 상태가 Live로 표시되는 것과 외부 브라우저에서 실제 웹페이지가 열리는 것까지 확인했습니다.
 
-![Render 배포 성공 화면](/assets/img/go-file-relay/deploy.png)
+[![Render 배포 성공 화면](/assets/img/go-file-relay/deploy.png)](/assets/img/go-file-relay/deploy.png)
 
 *Render 최초 배포 성공 화면.*
 
@@ -161,7 +163,7 @@ $result = curl.exe -fsS -H "Authorization: Bearer $token" -F "file=@test.txt" "h
 $result
 ```
 
-![PowerShell curl 업로드 결과](/assets/img/go-file-relay/upload.png)
+[![PowerShell curl 업로드 결과](/assets/img/go-file-relay/upload.png)](/assets/img/go-file-relay/upload.png)
 
 *test.txt 업로드 후 파일명, 17바이트 크기, 공유 URL과 만료 시간이 반환됐습니다.*
 
@@ -174,7 +176,7 @@ curl.exe -fL $result.share_url -o downloaded.txt
 Get-Content downloaded.txt
 ```
 
-![PowerShell curl 다운로드 결과](/assets/img/go-file-relay/download.png)
+[![PowerShell curl 다운로드 결과](/assets/img/go-file-relay/download.png)](/assets/img/go-file-relay/download.png)
 
 *17바이트를 수신했고, 원래 파일에 입력한 File Relay Test가 출력됐습니다.*
 
@@ -187,7 +189,7 @@ Get-Content downloaded.txt
 Remove-Variable token,secret
 ```
 
-![SHA-256 해시 비교 결과](/assets/img/go-file-relay/hash.png)
+[![SHA-256 해시 비교 결과](/assets/img/go-file-relay/hash.png)](/assets/img/go-file-relay/hash.png)
 
 *비교 결과 True. 이번 테스트 파일이 전송 전후 동일함을 확인했습니다.*
 
