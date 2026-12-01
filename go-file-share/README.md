@@ -44,6 +44,6 @@ Health check: `/health`. 단일 인스턴스 사용. 배포 완료 후 외부 �
 - 파일과 JSON 메타데이터를 임시 디렉터리에 저장 후 이름 변경. SQLite 대신 단순한 영속 JSON 사용.
 - MIME/마커 검증은 악성코드 탐지나 완전한 파일 구문 검증이 아니다. PDF 등은 악성 내용을 담을 수 있으므로 신뢰할 수 있는 테스트 파일만 사용한다.
 - 운영 환경의 IP별 rate limit, 다운로드 대역폭 제한, 악성코드 검사, 사용자별 권한 및 모니터링은 추가 과제다.
-- 외부 배포와 실제 브라우저 업로드 검증은 아직 진행되지 않았다.
+- 2026-12-01에 Render 배포 환경에서 웹 UI 업로드와 다운로드, curl 업로드와 다운로드(TXT 파일의 SHA-256 일치)를 확인했다.
 
 참고: https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html
