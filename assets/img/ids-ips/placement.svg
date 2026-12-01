@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560" viewBox="0 0 600 560" role="img" aria-labelledby="t d">
+  <title id="t">IDS와 IPS의 배치 위치</title>
+  <desc id="d">IDS는 스위치에서 복사본을 받아 분석해 경보와 기록을 남깁니다. IPS는 방화벽과 스위치 사이의 통신 경로에 놓여 통과, 차단, 연결 종료를 결정합니다.</desc>
+  <style>
+    text { font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 23px; fill: #ffffff; text-anchor: middle; }
+    .head { font-weight: 800; font-size: 25px; text-anchor: start; }
+    .note { fill: #b4a9bb; font-size: 22px; }
+    .on { fill: #0b0a0e; font-weight: 800; }
+    .box { fill: #1e1a24; stroke: #6b6272; stroke-width: 1.5; }
+    .hot { fill: #ff2e88; }
+    .wire { stroke: #b4a9bb; stroke-width: 3; fill: none; }
+    .copy { stroke: #ff2e88; stroke-width: 3; stroke-dasharray: 8 6; fill: none; }
+  </style>
+  <rect width="600" height="560" fill="#07060a"/>
+
+  <!-- IDS -->
+  <rect x="16" y="22" width="6" height="26" class="hot"/>
+  <text x="34" y="43" class="head">IDS: 복사본을 받아 분석</text>
+
+  <path class="wire" d="M120 105H168 M276 105H324 M432 105H480"/>
+  <rect class="box" x="12" y="78" width="108" height="54"/>
+  <rect class="box" x="168" y="78" width="108" height="54"/>
+  <rect class="box" x="324" y="78" width="108" height="54"/>
+  <rect class="box" x="480" y="78" width="108" height="54"/>
+  <text x="66" y="113">인터넷</text>
+  <text x="222" y="113">방화벽</text>
+  <text x="378" y="113">스위치</text>
+  <text x="534" y="113">내부망</text>
+
+  <path class="copy" d="M378 132V194"/>
+  <path d="M368 192L378 208L388 192Z" class="hot"/>
+  <text x="430" y="177" class="note">복사본</text>
+  <rect class="hot" x="300" y="208" width="156" height="54"/>
+  <text x="378" y="243" class="on">IDS 센서</text>
+  <text x="378" y="298" class="note">경보와 기록</text>
+
+  <path d="M16 328H584" stroke="#2c2733" stroke-width="2"/>
+
+  <!-- IPS -->
+  <rect x="16" y="352" width="6" height="26" class="hot"/>
+  <text x="34" y="373" class="head">IPS: 통신 길목에서 검사</text>
+
+  <path class="wire" d="M108 435H132 M228 435H252 M348 435H372 M468 435H492"/>
+  <rect class="box" x="12" y="408" width="96" height="54"/>
+  <rect class="box" x="132" y="408" width="96" height="54"/>
+  <rect class="hot" x="252" y="408" width="96" height="54"/>
+  <rect class="box" x="372" y="408" width="96" height="54"/>
+  <rect class="box" x="492" y="408" width="96" height="54"/>
+  <text x="60" y="443">인터넷</text>
+  <text x="180" y="443">방화벽</text>
+  <text x="300" y="443" class="on">IPS</text>
+  <text x="420" y="443">스위치</text>
+  <text x="540" y="443">내부망</text>
+
+  <text x="300" y="507" class="note">통과, 차단, 연결 종료</text>
+</svg>
