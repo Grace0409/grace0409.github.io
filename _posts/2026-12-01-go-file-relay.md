@@ -121,6 +121,37 @@ case ".pdf":
 
 File Relay는 경로 구분자 등이 포함된 비정상 파일명을 거부하고, 실제 저장 경로를 서버가 생성한 랜덤 ID로 결정합니다. 파일 이름을 정제하는 것뿐 아니라 애초에 사용자 입력이 저장 위치를 결정하지 않도록 분리했습니다.
 
+파일 이름 검사는 다음 조건으로 시작합니다.
+
+```go
+if name == "" || len(name) > 180 ||
+    strings.ContainsAny(name, "/\\:") ||
+    strings.HasPrefix(name, ".") ||
+    strings.Contains(name, "..") ||
+    !utf8.ValidString(name) {
+    return false
+}
+for _, r := range name {
+    if unicode.IsControl(r) {
+        return false
+    }
+}
+```
+
+빈 이름과 180바이트를 넘는 이름, 슬래시, 역슬래시, 콜론이 들어간 이름, 점으로 시작하거나 `..`을 포함한 이름, 제어 문자가 섞인 이름을 거부합니다. Go의 `part.FileName()`은 경로를 떼고 마지막 이름만 돌려주기 때문에, 여기서는 `Content-Disposition` 헤더를 직접 해석해 원래 값을 검사합니다. 그래서 `../note.txt` 같은 요청은 이름을 고쳐서 받지 않고 거부합니다.
+
+다운로드할 때는 URL의 ID가 32자리 16진수인지 먼저 확인합니다.
+
+```go
+var idPattern = regexp.MustCompile(`^[a-f0-9]{32}$`)
+
+id := r.PathValue("id")
+if !idPattern.MatchString(id) {
+    http.NotFound(w, r)
+    return
+}
+```
+
 그 외에도 다음과 같은 보안 처리를 적용했습니다.
 
 | 위험 요소 | 적용한 방어 방법 |
