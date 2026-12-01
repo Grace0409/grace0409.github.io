@@ -1,6 +1,6 @@
 ---
 title: "퍼징의 종류와 AFL++, libFuzzer, Jackalope 비교"
-description: 퍼징의 뜻과 종류를 쉬운 말로 정리하고 여러 퍼저의 차이를 비교한 뒤, libFuzzer로 심어 둔 메모리 버그를 찾고 고쳐 봤습니다.
+description: 퍼징의 뜻과 종류를 쉬운 말로 정리하고 여러 퍼저의 차이를 비교한 뒤, libFuzzer와 AFL++로 심어 둔 메모리 버그를 찾아봤습니다.
 date: 2026-12-01 16:00:00 +0900
 category: tech-docs
 tags: [fuzzing, aflplusplus, libfuzzer, jackalope]
@@ -8,7 +8,7 @@ tags: [fuzzing, aflplusplus, libfuzzer, jackalope]
 
 프로그램의 버그를 사람이 하나씩 찾으려면 시간이 오래 걸립니다. 이상한 입력을 자동으로 계속 넣어 보면서 프로그램이 죽는 순간을 잡아내는 방법이 퍼징이고, 그 일을 해 주는 도구를 퍼저(fuzzer)라고 부릅니다.
 
-이 글에서는 퍼징의 뜻과 종류를 정리하고 퍼저 여러 개의 차이를 비교합니다. AFL++, libFuzzer, Jackalope 세 개를 자세히 보고, 마지막에는 libFuzzer를 직접 돌린 기록을 담았습니다.
+이 글에서는 퍼징의 뜻과 종류를 정리하고 퍼저 여러 개의 차이를 비교합니다. AFL++, libFuzzer, Jackalope 세 개를 자세히 보고, 뒷부분에는 같은 예제를 libFuzzer와 AFL++로 직접 돌린 기록을 담았습니다.
 
 ## 먼저 알아 둘 용어
 
@@ -237,7 +237,7 @@ extern "C" int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size) {
 
 ### 실행 결과
 
-환경은 WSL(Windows에서 Linux를 돌리는 기능)의 Ubuntu 24.04와 clang 18.1.3입니다. 시드 없이 시작했고, 결과를 다시 확인할 수 있게 난수 시드 값을 고정했습니다. 여기서 `-seed`는 무작위 선택의 시작값이며 앞에서 말한 시드 입력과는 다릅니다.
+환경은 WSL(Windows에서 Linux를 돌리는 기능)의 Ubuntu 24.04와 clang 18.1.3입니다. 시드 없이 시작했고, 결과를 다시 확인할 수 있게 난수 시드 값을 고정했습니다. 여기서 `-seed`는 무작위 선택의 시작값이며 앞에서 말한 시드 입력과는 다릅니다. 아래 빌드 명령에는 최적화 옵션(`-O1`, `-O2` 등)이 없는데, 그 이유는 AFL++ 실습에서 설명합니다.
 
 ```bash
 clang++ -g -fsanitize=address,fuzzer fuzz_me.cc -o fuzz_me
@@ -314,6 +314,89 @@ clang++ -g -fsanitize=address,fuzzer fuzz_me_fixed.cc -o fixed
 ```
 
 크래시 입력은 오류 없이 실행됐습니다. 이어서 빈 코퍼스에서 다시 1,000만 번을 돌렸는데 10초가 걸렸고 새 크래시는 나오지 않았습니다. 퍼징에서 크래시가 없다는 결과는 버그가 없다는 증명이 아니라, 이 조건에서 찾지 못했다는 뜻으로 받아들여야 합니다.
+
+## AFL++ 실습
+
+### 같은 함수로 빌드
+
+libFuzzer에서 쓴 `fuzz_me.cc`를 고치지 않고 AFL++로도 돌렸습니다. AFL++ 컴파일러에 `-fsanitize=fuzzer`를 주면 `LLVMFuzzerTestOneInput` 함수를 대신 호출해 주는 연결 코드(드라이버)가 붙습니다. 입력은 드라이버가 함수에 바로 넘기므로 `@@`는 필요 없습니다.
+
+환경은 WSL의 Ubuntu 24.04이고, Ubuntu 저장소의 AFL++ 4.09c와 clang 17을 썼습니다. README에 적힌 릴리스(5.03c)보다 오래된 버전입니다. 관리자 권한 없이 패키지를 홈 폴더에 풀어 실행했고, ASan 실행 라이브러리가 든 `libclang-rt-17-dev` 패키지도 함께 받았습니다.
+
+비교를 위해 기본 설정 빌드와 최적화를 끈 빌드를 하나씩 만들었습니다. 최적화는 컴파일러가 실행 파일을 더 빠르게 만들려고 코드를 정리하는 일입니다.
+
+```bash
+export AFL_USE_ASAN=1
+afl-clang-fast++ -g -fsanitize=fuzzer fuzz_me.cc -o fuzz_o3
+AFL_DONT_OPTIMIZE=1 afl-clang-fast++ -g -fsanitize=fuzzer fuzz_me.cc -o fuzz_o0
+
+mkdir seeds
+printf 'a' > seeds/seed
+
+export AFL_SKIP_CPUFREQ=1
+export AFL_I_DONT_CARE_ABOUT_MISSING_CRASHES=1
+export AFL_BENCH_UNTIL_CRASH=1
+afl-fuzz -i seeds -o out_o3 -s 1 -V 60 -- ./fuzz_o3
+```
+
+AFL++는 시작할 때 시드 파일이 필요해서 `a` 한 글자를 넣었습니다. `-s`는 난수 시작값, `-V`는 최대 실행 시간(초)입니다. `AFL_BENCH_UNTIL_CRASH`는 첫 크래시에서 멈추게 합니다. `AFL_I_DONT_CARE_ABOUT_MISSING_CRASHES`는 WSL처럼 크래시 정보를 다른 프로그램으로 넘기는 환경에서 AFL++의 시작 전 점검을 건너뛰는 설정입니다. 크래시를 놓칠 수 있으므로 실제 점검에서는 AFL++의 안내에 따라 시스템 설정을 맞추는 편이 좋습니다.
+
+### 크래시가 나오지 않은 이유
+
+기본 설정 빌드는 60초 동안 7,397,263번 실행했는데 크래시가 하나도 없었습니다. 코퍼스는 처음의 1개에서 늘지 않았습니다. `FUZ`가 담긴 파일을 직접 넣어도 `Execution successful`이 출력됐습니다.
+
+원인은 최적화였습니다. AFL++ 컴파일러는 따로 끄지 않으면 `-O3`를 적용합니다. 예제의 `LLVMFuzzerTestOneInput`은 `FuzzMe`의 반환값을 쓰지 않으므로, 컴파일러가 필요 없는 계산으로 보고 지운 것으로 판단했습니다. `nm` 명령으로 확인하니 최적화를 끈 실행 파일에만 `FuzzMe`가 남아 있었습니다. 읽는 코드가 사라지면 ASan이 잡을 오류도 없습니다.
+
+libFuzzer에서도 같은 일이 생기는지 확인했습니다.
+
+| 빌드 | 확인 방법 | 결과 |
+|---|---|---|
+| AFL++ 기본 설정(`-O3`) | 60초 퍼징 | 크래시 없음 |
+| AFL++ 최적화 끔 | 퍼징 | 크래시 발견 |
+| libFuzzer `-O1` | `FUZ` 파일 실행 | 정상 종료 |
+| libFuzzer `-O2` | 2,000,000번 퍼징 | 크래시 없음 |
+| libFuzzer 최적화 옵션 없음 | 퍼징 | 크래시 발견 |
+
+도구의 차이가 아니라 빌드 옵션의 차이였습니다. LLVM 문서의 예시 빌드 명령에는 `-O1`이 들어 있어서, 이런 작은 예제를 그대로 따라 하면 버그를 못 볼 수 있습니다.
+
+### 최적화를 끈 결과
+
+```bash
+afl-fuzz -i seeds -o out_o0 -s 1 -V 90 -- ./fuzz_o0
+```
+
+난수 시작값 1부터 5까지 모두 1초 안에 크래시가 나왔고, 크래시 입력은 `FUZ`였습니다. 값마다 두 번씩 돌렸을 때 실행 횟수도 같았습니다. 앞에서 구한 libFuzzer 결과와 나란히 놓으면 다음과 같습니다.
+
+| 시드 값 | libFuzzer | AFL++ |
+|---|---|---|
+| 1 | 143,459 | 46,467 |
+| 2 | 12,678 | 17,376 |
+| 3 | 29,102 | 31,500 |
+| 4 | 38,560 | 19,067 |
+| 5 | 21,601 | 8,623 |
+
+숫자는 크래시를 찾기까지의 실행 횟수입니다. 컴파일러 버전, 시작 입력, 난수를 쓰는 방식이 서로 다르고 예제도 아주 작아서, 어느 도구가 빠른지 판단하는 근거로 쓸 수는 없습니다.
+
+크래시 파일은 `out_o0/default/crashes/`에 저장됩니다. 시드 값 1의 파일 이름은 다음과 같았습니다.
+
+```text
+id:000000,sig:06,src:000004,time:630,execs:46467,op:havoc,rep:1
+```
+
+`time`은 발견까지 걸린 시간(밀리초), `execs`는 실행 횟수, `op:havoc`은 여러 변이를 무작위로 섞는 단계에서 나왔다는 뜻입니다. 이 파일을 실행 인자로 넣어 재현했습니다.
+
+```bash
+./fuzz_o0 out_o0/default/crashes/id:000000*
+```
+
+```text
+==2081==ERROR: AddressSanitizer: use-after-poison on address 0x738de5771803 ...
+READ of size 1 at 0x738de5771803 thread T0
+```
+
+libFuzzer에서는 `heap-buffer-overflow`였는데 여기서는 `use-after-poison`으로 나옵니다. AFL++ 드라이버는 입력을 더 큰 버퍼에 담고, 남는 영역을 ASan에 접근 금지 구역으로 표시합니다. 입력 바로 뒤를 읽는 같은 버그가 다른 이름으로 보고된 것입니다.
+
+이번 실습에서 얻은 점검 순서가 있습니다. 크래시가 나오지 않으면 퍼저를 바꾸기 전에 시험하려던 코드가 실행 파일에 남아 있는지, 코퍼스가 늘고 있는지부터 확인합니다.
 
 ## 대규모 운영 도구
 
