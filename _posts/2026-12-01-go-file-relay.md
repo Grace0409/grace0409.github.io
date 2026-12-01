@@ -11,7 +11,7 @@ tags: [golang, backend, file-upload, web-security, render]
 - 실제 서비스: [File Relay](https://grace0409-file-relay.onrender.com/)
 - 전체 코드: [GitHub 프로젝트 폴더](https://github.com/Grace0409/grace0409.github.io/tree/main/go-file-share)
 - 최초 배포: 2026년 12월 1일, Render Free (Singapore)
-- 외부 브라우저에서 메인 페이지 접속 확인 완료. 이후 사용자 확인을 통해 웹 UI의 파일 업로드 및 공유 링크 다운로드를 확인했습니다.
+- 외부 브라우저 접속 및 웹 UI 업로드·다운로드 확인. Windows PowerShell에서 curl.exe를 이용한 외부 서버 업로드·다운로드와 SHA-256 해시 비교도 완료했습니다.
 
 ## 1. 프로젝트 구조
 
@@ -134,14 +134,41 @@ GitHub Pages는 정적 사이트이므로 Go 서버는 별도의 Render 웹 서�
 | 외부 연결 | HTTPS |
 | 유료 디스크 및 DB | 사용하지 않음 |
 
-최초 배포에서 Go 컴파일, Docker 이미지 업로드, 서버 실행을 확인했습니다. Render가 8080 포트를 감지한 뒤 네트워크 설정을 갱신했고, 최종 배포 상태가 live로 바뀌었습니다. 2026년 12월 1일 브라우저에서 실제 서비스의 파일 선택, 업로드 토큰 입력, 공유 링크 생성 버튼이 표시되는 것을 확인했습니다. 이후 사용자가 실제 웹 UI에서 업로드 토큰을 입력하고 파일 업로드와 공유 링크 다운로드를 확인했다고 보고했습니다. 외부 curl 왕복 테스트 및 HTTP 응답 원문, 다운로드 파일의 해시 비교는 별도로 확보하지 않았으므로, 아래 결과는 확인 범위를 구분해 기록합니다.
+최초 배포에서 Go 컴파일, Docker 이미지 업로드, 서버 실행을 확인했습니다. Render가 8080 포트를 감지한 뒤 네트워크 설정을 갱신했고, 최종 배포 상태가 live로 바뀌었습니다. 2026년 12월 1일 브라우저에서 실제 서비스의 파일 선택, 업로드 토큰 입력, 공유 링크 생성 버튼이 표시되는 것을 확인했습니다. 이후 사용자가 실제 웹 UI에서 업로드 토큰을 입력하고 파일 업로드와 공유 링크 다운로드를 확인했다고 보고했습니다. 이후 Windows PowerShell에서 curl.exe로 실제 HTTPS 서버에 업로드하고 반환된 공유 URL을 통해 다운로드했습니다. 사용자 실행 화면을 근거로 결과를 기록합니다. HTTP 상태 코드 원문은 별도로 출력하지 않았습니다.
 
 | 외부 환경 확인 항목 | 확인 결과 |
 |---|---|
 | Render 배포 상태 | Live (배포 기록 확인) |
 | HTTPS 메인 페이지 | 정상 표시 (사용자 화면 확인) |
 | 웹 UI 업로드 및 공유 링크 다운로드 | 사용자 확인 |
-| 외부 curl 왕복 및 파일 해시 비교 | 미검증 |
+| 외부 curl 파일 업로드 및 공유 링크 발급 | 성공 (17 bytes) |
+| 외부 curl 다운로드 | 성공 (17 bytes) |
+| 원본과 다운로드 파일의 SHA-256 해시 비교 | True |
+
+### 외부 curl 왕복 실험 (2026-12-01)
+
+Windows PowerShell에서 다음 명령을 순서대로 실행했습니다. 토큰은 입력 시 화면에 표시되지 않도록 아래 재현 명령에서는 SecureString을 사용합니다.
+
+```powershell
+"File Relay Test" | Set-Content test.txt
+$secret = Read-Host "Upload Token" -AsSecureString
+$token = [System.Net.NetworkCredential]::new('', $secret).Password
+$result = curl.exe -fsS -H "Authorization: Bearer $token" -F "file=@test.txt" "https://grace0409-file-relay.onrender.com/api/upload" | ConvertFrom-Json
+$result
+curl.exe -fL $result.share_url -o downloaded.txt
+Get-Content downloaded.txt
+(Get-FileHash test.txt).Hash -eq (Get-FileHash downloaded.txt).Hash
+Remove-Variable token,secret
+```
+
+실제 실행 결과에서 파일명은 `test.txt`, 크기는 `17` bytes, 만료 시각은 `2026-12-02T09:42:28.62329291Z`(UTC)였습니다. 반환된 공유 링크를 사용한 다운로드에서 17 bytes를 수신했으며, 파일 내용과 해시 비교 결과는 다음과 같습니다.
+
+```text
+File Relay Test
+True
+```
+
+해시가 일치해 이번 테스트 파일이 전송 전후 동일함을 확인했습니다. 이것은 해당 파일의 무결성 검증 결과이며 모든 파일 유형이나 보안 공격에 대한 검증을 의미하지 않습니다. 업로드 토큰과 실제 공유 ID는 공개 기록에서 제외했습니다.
 
 평가자가 직접 업로드 기능을 시험하려면 업로드 토큰을 비공개로 전달해야 합니다.
 
