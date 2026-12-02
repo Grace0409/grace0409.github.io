@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800;1,900&family=Black+Han+Sans&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  {%- assign page_css = "home,post,category,archive,about" | split: "," -%}
+  {%- assign page_css = "home,post,category,archive,about,feed" | split: "," -%}
   {%- if page_css contains page.layout %}
   <link rel="stylesheet" href="{{ '/assets/css/' | append: page.layout | append: '.css' | relative_url }}">
   {%- endif %}

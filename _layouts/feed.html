@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- comment -%} _data/security_feed.yml을 달마다 묶어 최신순으로 보여 준다. 달 머리는 아카이브와 같다. {%- endcomment -%}
+{%- assign items = site.data.security_feed | sort: "date" | reverse -%}
+{%- assign months = items | group_by_exp: "p", "p.date | date: '%Y-%m'" -%}
+{%- assign max = 1 -%}
+{%- for g in months %}{% if g.items.size > max %}{% assign max = g.items.size %}{% endif %}{% endfor -%}
+<header class="phero">
+  <div class="k">X ISSUE LOG</div>
+  <h1>Security Feed</h1>
+  <p>{{ page.description }} 지금까지 {{ items.size }}개를 모았습니다.</p>
+  <nav class="jump" aria-label="달로 건너뛰기">
+    {%- for g in months %}
+    <a href="#m{{ g.name }}"><b>{{ g.name | replace: '-', '.' }}<small>{{ g.items.size }}</small></b></a>
+    {%- endfor %}
+  </nav>
+</header>
+
+<section class="body">
+  {%- for g in months %}
+  {%- assign first = g.items.first %}
+  <section class="month">
+    <h2 class="mh" id="m{{ g.name }}"><b>{{ first.date | date: "%m" }}</b><span class="mt"><span>{{ first.date | date: "%b %Y" | upcase }}</span><small>{{ g.items.size }} ISSUES</small></span><span class="bar"><i style="width:{{ g.items.size | times: 100 | divided_by: max }}%"></i></span></h2>
+    <ul class="hist">
+      {%- for p in g.items %}
+      {%- assign w = p.date | date: "%w" | plus: 0 %}
+      {%- assign handle = p.url | split: "/" | slice: 3 %}
+      <li><a href="{{ p.url }}" target="_blank" rel="noopener noreferrer"><span class="day"><b>{{ p.date | date: "%d" }}</b><i{% if w == 0 or w == 6 %} class="we"{% endif %}>{{ p.date | date: "%a" | upcase }}</i></span>
+        <div><h3>{{ p.text }}</h3><p>@{{ handle }}</p></div><span class="tag">X ↗</span></a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</section>
