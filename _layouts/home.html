@@ -82,6 +82,9 @@ body_class: intro
 </section>
 <footer class="foot">
   <span>© {{ site.time | date: '%Y' }} {{ site.author.nickname }}</span>
-  <a href="{{ '/archive/' | relative_url }}" data-go><i class="kc">▸</i>전체 기록 보기</a>
+  <nav class="foot-links" aria-label="바로가기">
+    <a href="{{ '/security-feed/' | relative_url }}" data-go><i class="kc">▸</i>보안 이슈 모음</a>
+    <a href="{{ '/archive/' | relative_url }}" data-go><i class="kc">▸</i>전체 기록 보기</a>
+  </nav>
 </footer>
 <script defer src="{{ '/assets/js/home.js' | relative_url }}"></script>

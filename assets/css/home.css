@@ -118,6 +118,8 @@
 .row a:hover :is(time,p),.row a:focus-visible :is(time,p){color:var(--ink)}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px clamp(16px,6vw,104px) 80px;font:700 14px/1 var(--lat);letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
 .foot a{display:flex;align-items:center;gap:10px;color:var(--paper)}
+.foot{flex-wrap:wrap}
+.foot-links{display:flex;flex-wrap:wrap;gap:14px 28px}
 
 /* 폰: 카드가 위, 메뉴가 아래. 한 번 누르면 고르고, 한 번 더 누르면 연다. */
 @media (max-width:900px){
