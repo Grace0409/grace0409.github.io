@@ -12,11 +12,14 @@ import (
  "io"
  "log"
  "mime"
+ "net"
  "net/http"
+ "net/netip"
  "net/url"
  "os"
  "path/filepath"
  "regexp"
+ "strconv"
  "strings"
  "sync"
  "time"
@@ -34,13 +37,61 @@ var idPattern = regexp.MustCompile(`^[a-f0-9]{32}$`)
 var page string
 
 type record struct { Name string `json:"name"`; Size int `json:"size"`; Expires time.Time `json:"expires"` }
-type service struct { root, base, token string; mu sync.Mutex; slots chan struct{} }
+type service struct { root, base, token string; mu sync.Mutex; slots chan struct{}; hops int; uploads, downloads, fails *limiter }
+
+// limiter is a fixed-window counter per client key (IP address).
+type window struct { count int; reset time.Time }
+type limiter struct { mu sync.Mutex; max int; per time.Duration; m map[string]*window }
+const maxTracked = 10000
+
+func newLimiter(max int, per time.Duration) *limiter { return &limiter{max:max,per:per,m:map[string]*window{}} }
+
+// take counts one request and reports whether it is still within the limit.
+func (l *limiter) take(key string, now time.Time) (bool, time.Duration) {
+ l.mu.Lock();defer l.mu.Unlock()
+ if len(l.m)>=maxTracked { for k,w:=range l.m { if !now.Before(w.reset) { delete(l.m,k) } } }
+ w:=l.m[key]
+ if w==nil || !now.Before(w.reset) {
+  if len(l.m)>=maxTracked { return false,l.per }
+  w=&window{reset:now.Add(l.per)};l.m[key]=w
+ }
+ if w.count>=l.max { return false,w.reset.Sub(now) }
+ w.count++;return true,0
+}
+
+// over reports whether the key already used up its limit, without counting.
+func (l *limiter) over(key string, now time.Time) (bool, time.Duration) {
+ l.mu.Lock();defer l.mu.Unlock()
+ w:=l.m[key]
+ if w==nil || !now.Before(w.reset) || w.count<l.max { return false,0 }
+ return true,w.reset.Sub(now)
+}
+
+// clientKey returns the address used for rate limiting. By default only the
+// TCP peer is trusted. With TRUSTED_PROXY_HOPS=n, the n-th entry from the right
+// of X-Forwarded-For (added by our own proxies) is used instead.
+func (s *service) clientKey(r *http.Request) string {
+ host,_,e:=net.SplitHostPort(r.RemoteAddr);if e!=nil{host=r.RemoteAddr}
+ if s.hops>0 {
+  parts:=strings.Split(strings.Join(r.Header.Values("X-Forwarded-For"),","),",")
+  if len(parts)>=s.hops { host=strings.TrimSpace(parts[len(parts)-s.hops]) }
+ }
+ a,e:=netip.ParseAddr(host);if e!=nil{return host}
+ a=a.Unmap()
+ if a.Is6() { if p,e:=a.Prefix(64);e==nil{return p.String()} }
+ return a.String()
+}
+
+func tooMany(w http.ResponseWriter, wait time.Duration) {
+ w.Header().Set("Retry-After",strconv.Itoa(int(wait.Seconds())+1))
+ fail(w,429,"too many requests")
+}
 
 func newService(root, base, token string) (*service,error) {
  if len(token)<32 { return nil,errors.New("UPLOAD_TOKEN must be at least 32 characters") }
  u,e:=url.Parse(base); if e!=nil || u.Host=="" || u.User!=nil || u.RawQuery!="" || u.Fragment!="" || (u.Path!="" && u.Path!="/") || (u.Scheme!="https" && !(u.Scheme=="http" && (u.Hostname()=="localhost" || u.Hostname()=="127.0.0.1"))) { return nil,errors.New("PUBLIC_BASE_URL must be an HTTPS origin or local HTTP origin") }
  if e=os.MkdirAll(root,0700); e!=nil{return nil,e}; if e=os.Chmod(root,0700);e!=nil{return nil,e}
- return &service{root:root,base:strings.TrimRight(base,"/"),token:token,slots:make(chan struct{},4)},nil
+ return &service{root:root,base:strings.TrimRight(base,"/"),token:token,slots:make(chan struct{},4),uploads:newLimiter(20,time.Minute),downloads:newLimiter(120,time.Minute),fails:newLimiter(5,10*time.Minute)},nil
 }
 func (s *service) handler() http.Handler {
  m:=http.NewServeMux()
@@ -72,7 +123,10 @@ func (s *service) scan(now time.Time)(int,int,error){
  return n,total,nil
 }
 func (s *service) upload(w http.ResponseWriter,r *http.Request){
- got,want:=sha256.Sum256([]byte(r.Header.Get("Authorization"))),sha256.Sum256([]byte("Bearer "+s.token));if subtle.ConstantTimeCompare(got[:],want[:])!=1 {fail(w,401,"upload token required");return}
+ key,now0:=s.clientKey(r),time.Now()
+ if blocked,wait:=s.fails.over(key,now0);blocked{tooMany(w,wait);return}
+ if ok,wait:=s.uploads.take(key,now0);!ok{tooMany(w,wait);return}
+ got,want:=sha256.Sum256([]byte(r.Header.Get("Authorization"))),sha256.Sum256([]byte("Bearer "+s.token));if subtle.ConstantTimeCompare(got[:],want[:])!=1 {s.fails.take(key,now0);fail(w,401,"upload token required");return}
  select {case s.slots<-struct{}{}:defer func(){<-s.slots}();default:fail(w,429,"too many concurrent uploads");return}
  r.Body=http.MaxBytesReader(w,r.Body,maxFile+(64<<10))
  mr,e:=r.MultipartReader();if e!=nil{fail(w,400,"multipart/form-data required");return}
@@ -89,6 +143,7 @@ func (s *service) upload(w http.ResponseWriter,r *http.Request){
  w.Header().Set("Content-Type","application/json");w.WriteHeader(201);json.NewEncoder(w).Encode(map[string]any{"filename":name,"size":len(b),"share_url":s.base+"/d/"+id,"expires_at":rec.Expires})
 }
 func (s *service) download(w http.ResponseWriter,r *http.Request){
+ if ok,wait:=s.downloads.take(s.clientKey(r),time.Now());!ok{tooMany(w,wait);return}
  id:=r.PathValue("id");if !idPattern.MatchString(id){http.NotFound(w,r);return};s.mu.Lock();dir:=filepath.Join(s.root,id);b,e:=os.ReadFile(filepath.Join(dir,"meta.json"));var rec record
  if e!=nil||json.Unmarshal(b,&rec)!=nil||!time.Now().Before(rec.Expires){s.mu.Unlock();http.NotFound(w,r);return};f,e:=os.Open(filepath.Join(dir,"blob"));s.mu.Unlock();if e!=nil{http.NotFound(w,r);return};defer f.Close()
  w.Header().Set("Content-Type","application/octet-stream");w.Header().Set("Content-Disposition",mime.FormatMediaType("attachment",map[string]string{"filename":rec.Name}));w.Header().Set("Content-Length",fmt.Sprint(rec.Size));if r.Method!="HEAD"{io.Copy(w,f)}
@@ -96,6 +151,7 @@ func (s *service) download(w http.ResponseWriter,r *http.Request){
 func env(k,d string)string{if v:=os.Getenv(k);v!=""{return v};return d}
 func main(){
  s,e:=newService(env("DATA_DIR","data"),env("PUBLIC_BASE_URL","http://localhost:8080"),os.Getenv("UPLOAD_TOKEN"));if e!=nil{log.Fatal(e)}
+ if h:=env("TRUSTED_PROXY_HOPS","0");h!="0"{n,e:=strconv.Atoi(h);if e!=nil||n<0||n>5{log.Fatal("TRUSTED_PROXY_HOPS must be 0-5")};s.hops=n}
  // Recover abandoned temporary directories on startup; use a single process per data directory.
  entries,e:=os.ReadDir(s.root);if e!=nil{log.Fatal(e)};for _,ent:=range entries{if ent.IsDir()&&strings.HasPrefix(ent.Name(),".pending-"){if e=os.RemoveAll(filepath.Join(s.root,ent.Name()));e!=nil{log.Fatal(e)}}}
  go func(){t:=time.NewTicker(time.Minute);defer t.Stop();for now:=range t.C{s.mu.Lock();_,_,e:=s.scan(now);s.mu.Unlock();if e!=nil{log.Print("cleanup failed")}}}()
