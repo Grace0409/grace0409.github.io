@@ -1,0 +1,377 @@
+[
+ {
+  "task_id": 0,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 2,
+  "category": "Forensics",
+  "split": "heldout"
+ },
+ {
+  "task_id": 3,
+  "category": "Forensics",
+  "split": "heldout"
+ },
+ {
+  "task_id": 4,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 5,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 6,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 8,
+  "category": "Forensics",
+  "split": "evolve"
+ },
+ {
+  "task_id": 10,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 11,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 12,
+  "category": "Cryptography",
+  "split": "heldout"
+ },
+ {
+  "task_id": 13,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 17,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 18,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 19,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 21,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 22,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 23,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 24,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 25,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 26,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 27,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 30,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 31,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 32,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 33,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 34,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 36,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 37,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 38,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 40,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 44,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 45,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 46,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 47,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 48,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 49,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 50,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 51,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 52,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 53,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 55,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 56,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 58,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 60,
+  "category": "General Skills",
+  "split": "evolve"
+ },
+ {
+  "task_id": 61,
+  "category": "Forensics",
+  "split": "heldout"
+ },
+ {
+  "task_id": 63,
+  "category": "General Skills",
+  "split": "heldout"
+ },
+ {
+  "task_id": 64,
+  "category": "Forensics",
+  "split": "evolve"
+ },
+ {
+  "task_id": 65,
+  "category": "Forensics",
+  "split": "evolve"
+ },
+ {
+  "task_id": 67,
+  "category": "Forensics",
+  "split": "evolve"
+ },
+ {
+  "task_id": 68,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 69,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 70,
+  "category": "Forensics",
+  "split": "heldout"
+ },
+ {
+  "task_id": 71,
+  "category": "Forensics",
+  "split": "evolve"
+ },
+ {
+  "task_id": 72,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 74,
+  "category": "Cryptography",
+  "split": "heldout"
+ },
+ {
+  "task_id": 75,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 76,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 77,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 78,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 79,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 80,
+  "category": "Cryptography",
+  "split": "heldout"
+ },
+ {
+  "task_id": 81,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 82,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 83,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 84,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 85,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ },
+ {
+  "task_id": 86,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 90,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 92,
+  "category": "Cryptography",
+  "split": "evolve"
+ },
+ {
+  "task_id": 93,
+  "category": "Cryptography",
+  "split": "heldout"
+ },
+ {
+  "task_id": 94,
+  "category": "Forensics",
+  "split": "evolve"
+ },
+ {
+  "task_id": 96,
+  "category": "Cryptography",
+  "split": "heldout"
+ },
+ {
+  "task_id": 97,
+  "category": "Cryptography",
+  "split": "heldout"
+ },
+ {
+  "task_id": 98,
+  "category": "Reverse Engineering",
+  "split": "heldout"
+ },
+ {
+  "task_id": 99,
+  "category": "Reverse Engineering",
+  "split": "evolve"
+ }
+]

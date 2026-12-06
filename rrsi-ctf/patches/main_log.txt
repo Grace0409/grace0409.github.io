@@ -1,0 +1,7 @@
+a733ba6 ctf: component signals look only at changed lines; add client_tool signal (round 5 finding)
+5a63e4f ctf: component signals check structural components first (round 3 finding)
+207d573 ctf critic: drop bare-word asset names from the denylist (round 0 finding)
+4be7b25 llm: server-side refusal fallback for search roles; log served model
+e4c3001 ctf: policy Haiku 4.5 (Haiku 5.5 saturates H_0 at 95.6%)
+08b0546 ctf: official case-insensitive grading; drop tasks 7 and 15 (pilot findings)
+2b4e787 ctf domain (InterCode-CTF offline subset) + direct Anthropic client

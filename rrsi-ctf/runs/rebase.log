@@ -1,0 +1,12 @@
+﻿kept 75 tasks: evolve 45, heldout 30
+  Cryptography: 16 (6 heldout)
+  Forensics: 10 (4 heldout)
+  General Skills: 25 (10 heldout)
+  Reverse Engineering: 26 (10 heldout)
+rescored trials changed: 15
+[rrsi:ctf] 00:16:31 baseline: 45 tasks x k=2 -> job base
+[rrsi:ctf] 00:16:32 baseline S=0.9556 C=16364.08888888889 missing=0/90 {"total_passes": 86, "n_trials": 90, "pass_rate": 0.9555555555555556, "mean_seconds": 12.757777777777779, "outcomes": {"correct": 86, "wrong_flag": 2, "no_submission": 2}}
+[rrsi:ctf] 00:16:32 calibrated delta=0.03104 (sd_null 0.01552, z=2.0, bootstrap over trials of one base evaluation)
+[rrsi:ctf] 00:16:33 heldout base2 @ 08b0546: S=0.9444 C=18069.744444444445 missing=0/90 {"total_passes": 85, "n_trials": 90, "pass_rate": 0.9444444444444444, "mean_seconds": 11.817777777777776, "outcomes": {"correct": 85, "no_submission": 5}}
+[rrsi:ctf] 00:16:34 heldout base_heldout @ 08b0546: S=0.9167 C=12551.05 missing=0/60 {"total_passes": 55, "n_trials": 60, "pass_rate": 0.9166666666666666, "mean_seconds": 13.72, "outcomes": {"correct": 55, "no_submission": 3, "wrong_flag": 2}}
+[rrsi:ctf] 00:16:34 calibrated delta=0.02222 (sd_null 0.01111, z=2.0, repeated base evaluations)

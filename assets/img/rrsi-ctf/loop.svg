@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+  <title id="t">CTF 벤치마크에 붙인 RRSI 한 라운드</title>
+  <desc id="d">현재 하네스의 evolve 평가 기록을 분석가가 읽고 실패 유형을 뽑는다. 제안자가 편집 예산 안에서 후보 하네스 두 개를 만들고, 누출 검사기가 평가 전에 걸러낸다. 살아남은 후보는 네트워크가 끊긴 컨테이너에서 Haiku 4.5로 evolve 45문제를 두 번씩 푼다. 선택 규칙(노이즈 하한, 비용 규칙, 밴드 안 규칙)을 통과한 최고 후보만 다음 하네스가 된다. held-out 30문제는 루프에 들어가지 않는다.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4b5563"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; fill: #1f2933; }
+    .h { font-size: 15px; font-weight: 700; }
+    .s { font-size: 13px; fill: #4b5563; }
+    .g { font-size: 14px; font-weight: 700; fill: #4b5563; }
+    .box { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.2; }
+    .grp { fill: #f3f4f6; stroke: none; }
+    .acc { fill: #fff1e8; stroke: #c2410c; stroke-width: 1.2; }
+    .ln { fill: none; stroke: #4b5563; stroke-width: 1.4; }
+    .lo { fill: none; stroke: #c2410c; stroke-width: 1.4; }
+    .dash { fill: none; stroke: #9ca3af; stroke-width: 1.2; stroke-dasharray: 6 5; }
+  </style>
+
+  <rect class="grp" x="20" y="20" width="620" height="480" rx="10"/>
+  <text class="g" x="40" y="48">RRSI 한 라운드 (Opus 5.5가 분석, 제안, 검사)</text>
+
+  <rect class="box" x="40" y="70" width="260" height="78" rx="8"/>
+  <text class="h" x="56" y="98">1. 분석가</text>
+  <text class="s" x="56" y="120">현재 하네스의 실패 12개, 성공 4개</text>
+  <text class="s" x="56" y="138">기록을 읽고 실패 유형 정리</text>
+
+  <rect class="box" x="360" y="70" width="260" height="78" rx="8"/>
+  <text class="h" x="376" y="98">2. 제안자 × 2</text>
+  <text class="s" x="376" y="120">편집 예산 b_t(3→1) 안에서 하네스</text>
+  <text class="s" x="376" y="138">코드를 직접 고친 후보 A, B</text>
+
+  <rect class="box" x="360" y="190" width="260" height="78" rx="8"/>
+  <text class="h" x="376" y="218">3. 누출 검사기</text>
+  <text class="s" x="376" y="240">금지어(플래그, 문제 ID, 파일명)와</text>
+  <text class="s" x="376" y="258">LLM 검토, 최대 3번 고쳐 오게 함</text>
+
+  <rect class="box" x="360" y="310" width="260" height="78" rx="8"/>
+  <text class="h" x="376" y="338">4. 평가</text>
+  <text class="s" x="376" y="360">Haiku 4.5, evolve 45문제 × 2회,</text>
+  <text class="s" x="376" y="378">문제마다 --network none 새 컨테이너</text>
+
+  <rect class="acc" x="40" y="310" width="260" height="110" rx="8"/>
+  <text class="h" x="56" y="338">5. 선택 규칙</text>
+  <text class="s" x="56" y="360">노이즈 하한: S' ≥ S* − δ</text>
+  <text class="s" x="56" y="380">δ 초과 향상: 토큰 증가 ≤ β0 + β1·ΔS</text>
+  <text class="s" x="56" y="400">δ 안: 토큰 절감 또는 새 구조일 때만</text>
+
+  <rect class="box" x="40" y="190" width="260" height="78" rx="8"/>
+  <text class="h" x="56" y="218">다음 라운드의 현재 하네스</text>
+  <text class="s" x="56" y="240">통과한 후보 중 최고 점수,</text>
+  <text class="s" x="56" y="258">없으면 그대로 유지</text>
+
+  <path class="ln" d="M300 109 L356 109" marker-end="url(#a)"/>
+  <path class="ln" d="M490 148 L490 186" marker-end="url(#a)"/>
+  <path class="ln" d="M490 268 L490 306" marker-end="url(#a)"/>
+  <path class="ln" d="M360 349 L304 349" marker-end="url(#a)"/>
+  <path class="lo" d="M170 310 L170 272" marker-end="url(#o)"/>
+  <path class="ln" d="M170 190 L170 152" marker-end="url(#a)"/>
+  <text class="s" x="56" y="465">이 과정을 8라운드 반복 (T=8)</text>
+
+  <rect class="box" x="670" y="70" width="210" height="118" rx="8"/>
+  <text class="h" x="686" y="98">evolve 45문제</text>
+  <text class="s" x="686" y="120">루프 안에서 점수를 매기고</text>
+  <text class="s" x="686" y="138">실패 기록을 분석가에게</text>
+  <text class="s" x="686" y="156">보여 주는 문제</text>
+
+  <rect class="box" x="670" y="310" width="210" height="118" rx="8"/>
+  <text class="h" x="686" y="338">held-out 30문제</text>
+  <text class="s" x="686" y="360">루프가 끝난 뒤 H0와</text>
+  <text class="s" x="686" y="378">최종 하네스를 4회씩</text>
+  <text class="s" x="686" y="396">한 번만 비교</text>
+
+  <path class="dash" d="M670 129 L640 129"/>
+  <path class="dash" d="M670 369 L640 369"/>
+</svg>

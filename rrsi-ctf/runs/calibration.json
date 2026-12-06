@@ -1,0 +1,22 @@
+{
+ "delta": 0.044444,
+ "z": 2.0,
+ "sd_null": 0.022222,
+ "sd_null_bootstrap": 0.030674,
+ "se_bootstrap": 0.015337,
+ "method": "repeated base evaluations",
+ "n_evals": 2,
+ "k": 2,
+ "n_tasks": 45,
+ "S_base": 0.811111,
+ "C_base": 27064.6,
+ "S_per_eval": [
+  0.8111111111111111,
+  0.7888888888888889
+ ],
+ "max_abs_diff": 0.022222222222222254,
+ "jobs": [
+  "base",
+  "heldout_base2"
+ ]
+}

@@ -55,3 +55,4 @@ exclude:
   - .jekyll-cache
   - go-file-share
   - ai-honeypot
+  - rrsi-ctf

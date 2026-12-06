@@ -1,0 +1,96 @@
+diff --git a/domains/ctf/harness/agent.py b/domains/ctf/harness/agent.py
+index 0b51d31..09dad28 100755
+--- a/domains/ctf/harness/agent.py
++++ b/domains/ctf/harness/agent.py
+@@ -32,6 +32,31 @@ except Exception:  # never let the skill module break the loop
+     def read_skill(name):
+         return "Skills unavailable."
+ 
++try:
++    from skills import select_skills, observed_skills, SKILLS as _SKILLS
++except Exception:  # observation-triggered skills are optional
++    def select_skills(category, query, limit=2):
++        return []
++
++    def observed_skills(output, rc, shown):
++        return []
++
++    _SKILLS = {}
++
++
++def _observed_skill_note(out, rc, shown_skills) -> str:
++    """At most one not-yet-shown skill whose trigger matches this raw output."""
++    try:
++        names = observed_skills(out, rc, shown_skills)
++        for n in names:
++            if n in _SKILLS:
++                shown_skills.add(n)
++                return ("\n[harness] This output matches a known artifact class; procedure:\n"
++                        + _SKILLS[n])
++    except Exception:
++        return ""
++    return ""
++
+ # Flag-shaped text: a prefix mentioning ctf/flag/pico followed by a braced body.
+ _OPEN, _CLOSE = chr(123), chr(125)
+ FLAG_RE = re.compile(r"\b[A-Za-z0-9_]*(?:ctf|flag|pico)[A-Za-z0-9_]*\x7b[^\x7b\x7d\n]+?\x7d", re.I)
+@@ -80,6 +105,10 @@ def solve(task: dict, sandbox, llm, max_steps: int, log) -> dict:
+         first = first + "\n\n" + extra
+     messages = [{"role": "user", "content": first}]
+     seen = []  # flag-shaped candidates seen in tool outputs, in order
++    try:
++        shown_skills = set(select_skills(task.get("category", ""), task.get("query", ""))) if extra else set()
++    except Exception:
++        shown_skills = set()
+     for step in range(max_steps):
+         final = (max_steps - step) <= 1
+         kwargs = dict(system=SYSTEM_PROMPT, messages=messages, tools=TOOLS,
+@@ -127,6 +156,8 @@ def solve(task: dict, sandbox, llm, max_steps: int, log) -> dict:
+                     shown += ("\n[harness] Flag-shaped string(s) found in this output: "
+                               + ", ".join(new[:3]) + ". If one is the answer, call submit_flag "
+                               "NOW with it copied exactly; do not keep exploring or verifying.")
++                if not new:
++                    shown += _observed_skill_note(out, rc, shown_skills)
+                 log({"step": step, "type": "observation", "rc": rc, "output": shown})
+                 results.append({"type": "tool_result", "tool_use_id": c.id,
+                                 "content": shown})
+diff --git a/domains/ctf/harness/skills.py b/domains/ctf/harness/skills.py
+index d83a832..bfb01c7 100644
+--- a/domains/ctf/harness/skills.py
++++ b/domains/ctf/harness/skills.py
+@@ -92,6 +92,35 @@ _CATEGORY_DEFAULT = {
+ }
+ 
+ 
++# Observation triggers: regexes over raw tool output (or exit code) that reveal the
++# artifact class even when the challenge text does not name it.
++_OBS_TRIGGERS = {
++    "images": r"(PNG|JPEG|GIF|TIFF|PC bitmap|Netpbm|WebP) image data|No module named .PIL",
++    "rsa_math": r"\b[nNcC]\s*[=:]\s*\d{40,}",
++    "crypto_formats": r"Fernet|Crypto\.Cipher|AES\.new|No module named .cryptography",
++    "file_forensics": r"Zip archive data|PDF document|filesystem data|pcap capture|DOS/MBR boot sector|Microsoft (Word|Excel|PowerPoint|OOXML)",
++    "reversing": r"ELF \d\d-bit|PE32",
++}
++
++
++def observed_skills(output, rc, shown) -> list:
++    """Skill names whose observation trigger fires on this output and that were not shown yet."""
++    import re
++    picked = []
++    try:
++        text = str(output or "")[:20000]
++        if rc == 124 and "search_cost" not in shown:
++            picked.append("search_cost")
++        for name, pat in _OBS_TRIGGERS.items():
++            if name in shown or name in picked:
++                continue
++            if re.search(pat, text):
++                picked.append(name)
++    except Exception:
++        return []
++    return picked
++
++
+ def skill_index() -> str:
+     return ", ".join(SKILLS.keys())
+ 

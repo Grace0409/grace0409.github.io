@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
+  <title id="t">라운드별 후보 점수와 현재 하네스 점수</title>
+  <desc id="d">evolve 45문제, 문제당 2회 기준 해결률. H0는 0.811과 0.789. 0라운드 A 0.856 채택, B 0.833. 1라운드 0.844, 0.833 기각. 2라운드 A 0.867 패배, B 0.900 채택. 3라운드 0.844, 0.878 기각. 4라운드 A 0.900 패배, B 0.933 채택. 5라운드 A 0.856 기각, B는 평가 전 탈락. 6라운드 0.889, 0.878 기각. 7라운드 0.889, 0.889 기각. 루프가 끝난 뒤 최종 하네스를 같은 조건에서 새로 재면 0.856.</desc>
+  <style>
+    text { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; fill: #1f2933; }
+    .ax { font-size: 13px; fill: #4b5563; }
+    .lb { font-size: 13px; }
+    .grid { stroke: #e5e7eb; stroke-width: 1; }
+    .cand { fill: #ffffff; stroke: #6b7280; stroke-width: 1.6; }
+    .acc { fill: #c2410c; stroke: #c2410c; stroke-width: 1.6; }
+    .inc { fill: none; stroke: #c2410c; stroke-width: 2.2; }
+    .fresh { fill: none; stroke: #c2410c; stroke-width: 1.6; stroke-dasharray: 5 4; }
+    .h0 { fill: #4b5563; }
+  </style>
+
+  <!-- grid: y = 360 - (v - 0.76) * 1600 -->
+  <line class="grid" x1="80" y1="296" x2="870" y2="296"/>
+  <line class="grid" x1="80" y1="216" x2="870" y2="216"/>
+  <line class="grid" x1="80" y1="136" x2="870" y2="136"/>
+  <line class="grid" x1="80" y1="56" x2="870" y2="56"/>
+  <text class="ax" x="70" y="300" text-anchor="end">0.80</text>
+  <text class="ax" x="70" y="220" text-anchor="end">0.85</text>
+  <text class="ax" x="70" y="140" text-anchor="end">0.90</text>
+  <text class="ax" x="70" y="60" text-anchor="end">0.95</text>
+  <line x1="80" y1="360" x2="870" y2="360" stroke="#9ca3af" stroke-width="1"/>
+
+  <!-- x labels -->
+  <text class="ax" x="120" y="384" text-anchor="middle">H0</text>
+  <text class="ax" x="200" y="384" text-anchor="middle">r0</text>
+  <text class="ax" x="280" y="384" text-anchor="middle">r1</text>
+  <text class="ax" x="360" y="384" text-anchor="middle">r2</text>
+  <text class="ax" x="440" y="384" text-anchor="middle">r3</text>
+  <text class="ax" x="520" y="384" text-anchor="middle">r4</text>
+  <text class="ax" x="600" y="384" text-anchor="middle">r5</text>
+  <text class="ax" x="680" y="384" text-anchor="middle">r6</text>
+  <text class="ax" x="760" y="384" text-anchor="middle">r7</text>
+  <text class="ax" x="840" y="384" text-anchor="middle">재측정</text>
+
+  <!-- incumbent (in-loop) -->
+  <path class="inc" d="M120 278.2 H200 V206.9 H360 V136 H520 V82.7 H760"/>
+  <path class="fresh" d="M760 82.7 L840 206.9"/>
+
+  <!-- H0 runs -->
+  <circle class="h0" cx="120" cy="278.2" r="5"/>
+  <circle class="h0" cx="120" cy="313.8" r="5"/>
+
+  <!-- candidates: A at x-9, B at x+9 -->
+  <circle class="acc" cx="191" cy="206.9" r="5.5"/>
+  <circle class="cand" cx="209" cy="242.7" r="5"/>
+  <circle class="cand" cx="271" cy="224.9" r="5"/>
+  <circle class="cand" cx="289" cy="242.7" r="5"/>
+  <circle class="cand" cx="351" cy="189.3" r="5"/>
+  <circle class="acc" cx="369" cy="136" r="5.5"/>
+  <circle class="cand" cx="431" cy="224.9" r="5"/>
+  <circle class="cand" cx="449" cy="171.5" r="5"/>
+  <circle class="cand" cx="511" cy="136" r="5"/>
+  <circle class="acc" cx="529" cy="82.7" r="5.5"/>
+  <circle class="cand" cx="591" cy="206.9" r="5"/>
+  <path d="M604 318 l10 10 M614 318 l-10 10" stroke="#6b7280" stroke-width="1.6"/>
+  <circle class="cand" cx="671" cy="153.8" r="5"/>
+  <circle class="cand" cx="689" cy="171.5" r="5"/>
+  <circle class="cand" cx="751" cy="153.8" r="5"/>
+  <circle class="cand" cx="769" cy="153.8" r="5"/>
+  <circle class="fresh" cx="840" cy="206.9" r="5.5" style="stroke-dasharray:none"/>
+
+  <!-- annotations -->
+  <text class="lb" x="132" y="270">0.811</text>
+  <text class="lb" x="132" y="330">0.789</text>
+  <text class="lb" x="540" y="78">0.933</text>
+  <text class="lb" x="800" y="232">0.856</text>
+  <text class="ax" x="620" y="346">평가 전 탈락</text>
+
+  <!-- legend -->
+  <circle class="acc" cx="96" cy="414" r="5.5"/>
+  <text class="lb" x="108" y="418">채택된 후보</text>
+  <circle class="cand" cx="216" cy="414" r="5"/>
+  <text class="lb" x="228" y="418">기각되거나 진 후보</text>
+  <line class="inc" x1="370" y1="414" x2="398" y2="414"/>
+  <text class="lb" x="406" y="418">루프 안 현재 하네스 점수</text>
+  <line class="fresh" x1="590" y1="414" x2="618" y2="414"/>
+  <text class="lb" x="626" y="418">최종 하네스를 새로 잰 값</text>
+  <text class="ax" x="80" y="28">evolve 45문제 × 2회 해결률</text>
+</svg>

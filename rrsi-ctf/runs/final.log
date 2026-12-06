@@ -1,0 +1,20 @@
+﻿6ad19ce r4B: Observation-triggered skill injection: when a raw tool output reveals an artifact class (image data or missing PIL, big RSA integers, Fernet/AES or missing cryptography, archive/disk/PDF, ELF/PE, or a timeout with rc=124), the matching not-yet-shown skill is appended once to that output, so artifact classes that the challenge text does not name still get their procedure.
+[rrsi:ctf] 05:08:34 heldout h0_k4 @ e4c3001: S=0.8583 C=17966.075 missing=0/120 {"total_passes": 103, "n_trials": 120, "pass_rate": 0.8583333333333333, "mean_seconds": 21.05666666666667, "outcomes": {"no_submission": 15, "correct": 103, "wrong_flag": 2}}
+[rrsi:ctf] 05:16:39 heldout champ_k4 @ 6ad19ce: S=0.9250 C=19687.066666666666 missing=0/120 {"total_passes": 111, "n_trials": 120, "pass_rate": 0.925, "mean_seconds": 20.506666666666668, "outcomes": {"correct": 111, "wrong_flag": 9}}
+[rrsi:ctf] 05:25:41 heldout champ_evolve_k2 @ 6ad19ce: S=0.8556 C=34126.74444444444 missing=0/90 {"total_passes": 77, "n_trials": 90, "pass_rate": 0.8555555555555555, "mean_seconds": 29.826666666666668, "outcomes": {"correct": 77, "wrong_flag": 13}}
+wsl : Traceback (most recent call last):
+At C:\Users\grace\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\0a086a54-64f3-4ed1-b102-61fe5fbd952
+b\6a47d4ac-b411-4a08-860d-d0bc40b9184f\scratch-2026-12-06-b8019a\ctf\sh\w.ps1:6 char:1
++ wsl -d Ubuntu-24.04 -e bash -l $w @Rest
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "/mnt/c/Users/grace/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/0a086a54-64f3-4ed1-b102-61
+fe5fbd952b/6a47d4ac-b411-4a08-860d-d0bc40b9184f/scratch-2026-12-06-b8019a/ctf/sh/../analyze.py", line 180, in <module>
+    main()
+  File "/mnt/c/Users/grace/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/0a086a54-64f3-4ed1-b102-61
+fe5fbd952b/6a47d4ac-b411-4a08-860d-d0bc40b9184f/scratch-2026-12-06-b8019a/ctf/sh/../analyze.py", line 167, in main
+    L.append(f"| {h['t']} | {h['variant']} | {comps} | {h['S']:.3f} | {ds} | {dc} | {h['outcome']} |")
+                                                       ^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__

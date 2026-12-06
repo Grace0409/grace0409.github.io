@@ -1,0 +1,29 @@
+﻿[rrsi:ctf] 00:03:56 baseline: 47 tasks x k=2 -> job base
+[rrsi:ctf] 00:06:57 baseline S=0.8298 C=16751.308510638297 missing=0/94 {"total_passes": 78, "n_trials": 94, "pass_rate": 0.8297872340425532, "mean_seconds": 12.841489361702127, "outcomes": {"correct": 78, "no_submission": 4, "wrong_flag": 12}}
+[rrsi:ctf] 00:06:57 calibrated delta=0.03057 (sd_null 0.01528, z=2.0, bootstrap over trials of one base evaluation)
+[rrsi:ctf] 00:10:45 heldout base2 @ 2b4e787: S=0.8298 C=18468.287234042553 missing=0/94 {"total_passes": 78, "n_trials": 94, "pass_rate": 0.8297872340425532, "mean_seconds": 11.997872340425532, "outcomes": {"correct": 78, "no_submission": 7, "wrong_flag": 9}}
+base
+heldout_base2
+smoke
+[rrsi:ctf] 00:10:45 calibrated delta=0.03359 (sd_null 0.01679, z=2.0, repeated base evaluations)
+[rrsi:ctf] 00:14:39 heldout base_heldout @ 2b4e787: S=0.9167 C=12551.05 missing=0/60 {"total_passes": 55, "n_trials": 60, "pass_rate": 0.9166666666666666, "mean_seconds": 13.72, "outcomes": {"correct": 55, "no_submission": 3, "wrong_flag": 2}}
+{
+ "domain": "ctf",
+ "incumbent": {
+  "t": 0,
+  "commit": "2b4e787",
+  "harness_tree": "4a8adf173647",
+  "job": "base",
+  "S": 0.8297872340425532,
+  "C": 16751.308510638297,
+  "extra": {
+   "total_passes": 78,
+   "n_trials": 94,
+   "pass_rate": 0.8297872340425532,
+   "mean_seconds": 12.841489361702127,
+   "outcomes": {
+    "correct": 78,
+    "no_submission": 4,
+    "wrong_flag": 12
+   }
+  }

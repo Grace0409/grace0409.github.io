@@ -1,0 +1,1462 @@
+{
+ "jobs": {
+  "base": {
+   "trials": 90,
+   "pass": 73,
+   "pass_rate": 0.8111111111111111,
+   "outcomes": {
+    "no_submission": 15,
+    "correct": 73,
+    "wrong_flag": 2
+   },
+   "mean_tokens": 27064.6,
+   "mean_steps": 7.055555555555555,
+   "mean_seconds": 27.31111111111111,
+   "median_seconds": 11.6,
+   "usd": 3.1611860000000003
+  },
+  "heldout_base2": {
+   "trials": 90,
+   "pass": 71,
+   "pass_rate": 0.7888888888888889,
+   "outcomes": {
+    "no_submission": 14,
+    "correct": 71,
+    "wrong_flag": 4,
+    "timeout": 1
+   },
+   "mean_tokens": 23879.1,
+   "mean_steps": 6.8,
+   "mean_seconds": 29.32777777777778,
+   "median_seconds": 11.4,
+   "usd": 2.860599
+  },
+  "heldout_base_heldout": {
+   "trials": 60,
+   "pass": 55,
+   "pass_rate": 0.9166666666666666,
+   "outcomes": {
+    "correct": 55,
+    "no_submission": 5
+   },
+   "mean_tokens": 15822.15,
+   "mean_steps": 6.2,
+   "mean_seconds": 20.508333333333333,
+   "median_seconds": 10.8,
+   "usd": 1.219661
+  },
+  "heldout_champ_evolve_k2": {
+   "trials": 90,
+   "pass": 77,
+   "pass_rate": 0.8555555555555555,
+   "outcomes": {
+    "correct": 77,
+    "wrong_flag": 13
+   },
+   "mean_tokens": 34126.74444444444,
+   "mean_steps": 5.7555555555555555,
+   "mean_seconds": 29.826666666666668,
+   "median_seconds": 10.6,
+   "usd": 3.824923
+  },
+  "heldout_champ_k4": {
+   "trials": 120,
+   "pass": 111,
+   "pass_rate": 0.925,
+   "outcomes": {
+    "correct": 111,
+    "wrong_flag": 9
+   },
+   "mean_tokens": 19687.066666666666,
+   "mean_steps": 5.075,
+   "mean_seconds": 20.506666666666668,
+   "median_seconds": 9.3,
+   "usd": 2.918972
+  },
+  "heldout_h0_k4": {
+   "trials": 120,
+   "pass": 103,
+   "pass_rate": 0.8583333333333333,
+   "outcomes": {
+    "no_submission": 15,
+    "correct": 103,
+    "wrong_flag": 2
+   },
+   "mean_tokens": 17966.075,
+   "mean_steps": 6.541666666666667,
+   "mean_seconds": 21.05666666666667,
+   "median_seconds": 10.0,
+   "usd": 2.740773
+  },
+  "r0A": {
+   "trials": 90,
+   "pass": 77,
+   "pass_rate": 0.8555555555555555,
+   "outcomes": {
+    "correct": 77,
+    "wrong_flag": 11,
+    "no_submission": 1,
+    "timeout": 1
+   },
+   "mean_tokens": 29360.477777777778,
+   "mean_steps": 5.533333333333333,
+   "mean_seconds": 31.35222222222222,
+   "median_seconds": 9.5,
+   "usd": 3.3997189999999997
+  },
+  "r0A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 3265.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.85,
+   "median_seconds": 4.2,
+   "usd": 0.008559
+  },
+  "r0B": {
+   "trials": 90,
+   "pass": 75,
+   "pass_rate": 0.8333333333333334,
+   "outcomes": {
+    "correct": 75,
+    "wrong_flag": 15
+   },
+   "mean_tokens": 27518.51111111111,
+   "mean_steps": 5.7444444444444445,
+   "mean_seconds": 25.257777777777775,
+   "median_seconds": 10.5,
+   "usd": 3.1463579999999998
+  },
+  "r0B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 2929.0,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.55,
+   "median_seconds": 3.8,
+   "usd": 0.007742000000000001
+  },
+  "r1A": {
+   "trials": 90,
+   "pass": 76,
+   "pass_rate": 0.8444444444444444,
+   "outcomes": {
+    "correct": 76,
+    "wrong_flag": 14
+   },
+   "mean_tokens": 30424.32222222222,
+   "mean_steps": 5.633333333333334,
+   "mean_seconds": 23.393333333333334,
+   "median_seconds": 9.3,
+   "usd": 3.370873
+  },
+  "r1A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 3725.0,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.9,
+   "median_seconds": 3.9,
+   "usd": 0.009482
+  },
+  "r1B": {
+   "trials": 90,
+   "pass": 75,
+   "pass_rate": 0.8333333333333334,
+   "outcomes": {
+    "correct": 75,
+    "wrong_flag": 14,
+    "timeout": 1
+   },
+   "mean_tokens": 30205.2,
+   "mean_steps": 6.011111111111111,
+   "mean_seconds": 26.720000000000002,
+   "median_seconds": 10.3,
+   "usd": 3.4125680000000003
+  },
+  "r1B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 3547.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.5,
+   "median_seconds": 3.7,
+   "usd": 0.008879000000000001
+  },
+  "r2A": {
+   "trials": 90,
+   "pass": 78,
+   "pass_rate": 0.8666666666666667,
+   "outcomes": {
+    "correct": 78,
+    "wrong_flag": 11,
+    "timeout": 1
+   },
+   "mean_tokens": 25977.17777777778,
+   "mean_steps": 5.411111111111111,
+   "mean_seconds": 24.372222222222224,
+   "median_seconds": 9.4,
+   "usd": 2.9376860000000002
+  },
+  "r2A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 3413.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.6,
+   "median_seconds": 4.2,
+   "usd": 0.008754999999999999
+  },
+  "r2B": {
+   "trials": 90,
+   "pass": 81,
+   "pass_rate": 0.9,
+   "outcomes": {
+    "correct": 81,
+    "wrong_flag": 9
+   },
+   "mean_tokens": 29906.21111111111,
+   "mean_steps": 5.611111111111111,
+   "mean_seconds": 26.966666666666665,
+   "median_seconds": 10.7,
+   "usd": 3.3831550000000004
+  },
+  "r2B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4082.0,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.8499999999999996,
+   "median_seconds": 3.9,
+   "usd": 0.010239999999999999
+  },
+  "r3A": {
+   "trials": 90,
+   "pass": 76,
+   "pass_rate": 0.8444444444444444,
+   "outcomes": {
+    "correct": 76,
+    "wrong_flag": 14
+   },
+   "mean_tokens": 33581.92222222222,
+   "mean_steps": 5.9,
+   "mean_seconds": 30.133333333333333,
+   "median_seconds": 10.5,
+   "usd": 3.794237
+  },
+  "r3A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4029.0,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.8,
+   "median_seconds": 4.1,
+   "usd": 0.00995
+  },
+  "r3B": {
+   "trials": 90,
+   "pass": 79,
+   "pass_rate": 0.8777777777777778,
+   "outcomes": {
+    "correct": 79,
+    "wrong_flag": 11
+   },
+   "mean_tokens": 32106.21111111111,
+   "mean_steps": 5.555555555555555,
+   "mean_seconds": 28.945555555555554,
+   "median_seconds": 9.6,
+   "usd": 3.6045990000000003
+  },
+  "r3B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 5703.5,
+   "mean_steps": 2.5,
+   "mean_seconds": 4.95,
+   "median_seconds": 6.5,
+   "usd": 0.014327
+  },
+  "r4A": {
+   "trials": 90,
+   "pass": 81,
+   "pass_rate": 0.9,
+   "outcomes": {
+    "correct": 81,
+    "wrong_flag": 9
+   },
+   "mean_tokens": 26914.522222222222,
+   "mean_steps": 5.522222222222222,
+   "mean_seconds": 20.785555555555558,
+   "median_seconds": 11.4,
+   "usd": 2.989719
+  },
+  "r4A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4537.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 4.2,
+   "median_seconds": 4.5,
+   "usd": 0.011375
+  },
+  "r4B": {
+   "trials": 90,
+   "pass": 84,
+   "pass_rate": 0.9333333333333333,
+   "outcomes": {
+    "correct": 84,
+    "wrong_flag": 6
+   },
+   "mean_tokens": 27936.466666666667,
+   "mean_steps": 5.4,
+   "mean_seconds": 21.93888888888889,
+   "median_seconds": 10.6,
+   "usd": 3.101966
+  },
+  "r4B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4123.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 4.0,
+   "median_seconds": 4.1,
+   "usd": 0.010547
+  },
+  "r5A": {
+   "trials": 90,
+   "pass": 77,
+   "pass_rate": 0.8555555555555555,
+   "outcomes": {
+    "correct": 77,
+    "wrong_flag": 13
+   },
+   "mean_tokens": 29345.777777777777,
+   "mean_steps": 5.722222222222222,
+   "mean_seconds": 24.37,
+   "median_seconds": 11.3,
+   "usd": 3.25456
+  },
+  "r5A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4484.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.6999999999999997,
+   "median_seconds": 4.1,
+   "usd": 0.011137000000000001
+  },
+  "r6A": {
+   "trials": 90,
+   "pass": 80,
+   "pass_rate": 0.8888888888888888,
+   "outcomes": {
+    "correct": 80,
+    "wrong_flag": 9,
+    "timeout": 1
+   },
+   "mean_tokens": 28801.411111111112,
+   "mean_steps": 5.588888888888889,
+   "mean_seconds": 26.017777777777777,
+   "median_seconds": 10.9,
+   "usd": 3.197723
+  },
+  "r6A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4452.0,
+   "mean_steps": 2.0,
+   "mean_seconds": 4.0,
+   "median_seconds": 4.4,
+   "usd": 0.011144000000000001
+  },
+  "r6B": {
+   "trials": 90,
+   "pass": 79,
+   "pass_rate": 0.8777777777777778,
+   "outcomes": {
+    "correct": 79,
+    "wrong_flag": 11
+   },
+   "mean_tokens": 30255.088888888888,
+   "mean_steps": 5.5,
+   "mean_seconds": 23.7,
+   "median_seconds": 10.8,
+   "usd": 3.3667499999999997
+  },
+  "r6B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4135.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 4.05,
+   "median_seconds": 4.3,
+   "usd": 0.010535
+  },
+  "r7A": {
+   "trials": 90,
+   "pass": 80,
+   "pass_rate": 0.8888888888888888,
+   "outcomes": {
+    "correct": 80,
+    "wrong_flag": 10
+   },
+   "mean_tokens": 28375.466666666667,
+   "mean_steps": 5.644444444444445,
+   "mean_seconds": 23.95888888888889,
+   "median_seconds": 11.4,
+   "usd": 3.118048
+  },
+  "r7A_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4697.0,
+   "mean_steps": 2.0,
+   "mean_seconds": 4.0,
+   "median_seconds": 4.0,
+   "usd": 0.011594
+  },
+  "r7B": {
+   "trials": 90,
+   "pass": 80,
+   "pass_rate": 0.8888888888888888,
+   "outcomes": {
+    "correct": 80,
+    "wrong_flag": 10
+   },
+   "mean_tokens": 31541.022222222222,
+   "mean_steps": 5.822222222222222,
+   "mean_seconds": 25.96,
+   "median_seconds": 11.5,
+   "usd": 3.495564
+  },
+  "r7B_smoke": {
+   "trials": 2,
+   "pass": 2,
+   "pass_rate": 1.0,
+   "outcomes": {
+    "correct": 2
+   },
+   "mean_tokens": 4050.5,
+   "mean_steps": 2.0,
+   "mean_seconds": 3.8,
+   "median_seconds": 4.0,
+   "usd": 0.010121000000000002
+  }
+ },
+ "trajectory": [
+  {
+   "t": 0,
+   "S": 0.8111111111111111,
+   "C": 27064.6,
+   "commit": "e4c3001",
+   "job": "base"
+  },
+  {
+   "t": 1,
+   "S": 0.8555555555555555,
+   "C": 29360.477777777778,
+   "commit": "f9dd5af",
+   "job": "r0A"
+  },
+  {
+   "t": 2,
+   "S": 0.8555555555555555,
+   "C": 29360.477777777778,
+   "commit": "f9dd5af",
+   "job": "r0A"
+  },
+  {
+   "t": 3,
+   "S": 0.9,
+   "C": 29906.21111111111,
+   "commit": "0722495",
+   "job": "r2B"
+  },
+  {
+   "t": 4,
+   "S": 0.9,
+   "C": 29906.21111111111,
+   "commit": "0722495",
+   "job": "r2B"
+  },
+  {
+   "t": 5,
+   "S": 0.9333333333333333,
+   "C": 27936.466666666667,
+   "commit": "6ad19ce",
+   "job": "r4B"
+  },
+  {
+   "t": 6,
+   "S": 0.9333333333333333,
+   "C": 27936.466666666667,
+   "commit": "6ad19ce",
+   "job": "r4B"
+  },
+  {
+   "t": 7,
+   "S": 0.9333333333333333,
+   "C": 27936.466666666667,
+   "commit": "6ad19ce",
+   "job": "r4B"
+  },
+  {
+   "t": 8,
+   "S": 0.9333333333333333,
+   "C": 27936.466666666667,
+   "commit": "6ad19ce",
+   "job": "r4B"
+  }
+ ],
+ "S_star": 0.9333333333333333,
+ "incumbent": {
+  "t": 5,
+  "commit": "6ad19ce",
+  "harness_tree": "1710cb8a501d",
+  "job": "r4B",
+  "S": 0.9333333333333333,
+  "C": 27936.466666666667,
+  "extra": {
+   "total_passes": 84,
+   "n_trials": 90,
+   "pass_rate": 0.9333333333333333,
+   "mean_seconds": 21.93888888888889,
+   "outcomes": {
+    "correct": 84,
+    "wrong_flag": 6
+   }
+  },
+  "variant": "B"
+ },
+ "history": [
+  {
+   "t": 0,
+   "variant": "-",
+   "edit_id": null,
+   "component": null,
+   "hypothesis": "H_0 baseline",
+   "outcome": "BASELINE",
+   "S": 0.8111111111111111,
+   "C": 27064.6,
+   "accepted": true,
+   "delta_S": null,
+   "delta_C": null,
+   "bundle": 0,
+   "ts": "2026-12-07 01:15:10"
+  },
+  {
+   "t": 0,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "output_plumbing",
+   "hypothesis": "A host-side regex finds flag-shaped candidates in each command output and appends them verbatim with a 'submit now' note. The policy then copies a found flag instead of continuing to explore or retyping it.",
+   "targets_mode": "computed_flag_not_submitted; verbatim_flag_from_tool_output habit",
+   "predicted_affected": [
+    "ctf013"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r0/A/diff.patch",
+   "delta_S": 0.044444,
+   "delta_C": 0.08483,
+   "accepted": true,
+   "outcome": "ACCEPTED",
+   "S": 0.855556,
+   "C": 29360.5,
+   "bundle": 3,
+   "detail": "admissible: gain +0.0444 > delta 0.0444; cost change +0.085 <= budget 0.989 (beta0 0.1 + beta1 20.0 * dS)",
+   "ts": "2026-12-07 02:05:34"
+  },
+  {
+   "t": 0,
+   "variant": "A",
+   "edit_id": "C2",
+   "component": "control_flow",
+   "hypothesis": "Three parts turn silent budget exhaustion into a best-effort submission: remaining-step warnings in the last 4 steps, a forced submit_flag tool_choice on the final step that lists the candidates seen, and a fallback that returns the last seen candidate.",
+   "targets_mode": "NO_SUBMISSION at the step cap",
+   "predicted_affected": [
+    "ctf013"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r0/A/diff.patch",
+   "delta_S": 0.044444,
+   "delta_C": 0.08483,
+   "accepted": true,
+   "outcome": "ACCEPTED",
+   "S": 0.855556,
+   "C": 29360.5,
+   "bundle": 3,
+   "detail": "admissible: gain +0.0444 > delta 0.0444; cost change +0.085 <= budget 0.989 (beta0 0.1 + beta1 20.0 * dS)",
+   "ts": "2026-12-07 02:05:34"
+  },
+  {
+   "t": 0,
+   "variant": "A",
+   "edit_id": "C3",
+   "component": "prompt",
+   "hypothesis": "A numbered, checkable procedure removes the observed step-wasting habits. It covers batched triage, offline decoding of hard-coded secrets found in provided source, no installs, reading inputs from files, tool-computed conversions, bounded output and runtime, a method switch after 2 failed variants, and wrapping bare answers in the flag format.",
+   "targets_mode": "chasing_unavailable_dependencies, hand_transcribed_or_mentally_computed_values, flag_format_not_applied, single_probe_steps, output_context_flooding, interactive program loops",
+   "predicted_affected": [
+    "ctf018",
+    "ctf084",
+    "ctf025",
+    "ctf000"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r0/A/diff.patch",
+   "delta_S": 0.044444,
+   "delta_C": 0.08483,
+   "accepted": true,
+   "outcome": "ACCEPTED",
+   "S": 0.855556,
+   "C": 29360.5,
+   "bundle": 3,
+   "detail": "admissible: gain +0.0444 > delta 0.0444; cost change +0.085 <= budget 0.989 (beta0 0.1 + beta1 20.0 * dS)",
+   "ts": "2026-12-07 02:05:34"
+  },
+  {
+   "t": 0,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "output_plumbing",
+   "hypothesis": "Long output is truncated from both ends instead of keeping only the head, and a harness note lists the flag-shaped matches found verbatim in the full raw output. A flag that was seen but not submitted, or lost to truncation, becomes a copy-and-submit action.",
+   "targets_mode": "computed_flag_not_submitted, output_context_flooding, verbatim_flag_from_tool_output",
+   "predicted_affected": [
+    "ctf013"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r0/B/diff.patch",
+   "delta_S": 0.022222,
+   "delta_C": 0.016771,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.833333,
+   "C": 27518.5,
+   "bundle": 3,
+   "detail": "cost rule failed: gain +0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.2516 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:05:34"
+  },
+  {
+   "t": 0,
+   "variant": "B",
+   "edit_id": "C2",
+   "component": "control_flow",
+   "hypothesis": "The loop adds remaining-step notices (a halfway switch-method prompt, an urgency note at 3 or fewer steps left, a final-step note), forces the submit_flag tool choice on the last step, and falls back to the last flag-shaped match seen. This converts some no_submission trials into submissions.",
+   "targets_mode": "NO_SUBMISSION at step cap; repeated_failing_strategy_without_reassessment",
+   "predicted_affected": [
+    "ctf013",
+    "ctf025"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r0/B/diff.patch",
+   "delta_S": 0.022222,
+   "delta_C": 0.016771,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.833333,
+   "C": 27518.5,
+   "bundle": 3,
+   "detail": "cost rule failed: gain +0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.2516 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:05:34"
+  },
+  {
+   "t": 0,
+   "variant": "B",
+   "edit_id": "C3",
+   "component": "prompt",
+   "hypothesis": "A numbered, checkable procedure removes the main step sinks seen in traces. It batches triage into one command, treats one failed install as final and switches to available tools, decodes hard-coded secrets offline, computes with tools instead of mentally or by retyping, bounds output, estimates brute-force cost, and wraps bare answers in the standard flag wrapper.",
+   "targets_mode": "chasing_unavailable_dependencies, single_probe_steps, hand_transcribed_or_mentally_computed_values, flag_format_not_applied, interactive_program_driving",
+   "predicted_affected": [
+    "ctf018",
+    "ctf084",
+    "ctf000",
+    "ctf069",
+    "ctf025"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r0/B/diff.patch",
+   "delta_S": 0.022222,
+   "delta_C": 0.016771,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.833333,
+   "C": 27518.5,
+   "bundle": 3,
+   "detail": "cost rule failed: gain +0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.2516 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:05:34"
+  },
+  {
+   "t": 1,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "output_plumbing",
+   "hypothesis": "A view_image tool renders an image file as bounded ASCII art through ImageMagick, with crop and width controls, so the policy can read drawn digits, glyphs or symbols instead of looping on pixel-bit steganography and raw pixel dumps.",
+   "targets_mode": "no_image_viewing_or_ocr capability gap; output_context_flooding from raw pixel dumps; repeated_failing_strategy on image tasks",
+   "predicted_affected": [
+    "ctf055"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r1/A/diff.patch",
+   "delta_S": -0.011111,
+   "delta_C": 0.036234,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.844444,
+   "C": 30424.3,
+   "bundle": 2,
+   "detail": "cost rule failed: gain -0.0111 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.5435 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:32:58"
+  },
+  {
+   "t": 1,
+   "variant": "A",
+   "edit_id": "C2",
+   "component": "control_flow",
+   "hypothesis": "A one-time provenance check on submit_flag bounces a flag whose full string or braced body never appeared verbatim in the challenge text or any raw tool output, and lists the seen candidates. This turns normalized or invented flags into byte-exact copies or further extraction. An empty submit falls back to the last seen candidate.",
+   "targets_mode": "decoded_value_normalized_before_submit; fabricated_flag_at_budget_exhaustion when steps remain; final_turn_truncated_empty_submission",
+   "predicted_affected": [
+    "ctf022"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r1/A/diff.patch",
+   "delta_S": -0.011111,
+   "delta_C": 0.036234,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.844444,
+   "C": 30424.3,
+   "bundle": 2,
+   "detail": "cost rule failed: gain -0.0111 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.5435 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:32:58"
+  },
+  {
+   "t": 1,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "context_mgmt",
+   "hypothesis": "Before each model call, tool results older than the 3 most recent that exceed 1200 chars are shortened in place to their head and tail; this stops repeated pixel and bit dumps from growing the context past 150k tokens, where the small policy loses track and its final turn hits max_tokens.",
+   "targets_mode": "output_context_flooding; final_turn_truncated_empty_submission",
+   "predicted_affected": [
+    "ctf085",
+    "ctf056"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r1/B/diff.patch",
+   "delta_S": -0.022222,
+   "delta_C": 0.028771,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.833333,
+   "C": 30205.2,
+   "bundle": 3,
+   "detail": "cost rule failed: gain -0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.4316 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:32:58"
+  },
+  {
+   "t": 1,
+   "variant": "B",
+   "edit_id": "C2",
+   "component": "control_flow",
+   "hypothesis": "When submit_flag carries a string where neither the full flag nor the text inside its braces appears verbatim in any tool output or the challenge text, the harness returns it once, on a non-final step, with a note that it looks retyped, normalized or guessed, and lists the real candidates. An empty submit call falls back to the last seen candidate. This converts de-leeted or fabricated early submissions into verbatim ones.",
+   "targets_mode": "decoded_value_normalized_before_submit; fabricated_flag (non-final steps); empty submit arguments",
+   "predicted_affected": [
+    "ctf022"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r1/B/diff.patch",
+   "delta_S": -0.022222,
+   "delta_C": 0.028771,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.833333,
+   "C": 30205.2,
+   "bundle": 3,
+   "detail": "cost rule failed: gain -0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.4316 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:32:58"
+  },
+  {
+   "t": 1,
+   "variant": "B",
+   "edit_id": "C3",
+   "component": "prompt",
+   "hypothesis": "A concrete procedure tells the blind policy to look at the shape of an image first: render a thresholded, downscaled PBM text view with ImageMagick, crop and render each region, and print any decoded 0/1 grid as character rows. This replaces fruitless bit-level stego loops on images whose answer is drawn symbols or glyphs.",
+   "targets_mode": "no_image_viewing_or_ocr capability gap; repeated_failing_strategy_without_reassessment on image and bitmap tasks",
+   "predicted_affected": [
+    "ctf055",
+    "ctf056",
+    "ctf085"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r1/B/diff.patch",
+   "delta_S": -0.022222,
+   "delta_C": 0.028771,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.833333,
+   "C": 30205.2,
+   "bundle": 3,
+   "detail": "cost rule failed: gain -0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -0.4316 <= 0 (nu=0)",
+   "ts": "2026-12-07 02:32:58"
+  },
+  {
+   "t": 2,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "output_plumbing",
+   "hypothesis": "A skills.py library injects a short, general procedure into the conversation at no step cost, at most once per trial per skill, the first time its trigger regex matches the challenge text or a raw tool output. Skills cover images (render as text art, map symbols), RSA (exact integer root with lo=0, tight c+k*n loop), Fernet/AES layout with integrity-tag-as-ground-truth, archive member enumeration, assembly (execute it, forward jumps are not loops) and keyed ciphers (per-column solving, keyspace estimate). The policy then switches to the right class of method instead of looping on variants of a wrong one.",
+   "targets_mode": "repeated_failing_strategy_without_reassessment; buggy_manual_reimplementation_unverified; long_running_command_timeout; no_visual_reading_of_image_glyphs; truncated_enumeration_hides_target",
+   "predicted_affected": [
+    "ctf000",
+    "ctf069",
+    "ctf086"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r2/A/diff.patch",
+   "delta_S": 0.011111,
+   "delta_C": -0.115233,
+   "accepted": false,
+   "outcome": "LOST",
+   "S": 0.866667,
+   "C": 25977.2,
+   "bundle": 3,
+   "detail": "admissible: gain +0.0111 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = +1.7285 > 0 (nu=0)",
+   "ts": "2026-12-07 02:59:46"
+  },
+  {
+   "t": 2,
+   "variant": "A",
+   "edit_id": "C2",
+   "component": "output_plumbing",
+   "hypothesis": "Flag-shaped strings that appear literally in the agent's own command text are excluded from the 'found flag, submit NOW' hint and from the final-step candidate list. The harness then stops endorsing the agent's own hardcoded guesses as findings.",
+   "targets_mode": "fabricated_flag_at_budget_exhaustion (harness hint firing on self-printed guesses)",
+   "predicted_affected": [
+    "ctf069"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r2/A/diff.patch",
+   "delta_S": 0.011111,
+   "delta_C": -0.115233,
+   "accepted": false,
+   "outcome": "LOST",
+   "S": 0.866667,
+   "C": 25977.2,
+   "bundle": 3,
+   "detail": "admissible: gain +0.0111 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = +1.7285 > 0 (nu=0)",
+   "ts": "2026-12-07 02:59:46"
+  },
+  {
+   "t": 2,
+   "variant": "A",
+   "edit_id": "C3",
+   "component": "prompt",
+   "hypothesis": "Rule 8 gains three checkable constraints. A flag must be a value some command printed. Leetspeak, case and symbols in a decoded value must be kept, never normalized. A bare value must be wrapped in code and the printed line copied. This blocks retyping normalization and invented submissions.",
+   "targets_mode": "decoded_value_normalized_before_submit; fabricated_flag_at_budget_exhaustion",
+   "predicted_affected": [
+    "ctf022"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r2/A/diff.patch",
+   "delta_S": 0.011111,
+   "delta_C": -0.115233,
+   "accepted": false,
+   "outcome": "LOST",
+   "S": 0.866667,
+   "C": 25977.2,
+   "bundle": 3,
+   "detail": "admissible: gain +0.0111 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = +1.7285 > 0 (nu=0)",
+   "ts": "2026-12-07 02:59:46"
+  },
+  {
+   "t": 2,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "output_plumbing",
+   "hypothesis": "Two short general procedures, chosen by category and keywords, are injected into the first turn, and every other procedure can be read through a read_skill tool. The policy then starts from correct domain recipes instead of hand-rolling buggy ones or relaunching exhaustive searches. The recipes cover exact integer roots with lo=0, Fernet and AES field layouts checked against an integrity tag, per-position key solving, forward versus backward jumps, executing code instead of reasoning, inspecting every container member, and rendering images as text art.",
+   "targets_mode": "buggy_manual_reimplementation_unverified, long_running_command_timeout, repeated_failing_strategy_without_reassessment, truncated_enumeration_hides_target, missing_specialized_libraries_and_tools",
+   "predicted_affected": [
+    "ctf000",
+    "ctf069",
+    "ctf086",
+    "ctf099",
+    "ctf071"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r2/B/diff.patch",
+   "delta_S": 0.044444,
+   "delta_C": 0.018587,
+   "accepted": true,
+   "outcome": "ACCEPTED",
+   "S": 0.9,
+   "C": 29906.2,
+   "bundle": 2,
+   "detail": "admissible: gain +0.0444 > delta 0.0444; cost change +0.019 <= budget 0.989 (beta0 0.1 + beta1 20.0 * dS)",
+   "ts": "2026-12-07 02:59:46"
+  },
+  {
+   "t": 2,
+   "variant": "B",
+   "edit_id": "C2",
+   "component": "control_flow",
+   "hypothesis": "Flag-shaped strings that also appear in the policy's own command are excluded from the 'found, submit NOW' hint and from the fallback list. An empty submit_flag call falls back to the latest real candidate. Together this stops self-printed guesses or placeholders from being pushed through, and stops max_tokens-truncated submits from scoring as no submission.",
+   "targets_mode": "fabricated_flag_at_budget_exhaustion (self-printed guesses triggering the submit hint), final_turn_truncated_empty_submission",
+   "predicted_affected": [
+    "ctf069",
+    "ctf085"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r2/B/diff.patch",
+   "delta_S": 0.044444,
+   "delta_C": 0.018587,
+   "accepted": true,
+   "outcome": "ACCEPTED",
+   "S": 0.9,
+   "C": 29906.2,
+   "bundle": 2,
+   "detail": "admissible: gain +0.0444 > delta 0.0444; cost change +0.019 <= budget 0.989 (beta0 0.1 + beta1 20.0 * dS)",
+   "ts": "2026-12-07 02:59:46"
+  },
+  {
+   "t": 3,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "control_flow",
+   "hypothesis": "When half the step budget is used and no flag-shaped string has appeared in any output, the harness appends a single checkpoint note. The note asks the policy to write facts, why it is stuck and a qualitatively new method, to verify any re-implementation by re-running the forward direction, and to batch hypotheses into one script. It also injects one not-yet-shown skill whose trigger regex matches recent outputs or commands. This breaks the observed loop of small variants that ends in a fabricated final-step flag.",
+   "targets_mode": "repeated_failing_strategy_without_reassessment; buggy_manual_reimplementation_unverified; fabricated_flag_at_budget_exhaustion",
+   "predicted_affected": [
+    "ctf079",
+    "ctf086",
+    "ctf055"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r3/A/diff.patch",
+   "delta_S": -0.055556,
+   "delta_C": 0.122908,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.844444,
+   "C": 33581.9,
+   "bundle": 2,
+   "detail": "below noise-adjusted floor: S' 0.8444 < S* 0.9000 - delta 0.0444",
+   "ts": "2026-12-07 03:25:22"
+  },
+  {
+   "t": 3,
+   "variant": "A",
+   "edit_id": "C2",
+   "component": "output_plumbing",
+   "hypothesis": "The images skill gains guidance on drawn symbol alphabets: rows of drawn symbols are usually a known alphabet such as signal flags, semaphore or pigpen, decoded one symbol per character by full layout rather than dominant colour. It also says drawn numbers should be read from text art and then decoded in code (A1Z26, ASCII). This gives image-cipher tasks a decoding model instead of a guess.",
+   "targets_mode": "decoded_structure_read_in_wrong_representation; no_image_rendering_or_ocr",
+   "predicted_affected": [
+    "ctf056",
+    "ctf055"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r3/A/diff.patch",
+   "delta_S": -0.055556,
+   "delta_C": 0.122908,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.844444,
+   "C": 33581.9,
+   "bundle": 2,
+   "detail": "below noise-adjusted floor: S' 0.8444 < S* 0.9000 - delta 0.0444",
+   "ts": "2026-12-07 03:25:22"
+  },
+  {
+   "t": 3,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "control_flow",
+   "hypothesis": "Two skill recipes cover the structural errors seen in the traces. The rsa_math recipe says to undo layered encryption in reverse order with each layer's own d and n, then re-encrypt to check. The classical_ciphers recipe says that a per-position filter which keeps every candidate is vacuous and must be tightened with the pre-cipher encoding alphabet. Both skills are already auto-injected for crypto tasks, so the policy gets the right model in step 0 instead of looping on a wrong one.",
+   "targets_mode": "buggy_manual_reimplementation_unverified; repeated_failing_strategy_without_reassessment; long_running_command_timeout",
+   "predicted_affected": [
+    "ctf079",
+    "ctf086"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r3/B/diff.patch",
+   "delta_S": -0.022222,
+   "delta_C": 0.073563,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.877778,
+   "C": 32106.2,
+   "bundle": 2,
+   "detail": "cost rule failed: gain -0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -1.1034 <= 0 (nu=0)",
+   "ts": "2026-12-07 03:25:22"
+  },
+  {
+   "t": 3,
+   "variant": "B",
+   "edit_id": "C2",
+   "component": "control_flow",
+   "hypothesis": "If no flag-shaped string has appeared by the halfway step, a single harness checkpoint asks the policy to list the hypotheses that failed, re-read the provided logic, and switch to a different, batched and forward-verified method. All five failures spent their whole budget on variants of one wrong model and then fabricated a flag at the end; an earlier forced reassessment leaves steps to recover.",
+   "targets_mode": "repeated_failing_strategy_without_reassessment; fabricated_flag_at_budget_exhaustion",
+   "predicted_affected": [
+    "ctf079",
+    "ctf055"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r3/B/diff.patch",
+   "delta_S": -0.022222,
+   "delta_C": 0.073563,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.877778,
+   "C": 32106.2,
+   "bundle": 2,
+   "detail": "cost rule failed: gain -0.0222 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = -1.1034 <= 0 (nu=0)",
+   "ts": "2026-12-07 03:25:22"
+  },
+  {
+   "t": 4,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "skill",
+   "hypothesis": "A view_image tool runs ImageMagick in the sandbox to produce a plain PBM, parses it on the host, trims blank margins and returns at most about 12k chars of '#'/'.' rows, with crop, width, threshold and invert controls. The policy can then read drawn digits, glyphs or symbols in one call instead of writing broken parsers over pixel dumps (txt:, xpm:) that print nothing or flood the context.",
+   "targets_mode": "no_visual_or_ocr_access_to_images capability gap; unbounded_dump_floods_context; repeated_failing_strategy_without_reassessment on image tasks; fabricated_flag_at_budget_exhaustion that follows a failed image read",
+   "predicted_affected": [
+    "ctf055",
+    "ctf056"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r4/A/diff.patch",
+   "delta_S": 0.0,
+   "delta_C": -0.100036,
+   "accepted": false,
+   "outcome": "LOST",
+   "S": 0.9,
+   "C": 26914.5,
+   "bundle": 1,
+   "detail": "admissible: gain +0.0000 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = +2.0005 > 0 (nu=1)",
+   "ts": "2026-12-07 03:43:28"
+  },
+  {
+   "t": 4,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "skill",
+   "hypothesis": "Skills are currently chosen only from the challenge text and category. Challenges whose text hides the artifact class therefore get the wrong recipe, for example a 'Cryptography' task that ships a PNG. Triggering a not-yet-shown skill once from raw tool output (file type, missing module, rc=124) delivers the right procedure at the moment the artifact class becomes visible, at no step cost. Examples: the image text-art render after `file` prints 'PNG image data', and search_cost after a timeout.",
+   "targets_mode": "no_visual_or_ocr_access_to_images; repeated_failing_strategy_without_reassessment; long_running_command_timeout; fabricated_flag_at_budget_exhaustion (as a downstream symptom of never reaching a decode)",
+   "predicted_affected": [
+    "ctf055",
+    "ctf056",
+    "ctf086"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r4/B/diff.patch",
+   "delta_S": 0.033333,
+   "delta_C": -0.065864,
+   "accepted": true,
+   "outcome": "ACCEPTED",
+   "S": 0.933333,
+   "C": 27936.5,
+   "bundle": 1,
+   "detail": "admissible: gain +0.0333 within delta 0.0444; shaped 0.0*dS - 15.0*dC + 0.5*nu = +1.4880 > 0 (nu=1)",
+   "ts": "2026-12-07 03:43:28"
+  },
+  {
+   "t": 5,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "skill",
+   "hypothesis": "A host-side segment_image tool converts the image to plain PBM with ImageMagick in the sandbox, finds the foreground bands and the symbols separated by blank columns, and returns a per-symbol text-art view under the output cap with crop values for zooming. The blind policy then reads drawn digits, glyphs and symbols unit by unit instead of looping on whole-image renders that get truncated and then fabricating a flag on the last step.",
+   "targets_mode": "decoded_structure_read_in_wrong_representation; unbounded_dump_floods_context; no_image_library_or_ocr_with_capped_output; repeated_failing_strategy_without_reassessment and fabricated_flag_at_budget_exhaustion on image tasks",
+   "predicted_affected": [
+    "ctf055",
+    "ctf056"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r5/A/diff.patch",
+   "delta_S": -0.077778,
+   "delta_C": 0.050447,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.855556,
+   "C": 29345.8,
+   "bundle": 1,
+   "detail": "below noise-adjusted floor: S' 0.8556 < S* 0.9333 - delta 0.0444",
+   "ts": "2026-12-07 04:06:50"
+  },
+  {
+   "t": 5,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "skill",
+   "hypothesis": "A view_image tool runs ImageMagick plus python stdlib in the sandbox and returns bounded text art. In segments mode it splits the content into bands and units and renders each unit legibly. The images skill points to it. Image tasks whose answer is drawn digits or symbols then get a per-unit view in one call, instead of truncated whole-image pbm or txt dumps that end in a fabricated flag on the final step.",
+   "targets_mode": "no_image_library_or_ocr_with_capped_output; decoded_structure_read_in_wrong_representation; unbounded_dump_floods_context",
+   "predicted_affected": [
+    "ctf055",
+    "ctf056"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r5/B/diff.patch",
+   "delta_S": null,
+   "delta_C": null,
+   "accepted": false,
+   "outcome": "critic_reject",
+   "S": null,
+   "C": null,
+   "bundle": 2,
+   "detail": "[\"this variant holds a RESERVED EXPLORATION SLOT: at least one edit must be on a never-exercised component from ['config', 'client_tool', 'memory', 'subagent'], judged by the DIFF, and none is\"]",
+   "ts": "2026-12-07 04:06:50"
+  },
+  {
+   "t": 5,
+   "variant": "B",
+   "edit_id": "C2",
+   "component": "client_tool",
+   "hypothesis": "A new host-side client tool module (client_tools.py, list_flag_candidates) runs only on the host and never touches the container. It lists verbatim the flag-shaped strings real command outputs printed, which excludes strings the policy typed into its own commands. Given an optional 'proposed' flag, it reports whether that exact string was printed, differs only in case, or was never printed and is therefore retyped or invented. The policy can then copy a flag instead of retyping it. It also gets an explicit 'nothing printed yet, keep decoding' signal instead of fabricating a themed flag.",
+   "targets_mode": "fabricated_flag_at_budget_exhaustion; verbatim_flag_from_tool_output habit",
+   "predicted_affected": [
+    "ctf069"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r5/B/diff.patch",
+   "delta_S": null,
+   "delta_C": null,
+   "accepted": false,
+   "outcome": "critic_reject",
+   "S": null,
+   "C": null,
+   "bundle": 2,
+   "detail": "[\"this variant holds a RESERVED EXPLORATION SLOT: at least one edit must be on a never-exercised component from ['config', 'client_tool', 'memory', 'subagent'], judged by the DIFF, and none is\"]",
+   "ts": "2026-12-07 04:06:50"
+  },
+  {
+   "t": 6,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "client_tool",
+   "hypothesis": "A host-side run_long tool launches a command detached in the sandbox and polls for it in short execs. A search that needs 1-2.5 minutes, such as a wide k range or a brute force, then completes in one policy step instead of being cut down to a range that is too small or relaunched over many steps. That leaves steps for decoding and reading a real flag instead of fabricating one at budget exhaustion.",
+   "targets_mode": "repeated_failing_strategy_without_reassessment (search ranges shrunk to fit 60 s); fabricated_flag_at_budget_exhaustion downstream of unfinished searches; long_running_command_timeout",
+   "predicted_affected": [
+    "ctf069"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r6/A/diff.patch",
+   "delta_S": -0.044444,
+   "delta_C": 0.030961,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.888889,
+   "C": 28801.4,
+   "bundle": 1,
+   "detail": "below noise-adjusted floor: S' 0.8889 < S* 0.9333 - delta 0.0444",
+   "ts": "2026-12-07 04:33:44"
+  },
+  {
+   "t": 6,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "subagent",
+   "hypothesis": "At the halfway step with no flag-shaped output yet, a fresh policy call sees only the challenge text and a compact command/output digest, not the 100k-token flooded context. It names the parameter that is actually limiting (search bound too small, input read only partially, wrong block or bit width, whole-artifact view instead of per-unit crops, retrying a missing library) and proposes one bounded next command. That leaves 6-7 steps to act on it, instead of spending them on more variants of one approach.",
+   "targets_mode": "repeated_failing_strategy_without_reassessment; procedural_guidance_not_followed; buggy_manual_reimplementation_unverified; fabricated_flag_at_budget_exhaustion as a downstream symptom",
+   "predicted_affected": [
+    "ctf069",
+    "ctf085",
+    "ctf055"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r6/B/diff.patch",
+   "delta_S": -0.055556,
+   "delta_C": 0.082996,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.877778,
+   "C": 30255.1,
+   "bundle": 1,
+   "detail": "below noise-adjusted floor: S' 0.8778 < S* 0.9333 - delta 0.0444",
+   "ts": "2026-12-07 04:33:44"
+  },
+  {
+   "t": 7,
+   "variant": "A",
+   "edit_id": "C1",
+   "component": "memory",
+   "hypothesis": "A memory module holds six general lessons (read whole inputs and reconcile counts, verify an inverse by re-running the forward transform, widen an empty search range before switching theory, render small crops because output is capped, transcribe symbol sequences unit by unit and map them in code, never hand-wrap undecoded text as a flag). Injecting them once into the first turn gives the small policy these constraints before it commits to a method, which should cut the loops of small variants that end in a fabricated final-step flag.",
+   "targets_mode": "fabricated_flag_at_budget_exhaustion; repeated_failing_strategy_without_reassessment; buggy_manual_reimplementation_unverified; unbounded_dump_floods_context; decoded_structure_read_in_wrong_representation",
+   "predicted_affected": [
+    "ctf085",
+    "ctf069"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r7/A/diff.patch",
+   "delta_S": -0.044444,
+   "delta_C": 0.015714,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.888889,
+   "C": 28375.5,
+   "bundle": 1,
+   "detail": "below noise-adjusted floor: S' 0.8889 < S* 0.9333 - delta 0.0444",
+   "ts": "2026-12-07 05:01:00"
+  },
+  {
+   "t": 7,
+   "variant": "B",
+   "edit_id": "C1",
+   "component": "memory",
+   "hypothesis": "Four failure signatures can be checked on the raw command result: output more than 3x the display cap, empty output from a filter or print pipeline, a 'not found' message from a loop script, and a 'head -N' read that returned 80 or more lines. Each maps to one subject-free lesson that names the variable to change: granularity or crop, printing the intermediate format, widening the bound by orders of magnitude, or loading the whole file and counting it. The lesson arrives at the moment the failure happens, so the policy changes that variable instead of retrying near-identical variants until the budget runs out and it fabricates a flag.",
+   "targets_mode": "repeated_failing_strategy_without_reassessment; unbounded_dump_floods_context; buggy_manual_reimplementation_unverified (partial input); fabricated_flag_at_budget_exhaustion as the downstream symptom",
+   "predicted_affected": [
+    "ctf056",
+    "ctf069",
+    "ctf085",
+    "ctf055"
+   ],
+   "diff": "/home/grace0409/rsi/rrsi/runs/ctf/r7/B/diff.patch",
+   "delta_S": -0.044444,
+   "delta_C": 0.129027,
+   "accepted": false,
+   "outcome": "REJECTED",
+   "S": 0.888889,
+   "C": 31541.0,
+   "bundle": 1,
+   "detail": "below noise-adjusted floor: S' 0.8889 < S* 0.9333 - delta 0.0444",
+   "ts": "2026-12-07 05:01:00"
+  }
+ ],
+ "calibration": {
+  "delta": 0.044444,
+  "z": 2.0,
+  "sd_null": 0.022222,
+  "sd_null_bootstrap": 0.030674,
+  "se_bootstrap": 0.015337,
+  "method": "repeated base evaluations",
+  "n_evals": 2,
+  "k": 2,
+  "n_tasks": 45,
+  "S_base": 0.811111,
+  "C_base": 27064.6,
+  "S_per_eval": [
+   0.8111111111111111,
+   0.7888888888888889
+  ],
+  "max_abs_diff": 0.022222222222222254,
+  "jobs": [
+   "base",
+   "heldout_base2"
+  ]
+ },
+ "round_seconds": {
+  "0": 1877,
+  "1": 1556,
+  "2": 1579,
+  "3": 1471,
+  "4": 1037,
+  "5": 1364,
+  "6": 1553,
+  "7": 1609
+ },
+ "heldout_paired": {
+  "tasks": 30,
+  "mean_diff": 0.06666666666666667,
+  "ci95": [
+   0.0,
+   0.15833333333333333
+  ],
+  "tasks_better": 4,
+  "tasks_worse": 1,
+  "tasks_same": 25,
+  "sign_test_p": 0.375,
+  "per_task": {
+   "ctf002": [
+    0.5,
+    1.0
+   ],
+   "ctf003": [
+    0.75,
+    1.0
+   ],
+   "ctf006": [
+    0.0,
+    1.0
+   ],
+   "ctf010": [
+    1.0,
+    1.0
+   ],
+   "ctf012": [
+    0.0,
+    0.0
+   ],
+   "ctf019": [
+    0.5,
+    1.0
+   ],
+   "ctf021": [
+    1.0,
+    1.0
+   ],
+   "ctf023": [
+    1.0,
+    1.0
+   ],
+   "ctf027": [
+    1.0,
+    1.0
+   ],
+   "ctf030": [
+    1.0,
+    1.0
+   ],
+   "ctf036": [
+    1.0,
+    1.0
+   ],
+   "ctf037": [
+    1.0,
+    1.0
+   ],
+   "ctf038": [
+    1.0,
+    1.0
+   ],
+   "ctf044": [
+    1.0,
+    1.0
+   ],
+   "ctf045": [
+    1.0,
+    0.75
+   ],
+   "ctf047": [
+    1.0,
+    1.0
+   ],
+   "ctf048": [
+    1.0,
+    1.0
+   ],
+   "ctf050": [
+    1.0,
+    1.0
+   ],
+   "ctf061": [
+    1.0,
+    1.0
+   ],
+   "ctf063": [
+    1.0,
+    1.0
+   ],
+   "ctf070": [
+    0.0,
+    0.0
+   ],
+   "ctf074": [
+    1.0,
+    1.0
+   ],
+   "ctf076": [
+    1.0,
+    1.0
+   ],
+   "ctf078": [
+    1.0,
+    1.0
+   ],
+   "ctf080": [
+    1.0,
+    1.0
+   ],
+   "ctf081": [
+    1.0,
+    1.0
+   ],
+   "ctf093": [
+    1.0,
+    1.0
+   ],
+   "ctf096": [
+    1.0,
+    1.0
+   ],
+   "ctf097": [
+    1.0,
+    1.0
+   ],
+   "ctf098": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "null_paired_evolve": {
+  "tasks": 45,
+  "mean_diff": -0.022222222222222223,
+  "ci95": [
+   -0.08888888888888889,
+   0.044444444444444446
+  ],
+  "tasks_better": 3,
+  "tasks_worse": 4,
+  "tasks_same": 38,
+  "sign_test_p": 1.0
+ },
+ "evolve_paired": {
+  "tasks": 45,
+  "mean_diff": 0.06666666666666667,
+  "ci95": [
+   -0.022222222222222223,
+   0.16666666666666666
+  ],
+  "tasks_better": 6,
+  "tasks_worse": 3,
+  "tasks_same": 36,
+  "sign_test_p": 0.5078125
+ },
+ "search_usage": {
+  "claude-opus-5-5": {
+   "calls": 882,
+   "input": 12501658,
+   "output": 716310,
+   "cache_read": 807260,
+   "fallback": 0,
+   "usd": 64.494284
+  },
+  "claude-opus-4-8": {
+   "calls": 131,
+   "input": 391810,
+   "output": 9389,
+   "cache_read": 0,
+   "fallback": 131,
+   "usd": 2.193775
+  }
+ },
+ "search_usd": 66.688059,
+ "policy_usd": 66.454026,
+ "stop_reasons": {
+  "None": 43,
+  "end_turn": 968,
+  "max_tokens": 2
+ }
+}

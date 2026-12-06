@@ -1,0 +1,9 @@
+﻿e4c3001 ctf: policy Haiku 4.5 (Haiku 5.5 saturates H_0 at 95.6%)
+08b0546 ctf: official case-insensitive grading; drop tasks 7 and 15 (pilot findings)
+2b4e787 ctf domain (InterCode-CTF offline subset) + direct Anthropic client
+[rrsi:ctf] 01:06:38 baseline: 45 tasks x k=2 -> job base
+[rrsi:ctf] 01:15:10 baseline S=0.8111 C=27064.6 missing=0/90 {"total_passes": 73, "n_trials": 90, "pass_rate": 0.8111111111111111, "mean_seconds": 27.31111111111111, "outcomes": {"no_submission": 15, "correct": 73, "wrong_flag": 2}}
+[rrsi:ctf] 01:15:10 calibrated delta=0.04888 (sd_null 0.02444, z=2.0, bootstrap over trials of one base evaluation)
+[rrsi:ctf] 01:25:27 heldout base2 @ e4c3001: S=0.7889 C=23879.1 missing=0/90 {"total_passes": 71, "n_trials": 90, "pass_rate": 0.7888888888888889, "mean_seconds": 29.32777777777778, "outcomes": {"no_submission": 14, "correct": 71, "wrong_flag": 4, "timeout": 1}}
+[rrsi:ctf] 01:30:35 heldout base_heldout @ e4c3001: S=0.9167 C=15822.15 missing=0/60 {"total_passes": 55, "n_trials": 60, "pass_rate": 0.9166666666666666, "mean_seconds": 20.508333333333333, "outcomes": {"correct": 55, "no_submission": 5}}
+[rrsi:ctf] 01:30:35 calibrated delta=0.04444 (sd_null 0.02222, z=2.0, repeated base evaluations)

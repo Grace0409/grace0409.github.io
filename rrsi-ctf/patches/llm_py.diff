@@ -1,0 +1,75 @@
+diff --git a/rrsi/llm.py b/rrsi/llm.py
+index eff7605..46786bb 100644
+--- a/rrsi/llm.py
++++ b/rrsi/llm.py
+@@ -56,7 +56,47 @@ _JSON_SUFFIX = ("\n\nOutput ONLY a single valid JSON object. No prose before or
+                 "after, no markdown fences.")
+ 
+ 
++_KEY_FILE = os.path.expanduser("~/rsi/.anthropic_key")
++_direct = None
++
++
++def _direct_client():
++    """First-party client (local patch for running without Vertex AI)."""
++    global _direct
++    key = os.environ.get("ANTHROPIC_API_KEY")
++    if not key and os.path.exists(_KEY_FILE):
++        key = open(_KEY_FILE).read().strip()
++    if not key:
++        return None
++    with _clients_lock:
++        if _direct is None:
++            from anthropic import Anthropic
++            _direct = Anthropic(api_key=key, max_retries=4)
++    return _direct
++
++
++def _log_usage(model: str, resp) -> None:
++    path = os.environ.get("RRSI_USAGE_LOG")
++    if not path:
++        return
++    import json as _json
++    u = resp.usage
++    rec = {"ts": time.time(), "model": model, "role": os.environ.get("RRSI_ROLE", ""),
++           "input": u.input_tokens, "output": u.output_tokens,
++           "cache_read": getattr(u, "cache_read_input_tokens", 0) or 0,
++           "cache_write": getattr(u, "cache_creation_input_tokens", 0) or 0,
++           "served_by": getattr(resp, "model", None), "stop_reason": resp.stop_reason,
++           "fallback": any(getattr(e, "type", "") == "fallback_message"
++                           for e in (getattr(u, "iterations", None) or []))}
++    with _clients_lock:
++        with open(path, "a") as f:
++            f.write(_json.dumps(rec) + "\n")
++
++
+ def _client_for(idx: int):
++    d = _direct_client()
++    if d is not None:
++        return d
+     from anthropic import AnthropicVertex
+     if not _PROJECTS:
+         raise RuntimeError("set RRSI_VERTEX_PROJECTS to a comma-separated list of GCP "
+@@ -97,7 +137,7 @@ def generate(prompt: str, system: str | None = None, max_retries: int = 6,
+     content = ([{"type": "text", "text": cache_prefix,
+                  "cache_control": {"type": "ephemeral"}},
+                 {"type": "text", "text": prompt}] if cache_prefix else prompt)
+-    n = len(_PROJECTS)
++    n = max(1, len(_PROJECTS))
+     start = next(_rr)
+     last_err: Exception | None = None
+     for attempt in range(max_retries):
+@@ -108,7 +148,12 @@ def generate(prompt: str, system: str | None = None, max_retries: int = 6,
+                       "messages": [{"role": "user", "content": content}]}
+             if sys_prompt:
+                 kwargs["system"] = sys_prompt
+-            resp = client.messages.create(**kwargs)
++            if client is _direct:
++                resp = client.beta.messages.create(
++                    betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs)
++            else:
++                resp = client.messages.create(**kwargs)
++            _log_usage(mdl, resp)
+             text = "".join(b.text for b in resp.content
+                            if getattr(b, "type", "") == "text")
+             if text:
