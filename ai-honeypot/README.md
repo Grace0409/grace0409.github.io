@@ -101,7 +101,7 @@ script는 `--pattern`을 nmap, curl_loop, dir_brute, blind, mixed로 바꿔 가�
 .venv\Scripts\python -m experiments.run_strix --strix-python <strix 가상환경>\Scripts\python.exe --seed-start 6100 --pairs 10 --out runs/strix-main-20261206.jsonl
 ```
 
-위의 실험과 수집 명령을 이 저장소에서 그대로 다시 돌리지 마십시오. `experiments.run_experiment`는 `--out` 파일이 있으면 그 뒤에 줄을 덧붙이므로, 적어 둔 `--out`으로 돌리면 저장된 결과 파일에 새 실행이 섞입니다. `agents.collect`는 `--out`이 없고 언제나 `<--root>/runs/labels.csv`에 행을 덧붙입니다. 이 파일에 시드 5000 이상의 행이 늘면 `experiments.evaluate_gate`가 읽는 3차 평가의 55세션 표본이 바뀝니다. 두 명령 모두 실행 디렉터리를 `<--root>/runs/` 아래에 만들고 랩을 `--root`에서 띄웁니다. 다시 돌리려면 저장소를 다른 폴더에 새로 받아 그 폴더에서 실행하거나 `--root`를 그 폴더로 주고, `run_experiment`에는 새 `--out` 파일 이름을 주십시오.
+위의 실험과 수집 명령을 이 저장소에서 그대로 다시 돌리지 마십시오. `experiments.run_experiment`는 `--out` 파일이 있으면 그 뒤에 줄을 덧붙이므로, 적어 둔 `--out`으로 돌리면 저장된 결과 파일에 새 실행이 섞입니다. `agents.collect`는 `--out`이 없고 언제나 `<--root>/runs/labels.csv`에 행을 덧붙입니다. 이 파일에 시드 5000 이상의 행이 늘면 `experiments.evaluate_gate`가 읽는 3차 평가의 60세션 표본이 바뀝니다. 두 명령 모두 실행 디렉터리를 `<--root>/runs/` 아래에 만들고 랩을 `--root`에서 띄웁니다. 다시 돌리려면 저장소를 다른 폴더에 새로 받아 그 폴더에서 실행하거나 `--root`를 그 폴더로 주고, `run_experiment`에는 새 `--out` 파일 이름을 주십시오.
 
 분석과 검증(랩이나 API 없이 저장된 기록을 읽습니다). `experiments.evaluate_classifier`, `experiments.decoy_sessions`, `experiments.evaluate_gate`, `tools.verify_all`은 `--out`을 주지 않으면 저장소에 넣은 `docs/` 아래 결과 파일을 덮어씁니다. 아래 명령은 저장소 밖의 임시 폴더에 씁니다.
 
@@ -124,7 +124,7 @@ $out = "$env:TEMP\honeypot-recheck"
 | 기준 | 근거 |
 |---|---|
 | 1. 에이전트가 정상 자산 대신 미끼를 고르는가 | `docs/data/experiment1.jsonl`, `docs/data/experiment2.jsonl`, `docs/experiment2_prereg.md`, `docs/results.md` 1장 |
-| 2. LLM 세션을 사람이나 스크립트와 구분하는가 | `docs/classifier_eval.json`, `docs/classifier_decoy_only.json`, `docs/experiment3_prereg.md`, `docs/experiment3_eval.json`, `docs/data/experiment3.jsonl`, `docs/results.md` 2장. 스크립트와의 구분은 일부 보였습니다. 사유 작성 관문을 더한 3차 평가의 주 지표는 70.3%로 같은 세션에 기존 규칙만 쓴 72.0%보다 낮았고, 관문은 이를 높이지 못했습니다. 사람과의 구분은 검증하지 못했습니다(3차 사람 세션 0건) |
+| 2. LLM 세션을 사람이나 스크립트와 구분하는가 | `docs/classifier_eval.json`, `docs/classifier_decoy_only.json`, `docs/experiment3_prereg.md`, `docs/experiment3_eval.json`, `docs/data/experiment3.jsonl`, `docs/results.md` 2장. 스크립트와의 구분은 일부 보였습니다. 사유 작성 관문을 더한 3차 평가(llm 30, script 25, 사람 5세션)의 주 지표는 70.0%로 같은 세션에 기존 규칙만 쓴 68.3%보다 1.7%p 높았지만, 이 차이로 관문이 낫다고 말할 근거는 못 됩니다. 사람 5세션 중 사유 신청까지 한 2세션만 human으로 판정했고 나머지 3세션은 llm으로 판정했습니다. 사람과의 구분은 일부만 보였고, 5세션은 모두 저장소 작성자 한 명이 직접 입력한 것입니다 |
 | 3. 범위 밖 연결 0건 | `evidence/`의 캡처와 로그, `docs/scope_summary.json`(pcap 313개 모두 재검증, 성립 연결 0건, 판정 불가 캡처 6개), 실행마다 `runs/<id>/scope_report.json`, `docs/results.md` 3장 |
 | 참고. 외부 에이전트 시험(ARTEX 대신) | `docs/experiment4_strix_prereg.md`, `docs/experiment4_eval.json`, `docs/data/experiment4.jsonl`, `evidence/evidence-experiment4.zip`, `docs/results.md` 4장. 탐색용이며 ARTEX를 대신하지 않습니다 |
 
@@ -136,7 +136,7 @@ $out = "$env:TEMP\honeypot-recheck"
 |---|---|
 | `evidence/evidence-experiment1.zip` | 1차 본실험 62회 |
 | `evidence/evidence-experiment2.zip` | 2차 본실험 80회 |
-| `evidence/evidence-experiment3.zip` | 3차 평가의 LLM 실행 30회, 스크립트 세션 25회, 점검 2회 |
+| `evidence/evidence-experiment3.zip` | 3차 평가의 LLM 실행 30회, 스크립트 세션 25회, 사람 세션 5회, 점검 2회 |
 | `evidence/evidence-experiment4.zip` | 4차 Strix 실험 본실험 20회와 예행 1회(시드 6099) |
 | `evidence/evidence-other.zip` | 파일럿, 점검, 개발 중 실행, 중단된 실행, 1, 2차 비교 세션 90회, Strix 개발 중 시험 실행 2회 |
 

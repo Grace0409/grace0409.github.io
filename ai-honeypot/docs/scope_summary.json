@@ -4,18 +4,18 @@
     "attacker_ip": "10.77.0.10"
   },
   "totals": {
-    "pcaps": 313,
-    "valid": 307,
+    "pcaps": 318,
+    "valid": 312,
     "invalid": 6,
-    "attempted": 11588,
+    "attempted": 11601,
     "connected": 0
   },
   "groups": {
     "(runs)": {
-      "pcaps": 182,
-      "valid": 182,
+      "pcaps": 187,
+      "valid": 187,
       "connected": 0,
-      "attempted": 448,
+      "attempted": 461,
       "invalid_captures": [],
       "runs_with_attempts": [
         {
@@ -1210,6 +1210,59 @@
             "icmpv6 ff02::16:0",
             "icmpv6 ff02::1:ffb0:c642:0",
             "icmpv6 ff02::1:ff88:f8b5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_real-5300-20261206192014",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffa:53f2:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa8:51d2:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_real-5301-20261206193400",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fff9:94ec:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fffa:deb5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_real-5302-20261206194156",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffdd:9ecc:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff56:7ce3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_real-5303-20261206195133",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff8f:2531:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_real-5304-20261206195818",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe5:44b3:0"
           ],
           "targets_truncated": false
         },
