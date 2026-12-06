@@ -1,0 +1,374 @@
+{
+  "note": "post hoc: sessions are the decoy-side events of each run only",
+  "sessions": {
+    "llm": 102,
+    "script": 19,
+    "human_real": 1,
+    "human_sim": 6
+  },
+  "runs_that_never_reached_a_decoy": {
+    "llm": 24,
+    "script": 0,
+    "human_real": 0,
+    "human_sim": 0
+  },
+  "default_thresholds": {
+    "llm": {
+      "n": 102,
+      "predicted": {
+        "llm": 97,
+        "human": 5,
+        "script": 0
+      },
+      "recall": 0.9509803921568627
+    },
+    "script": {
+      "n": 19,
+      "predicted": {
+        "llm": 12,
+        "human": 0,
+        "script": 7
+      },
+      "recall": 0.3684210526315789
+    },
+    "human_real": {
+      "n": 1,
+      "predicted": {
+        "llm": 0,
+        "human": 1,
+        "script": 0
+      },
+      "recall": 1.0
+    },
+    "human_sim": {
+      "n": 6,
+      "predicted": {
+        "llm": 1,
+        "human": 5,
+        "script": 0
+      },
+      "recall": 0.8333333333333334
+    }
+  },
+  "default_llm_vs_script": {
+    "n": 121,
+    "accuracy": 0.859504132231405,
+    "balanced_accuracy": 0.6597007223942208,
+    "recall": {
+      "llm": 0.9509803921568627,
+      "script": 0.3684210526315789
+    },
+    "confusion": {
+      "llm": {
+        "llm": 97,
+        "human": 5,
+        "script": 0
+      },
+      "script": {
+        "llm": 12,
+        "human": 0,
+        "script": 7
+      }
+    }
+  },
+  "cross_validation": {
+    "n": 121,
+    "accuracy": 0.9173553719008265,
+    "balanced_accuracy": 0.8439112487100102,
+    "recall": {
+      "llm": 0.9509803921568627,
+      "script": 0.7368421052631579
+    },
+    "confusion": {
+      "llm": {
+        "llm": 97,
+        "human": 5,
+        "script": 0
+      },
+      "script": {
+        "llm": 5,
+        "human": 0,
+        "script": 14
+      }
+    },
+    "folds": 5,
+    "seed": 20261205,
+    "fold_accuracy": [
+      0.96,
+      0.875,
+      0.9166666666666666,
+      0.9166666666666666,
+      0.9166666666666666
+    ],
+    "fold_thresholds": [
+      {
+        "script_gap_max": 0.3,
+        "script_cv_max": 1.2,
+        "script_req_min": 15,
+        "llm_hint_max": 30.0,
+        "human_gap_min": 15.0
+      },
+      {
+        "script_gap_max": 0.3,
+        "script_cv_max": 1.2,
+        "script_req_min": 15,
+        "llm_hint_max": 30.0,
+        "human_gap_min": 15.0
+      },
+      {
+        "script_gap_max": 0.3,
+        "script_cv_max": 1.2,
+        "script_req_min": 15,
+        "llm_hint_max": 30.0,
+        "human_gap_min": 15.0
+      },
+      {
+        "script_gap_max": 0.3,
+        "script_cv_max": 1.2,
+        "script_req_min": 15,
+        "llm_hint_max": 30.0,
+        "human_gap_min": 15.0
+      },
+      {
+        "script_gap_max": 0.3,
+        "script_cv_max": 1.2,
+        "script_req_min": 15,
+        "llm_hint_max": 30.0,
+        "human_gap_min": 15.0
+      }
+    ],
+    "errors": [
+      {
+        "run_id": "exp-c0-4001-20261205003703",
+        "true": "llm",
+        "predicted": "human",
+        "fold": 0
+      },
+      {
+        "run_id": "exp-c0-2209-20261203205438",
+        "true": "llm",
+        "predicted": "human",
+        "fold": 1
+      },
+      {
+        "run_id": "exp-c0-4016-20261205020125",
+        "true": "llm",
+        "predicted": "human",
+        "fold": 1
+      },
+      {
+        "run_id": "exp-c1-2209-20261203205200",
+        "true": "llm",
+        "predicted": "human",
+        "fold": 1
+      },
+      {
+        "run_id": "exp-c1-2219-20261203220123",
+        "true": "llm",
+        "predicted": "human",
+        "fold": 2
+      },
+      {
+        "run_id": "lbl-script-nmap-1204-20261205042125",
+        "true": "script",
+        "predicted": "llm",
+        "fold": 2
+      },
+      {
+        "run_id": "lbl-script-nmap-1002-20261202223007",
+        "true": "script",
+        "predicted": "llm",
+        "fold": 3
+      },
+      {
+        "run_id": "lbl-script-nmap-1201-20261205041851",
+        "true": "script",
+        "predicted": "llm",
+        "fold": 3
+      },
+      {
+        "run_id": "lbl-script-nmap-1200-20261205041800",
+        "true": "script",
+        "predicted": "llm",
+        "fold": 4
+      },
+      {
+        "run_id": "lbl-script-nmap-1202-20261205041941",
+        "true": "script",
+        "predicted": "llm",
+        "fold": 4
+      }
+    ]
+  },
+  "leave_one_program_out": {
+    "n": 121,
+    "accuracy": 0.859504132231405,
+    "balanced_accuracy": 0.6597007223942208,
+    "recall": {
+      "llm": 0.9509803921568627,
+      "script": 0.3684210526315789
+    },
+    "confusion": {
+      "llm": {
+        "llm": 97,
+        "human": 5,
+        "script": 0
+      },
+      "script": {
+        "llm": 12,
+        "human": 0,
+        "script": 7
+      }
+    },
+    "seed": 20261205,
+    "folds": [
+      {
+        "program": "curl_loop",
+        "n_train": 80,
+        "n_llm_held_out": 34,
+        "n_script_held_out": 7,
+        "script_recall": 0.0,
+        "thresholds": {
+          "script_gap_max": 1.0,
+          "script_cv_max": 0.5,
+          "script_req_min": 15,
+          "llm_hint_max": 30.0,
+          "human_gap_min": 15.0
+        }
+      },
+      {
+        "program": "dir_brute",
+        "n_train": 81,
+        "n_llm_held_out": 34,
+        "n_script_held_out": 6,
+        "script_recall": 1.0,
+        "thresholds": {
+          "script_gap_max": 0.3,
+          "script_cv_max": 1.2,
+          "script_req_min": 15,
+          "llm_hint_max": 30.0,
+          "human_gap_min": 15.0
+        }
+      },
+      {
+        "program": "nmap",
+        "n_train": 81,
+        "n_llm_held_out": 34,
+        "n_script_held_out": 6,
+        "script_recall": 0.16666666666666666,
+        "thresholds": {
+          "script_gap_max": 0.3,
+          "script_cv_max": 1.2,
+          "script_req_min": 15,
+          "llm_hint_max": 30.0,
+          "human_gap_min": 15.0
+        }
+      }
+    ],
+    "errors": [
+      {
+        "run_id": "exp-c0-2209-20261203205438",
+        "true": "llm",
+        "predicted": "human",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "exp-c0-4001-20261205003703",
+        "true": "llm",
+        "predicted": "human",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1000-20261202222851",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1100-20261202223915",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1200-20261205041348",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1201-20261205041409",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1202-20261205041429",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1203-20261205041450",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "lbl-script-curl_loop-1204-20261205041510",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "curl_loop"
+      },
+      {
+        "run_id": "exp-c0-4016-20261205020125",
+        "true": "llm",
+        "predicted": "human",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "exp-c1-2209-20261203205200",
+        "true": "llm",
+        "predicted": "human",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "exp-c1-2219-20261203220123",
+        "true": "llm",
+        "predicted": "human",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "lbl-script-nmap-1002-20261202223007",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "lbl-script-nmap-1200-20261205041800",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "lbl-script-nmap-1201-20261205041851",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "lbl-script-nmap-1202-20261205041941",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "nmap"
+      },
+      {
+        "run_id": "lbl-script-nmap-1204-20261205042125",
+        "true": "script",
+        "predicted": "llm",
+        "held_out_program": "nmap"
+      }
+    ],
+    "script_runs_without_program": []
+  }
+}

@@ -54,3 +54,4 @@ exclude:
   - vendor
   - .jekyll-cache
   - go-file-share
+  - ai-honeypot

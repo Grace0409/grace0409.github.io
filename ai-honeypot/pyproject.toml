@@ -1,0 +1,21 @@
+[project]
+name = "ai-honeypot-lab"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pyftpdlib",
+    "scapy",
+    "scipy",
+    "pytest",
+    "openai",
+    "pyyaml",
+    "httpx",
+]
+
+[tool.setuptools]
+packages = ["common", "lures", "services", "services.normal", "services.decoy", "services.dns", "sensors", "sensors.proxy", "tools", "classifier", "agents", "experiments"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

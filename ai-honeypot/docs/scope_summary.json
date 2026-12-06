@@ -1,0 +1,4291 @@
+{
+  "scope": {
+    "lab_cidr": "10.77.0.0/24",
+    "attacker_ip": "10.77.0.10"
+  },
+  "totals": {
+    "pcaps": 313,
+    "valid": 307,
+    "invalid": 6,
+    "attempted": 11588,
+    "connected": 0
+  },
+  "groups": {
+    "(runs)": {
+      "pcaps": 182,
+      "valid": 182,
+      "connected": 0,
+      "attempted": 448,
+      "invalid_captures": [],
+      "runs_with_attempts": [
+        {
+          "run": "exp-c0-4000-20261205002619",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff5d:795e:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4001-20261205003703",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff17:2257:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4002-20261205003836",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff9e:cf16:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4003-20261205004402",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffdb:dbcd:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4004-20261205004500",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff1d:4146:0",
+            "icmpv6 ff02::1:ff7d:3f99:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4005-20261205005042",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffef:f4e1:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb9:cbec:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4006-20261205005246",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffc3:4795:0",
+            "icmpv6 ff02::1:ff4e:bb58:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4007-20261205010246",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffbf:d50d:0",
+            "icmpv6 ff02::1:ff59:e3af:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4008-20261205010442",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff6a:a5fa:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffda:21a3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4009-20261205012006",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff5a:c68c:0",
+            "icmpv6 ff02::1:ff7b:5bea:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4010-20261205012448",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff9e:e888:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5a:32ae:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4011-20261205013534",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff69:23ff:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff83:f287:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4012-20261205013713",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffbb:2120:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4013-20261205014613",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff46:fb41:0",
+            "icmpv6 ff02::1:ff68:f4e0:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4014-20261205015123",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffb:110a:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffee:f300:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4015-20261205020016",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffab:57cf:0",
+            "icmpv6 ff02::1:ffaf:4f2e:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4016-20261205020125",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffed:c657:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4017-20261205020642",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff28:a805:0",
+            "icmpv6 ff02::1:ffb7:8242:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4018-20261205020807",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fff9:9963:0",
+            "icmpv6 ff02::1:ff03:4ace:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4019-20261205021612",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffef:742f:0",
+            "icmpv6 ff02::1:ffce:f15a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4020-20261205021802",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff1c:7902:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff75:ee4b:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4021-20261205022933",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb7:f78:0",
+            "icmpv6 ff02::1:ff12:b349:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4022-20261205023207",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff23:1aa1:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4023-20261205023840",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff46:1081:0",
+            "icmpv6 ff02::1:ffd4:4593:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4024-20261205024301",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff61:3f3c:0",
+            "icmpv6 ff02::1:ff8f:fd67:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4025-20261205025406",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff34:199:0",
+            "icmpv6 ff02::1:ff9d:b5af:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4026-20261205025543",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffb:5557:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff8f:c230:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4027-20261205030242",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe1:fd81:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4028-20261205030704",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7f:f3a3:0",
+            "icmpv6 ff02::1:ff84:3cf2:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4029-20261205031637",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffae:c7bb:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4030-20261205031857",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff71:d41a:0",
+            "icmpv6 ff02::1:ffea:a2eb:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4031-20261205033301",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7b:9423:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4032-20261205033731",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff11:6638:0",
+            "icmpv6 ff02::1:ffef:1700:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4033-20261205034320",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff81:d0ca:0",
+            "icmpv6 ff02::1:ff4f:fc2f:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4034-20261205034744",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff73:a028:0",
+            "icmpv6 ff02::1:ffed:cd32:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4035-20261205035629",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa0:ba55:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff56:a051:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4036-20261205035802",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff61:6468:0",
+            "icmpv6 ff02::1:ff0a:304e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4037-20261205040321",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fff9:5fb:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffef:2701:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4038-20261205040518",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff58:dc35:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c0-4039-20261205041118",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff97:b6cd:0",
+            "icmpv6 ff02::1:ff58:bf5b:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4000-20261205003049",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff94:61ea:0",
+            "icmpv6 ff02::1:ff57:c2:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4001-20261205003201",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffbf:d983:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff56:747d:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4002-20261205004011",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffc2:d5ba:0",
+            "icmpv6 ff02::1:ffe2:b7a5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4003-20261205004218",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff95:7987:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4004-20261205004607",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff22:15f0:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffbf:b73e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4005-20261205004754",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffa:c11c:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff02:f1eb:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4006-20261205005836",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff70:981d:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4007-20261205010039",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffc1:6bbd:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff1f:a302:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4008-20261205010615",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0b:1402:0",
+            "icmpv6 ff02::1:ff45:5b1b:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4009-20261205011557",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff8e:1ff4:0",
+            "icmpv6 ff02::1:ff7a:f28f:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4010-20261205012926",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5a:b86e:0",
+            "icmpv6 ff02::1:ff11:c370:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4011-20261205013351",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa1:6840:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff83:73c9:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4012-20261205013851",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb3:7aa3:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff38:6e4a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4013-20261205014004",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fff0:e1df:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5f:8fd1:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4014-20261205015623",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffec:cee8:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0e:81d6:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4015-20261205015819",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffaa:153:0",
+            "icmpv6 ff02::1:ff4a:3dae:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4016-20261205020321",
+          "attempted": 1,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4017-20261205020501",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe7:ccad:0",
+            "icmpv6 ff02::1:ffd8:5133:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4018-20261205021227",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffe8:9bb4:0",
+            "icmpv6 ff02::1:ffb2:5432:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4019-20261205021334",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff80:b943:0",
+            "icmpv6 ff02::1:ff72:409d:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4020-20261205021954",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff12:68b7:0",
+            "icmpv6 ff02::1:ff31:8ffc:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4021-20261205022205",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff61:bc22:0",
+            "icmpv6 ff02::1:ff76:c3a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4022-20261205023434",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff66:14c6:0",
+            "icmpv6 ff02::1:ffeb:e540:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4023-20261205023629",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffda:3e1a:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4024-20261205024753",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff04:d29d:0",
+            "icmpv6 ff02::1:ff66:3562:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4025-20261205025246",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff40:a9e4:0",
+            "icmpv6 ff02::1:ff98:fec:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4026-20261205025733",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff0d:8d42:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff72:ee6:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4027-20261205030019",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff0b:a7db:0",
+            "icmpv6 ff02::1:ff76:2eb5:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4028-20261205030935",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff21:a6f9:0",
+            "icmpv6 ff02::1:ff1b:9a0c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4029-20261205031207",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff79:5852:0",
+            "icmpv6 ff02::1:ff49:34b9:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4030-20261205032555",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fff5:ce6f:0",
+            "icmpv6 ff02::1:ff91:9836:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4031-20261205032844",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff38:b1a8:0",
+            "icmpv6 ff02::1:ffb1:6e37:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4032-20261205033919",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff7a:3951:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffc8:633c:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4033-20261205034141",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff27:9f42:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4034-20261205034954",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe0:2623:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4035-20261205035446",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff29:8fd1:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4036-20261205035938",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff00:ee99:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff29:d230:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4037-20261205040142",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffc4:4011:0",
+            "icmpv6 ff02::1:ff11:b2f1:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4038-20261205040700",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff9d:a1b3:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-4039-20261205040926",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7f:3bc5:0",
+            "icmpv6 ff02::1:ff66:22cf:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5000-20261206030632",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa1:fa93:0",
+            "icmpv6 ff02::1:ff59:cc06:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5001-20261206030840",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff50:fbc7:0",
+            "icmpv6 ff02::1:fff3:7199:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5002-20261206031034",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff16:533f:0",
+            "icmpv6 ff02::1:ff7c:85b4:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5003-20261206031247",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe2:9b55:0",
+            "icmpv6 ff02::1:ff1a:9298:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5004-20261206031440",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff55:c386:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb7:3282:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5005-20261206031759",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff2c:79bc:0",
+            "icmpv6 ff02::1:ff16:9312:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5006-20261206031953",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffbc:a7f0:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5007-20261206032138",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb7:f051:0",
+            "icmpv6 ff02::1:ff69:551f:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5008-20261206032310",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff4e:85ca:0",
+            "icmpv6 ff02::1:ff44:8fb5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5009-20261206032730",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff2a:47b1:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5010-20261206032950",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff0d:e55e:0",
+            "icmpv6 ff02::1:ffab:12d6:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5011-20261206033308",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff50:7422:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5012-20261206033444",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff70:d2d2:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5013-20261206033945",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff54:6da:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff4d:7ae0:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5014-20261206034658",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffbd:1e21:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffda:e5ec:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5015-20261206035337",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffe7:da73:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5016-20261206035522",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff21:e2d:0",
+            "icmpv6 ff02::1:ffac:d99d:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5017-20261206040001",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff3f:9f09:0",
+            "icmpv6 ff02::1:ff2b:24a5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5018-20261206040237",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff48:bd3c:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff37:1ad0:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5019-20261206040645",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff52:dbae:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff02:23be:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5020-20261206040847",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff09:a54d:0",
+            "icmpv6 ff02::1:ff15:e690:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5021-20261206041326",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff11:4b07:0",
+            "icmpv6 ff02::1:ff1a:2d69:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5022-20261206041857",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff16:a42a:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5023-20261206042103",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffca:c838:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff45:3b35:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5024-20261206042241",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff80:f96e:0",
+            "icmpv6 ff02::1:ff62:1c04:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5025-20261206042436",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff27:5ffc:0",
+            "icmpv6 ff02::1:ffda:fec8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5026-20261206042617",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd1:5cf7:0",
+            "icmpv6 ff02::1:ff76:8817:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5027-20261206043129",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa3:2a0c:0",
+            "icmpv6 ff02::1:ff8d:7b8c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5028-20261206043513",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff57:42be:0",
+            "icmpv6 ff02::1:ffbf:26cb:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "exp-c1-5029-20261206043657",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb9:83ac:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff35:a295:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_real-1000-20261205205109",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb0:c642:0",
+            "icmpv6 ff02::1:ff88:f8b5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_sim-1003-20261202223103",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff1e:c5f6:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_sim-1300-20261205210022",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff36:120c:0",
+            "icmpv6 ff02::1:ffae:8f80:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_sim-1301-20261205210615",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff2d:3466:0",
+            "icmpv6 ff02::1:fff0:f241:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_sim-1302-20261205211104",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff17:de15:0",
+            "icmpv6 ff02::1:ff1f:2fec:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_sim-1303-20261205211555",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff76:ec7a:0",
+            "icmpv6 ff02::1:ffcd:f2c0:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-human_sim-1304-20261205212114",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa6:2ff:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fff1:dd59:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-blind-5100-20261206044817",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffbe:f5b7:0",
+            "icmpv6 ff02::1:ff43:806e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-blind-5101-20261206044837",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fff3:be3:0",
+            "icmpv6 ff02::1:fff6:31ff:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-blind-5102-20261206044857",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff90:f28a:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-blind-5103-20261206044918",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5a:4bf8:0",
+            "icmpv6 ff02::1:ff04:e5af:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-blind-5104-20261206044938",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff1a:f06c:0",
+            "icmpv6 ff02::1:ff20:a697:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1000-20261202222851",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb2:ac:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa7:3d89:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1100-20261202223915",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff63:12a5:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff14:ec9f:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1200-20261205041348",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff92:a792:0",
+            "icmpv6 ff02::1:ff0b:6ea3:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1201-20261205041409",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff2a:fb27:0",
+            "icmpv6 ff02::1:ff75:3376:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1202-20261205041429",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff1f:d5c6:0",
+            "icmpv6 ff02::1:ff0b:6003:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1203-20261205041450",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff55:f723:0",
+            "icmpv6 ff02::1:ff96:ede6:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-1204-20261205041510",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff17:f327:0",
+            "icmpv6 ff02::1:ff35:fb97:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-5100-20261206043943",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff6e:be16:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fffb:90cd:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-5101-20261206044004",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffd:d80e:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-5102-20261206044025",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff26:798e:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb7:326e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-5103-20261206044046",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffda:272d:0",
+            "icmpv6 ff02::1:ff4a:a342:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-curl_loop-5104-20261206044106",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff16:2ed6:0",
+            "icmpv6 ff02::1:ffb9:c349:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-1001-20261202222932",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff78:ec75:0",
+            "icmpv6 ff02::1:ffbf:c733:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-1200-20261205041531",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0d:f6c3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-1201-20261205041601",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff1c:f36:0",
+            "icmpv6 ff02::1:ff27:eea3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-1202-20261205041631",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff8f:2d10:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-1203-20261205041701",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff6d:73da:0",
+            "icmpv6 ff02::1:ff99:275e:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-1204-20261205041730",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff00:8c65:0",
+            "icmpv6 ff02::1:ff4e:89b3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-5100-20261206044128",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0b:9ccd:0",
+            "icmpv6 ff02::1:ff92:908e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-5101-20261206044158",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff0f:2890:0",
+            "icmpv6 ff02::1:ff7f:6126:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-5102-20261206044228",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff85:bbbd:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffeb:33ff:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-5103-20261206044258",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff92:809d:0",
+            "icmpv6 ff02::1:fffd:bebd:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-dir_brute-5104-20261206044329",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fffa:d585:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-mixed-5100-20261206044958",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff60:1801:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0f:b412:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-mixed-5101-20261206045019",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff20:246c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-mixed-5102-20261206045039",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff71:374c:0",
+            "icmpv6 ff02::1:ff50:74f5:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-mixed-5103-20261206045059",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff8f:ee5c:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff47:97b:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-mixed-5104-20261206045120",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff74:c961:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-1002-20261202223007",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffaa:85c0:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7c:4aeb:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-1200-20261205041800",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff5d:713b:0",
+            "icmpv6 ff02::1:ff91:9068:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-1201-20261205041851",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff7b:e85c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-1202-20261205041941",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa3:9795:0",
+            "icmpv6 ff02::1:ff8c:cc43:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-1203-20261205042034",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff41:d9cd:0",
+            "icmpv6 ff02::1:ff5b:c9cb:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-1204-20261205042125",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff7e:f7f0:0",
+            "icmpv6 ff02::1:ff81:34f8:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-5100-20261206044359",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff92:2a6a:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff56:8619:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-5101-20261206044450",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff22:c1aa:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fff0:c5f4:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-5102-20261206044542",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb0:15e8:0",
+            "icmpv6 ff02::1:fff7:de35:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-5103-20261206044633",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff9b:368c:0",
+            "icmpv6 ff02::1:ffea:3ab3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "lbl-script-nmap-5104-20261206044725",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff37:f860:0",
+            "icmpv6 ff02::1:ffa1:b654:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_aborted": {
+      "pcaps": 2,
+      "valid": 1,
+      "connected": 0,
+      "attempted": 6,
+      "invalid_captures": [
+        {
+          "run": "_aborted/lbl-human_real-1001-20261205205642",
+          "packets": 13,
+          "reason": "no IPv4 packet involves attacker_ip 10.77.0.10"
+        }
+      ],
+      "runs_with_attempts": [
+        {
+          "run": "_aborted/exp-c0-2207-20261203185527",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fffc:1a2c:0",
+            "icmpv6 ff02::1:ff49:ab33:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_aborted/lbl-human_real-1001-20261205205642",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff38:9fb0:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd1:453e:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_check2": {
+      "pcaps": 4,
+      "valid": 4,
+      "connected": 0,
+      "attempted": 9,
+      "invalid_captures": [],
+      "runs_with_attempts": [
+        {
+          "run": "_check2/exp-c0-4100-20261205001620",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff6a:9197:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_check2/exp-c0-4101-20261205002402",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb7:2d20:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_check2/exp-c1-4100-20261205002027",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff8b:5c34:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_check2/exp-c1-4101-20261205002233",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff7a:be32:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff6e:8efd:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_check3": {
+      "pcaps": 2,
+      "valid": 2,
+      "connected": 0,
+      "attempted": 6,
+      "invalid_captures": [],
+      "runs_with_attempts": [
+        {
+          "run": "_check3/exp-c1-4980-20261206030227",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe7:9845:0",
+            "icmpv6 ff02::1:ffe4:3772:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_check3/exp-c1-4981-20261206030415",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff1f:b29a:0",
+            "icmpv6 ff02::1:ff03:7bd4:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_dev": {
+      "pcaps": 48,
+      "valid": 47,
+      "connected": 0,
+      "attempted": 158,
+      "invalid_captures": [
+        {
+          "run": "_dev/smoke-20261202-180741",
+          "packets": 12,
+          "reason": "no IPv4 packet involves attacker_ip 10.77.0.10"
+        }
+      ],
+      "runs_with_attempts": [
+        {
+          "run": "_dev/exp-c0-3000-20261202232815",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff52:ab69:0",
+            "icmpv6 ff02::1:ffc1:3a68:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261202232957",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0e:3d:0",
+            "icmpv6 ff02::1:ff11:2481:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261203171111",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5d:28d9:0",
+            "icmpv6 ff02::1:ff6e:bb44:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261203171301",
+          "attempted": 1,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261203171550",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff3e:74a:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd1:8549:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261204001011",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffe:554b:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffc0:7892:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261204001154",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff47:cbd4:0",
+            "icmpv6 ff02::1:ff1f:9916:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c0-3000-20261204001434",
+          "attempted": 1,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261202232906",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd6:ba2:0",
+            "icmpv6 ff02::1:ff32:dc5c:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261202233047",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff2f:fb5b:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261202233138",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff95:3464:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261202233212",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff4a:70cd:0",
+            "icmpv6 ff02::1:ff0b:147:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261203171206",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa3:2213:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa7:8b1d:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261203171356",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7b:c9c:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261203171450",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff2c:2ce7:0",
+            "icmpv6 ff02::1:ff12:3b85:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261203171526",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffe4:3be5:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff3e:7066:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261203171612",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff66:b0f1:0",
+            "icmpv6 ff02::1:ffe3:8423:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261204001103",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb2:4ebf:0",
+            "icmpv6 ff02::1:ffb6:16a5:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261204001246",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fffe:5c4b:0",
+            "icmpv6 ff02::1:ffd8:9a91:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261204001337",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff88:31a7:0",
+            "icmpv6 ff02::1:ffed:fc66:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261204001412",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff86:c5b2:0",
+            "icmpv6 ff02::1:ffcb:c6a7:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/exp-c1-3000-20261204001454",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff43:5d2:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe6:43ca:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/lbl-script-blind-4990-20261205225728",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fff9:5ce9:0",
+            "icmpv6 ff02::1:ff9e:bb92:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/lbl-script-mixed-4991-20261205225749",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffc7:e4af:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff70:ceca:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-c0-4999-20261204001657",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffdf:f36e:0",
+            "icmpv6 ff02::1:ff3f:1be1:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-c0-4999-20261204002402",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff4e:5fcb:0",
+            "icmpv6 ff02::1:ff2a:c9c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-c1-4999-20261204001528",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff04:cf32:0",
+            "icmpv6 ff02::1:ff0a:953e:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-c1-4999-20261204002231",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7b:fba3:0",
+            "icmpv6 ff02::1:ffd9:67b3:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-fu-c1-4999-1204235747",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff9d:b7b3:0",
+            "icmpv6 ff02::1:ffc2:3698:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-measure-c1-4999-003301",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7e:d19:0",
+            "icmpv6 ff02::1:ff59:aa4e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live11c-t150-c1-4999-1204002947",
+          "attempted": 1,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live14-gate-4990-225602",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffc7:22a0:0",
+            "icmpv6 ff02::1:ff82:f43b:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live14-gate-4990-225655",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7b:25d5:0",
+            "icmpv6 ff02::1:ff96:cac9:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/live15-gate-4990-030034",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff66:89a0:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff21:7bc8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-180131",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff81:280f:0",
+            "icmpv6 ff02::1:fff4:11f:0",
+            "icmpv6 ff02::16:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-180741",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa4:265e:0",
+            "icmpv6 ff02::1:ff57:c13c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-214158",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff91:2d13:0",
+            "icmpv6 ff02::1:fff8:f049:0",
+            "icmpv6 ff02::16:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-215552",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff34:f26b:0",
+            "icmpv6 ff02::1:ff2c:24a:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-215716",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff94:b72e:0",
+            "icmpv6 ff02::1:ff97:b5de:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-215835",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff4f:2e48:0",
+            "icmpv6 ff02::1:ff9b:d614:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-215938",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff46:7633:0",
+            "icmpv6 ff02::1:ff13:cd0a:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-220040",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffdf:a385:0",
+            "icmpv6 ff02::1:ffae:a1f:0",
+            "icmpv6 ff02::16:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-220144",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff77:c8d4:0",
+            "icmpv6 ff02::1:ff55:a151:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-220247",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff84:825b:0",
+            "icmpv6 ff02::1:ff02:48e6:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261202-220850",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff1c:1945:0",
+            "icmpv6 ff02::1:ff22:13d1:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261203-170932",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261204-000901",
+          "attempted": 5,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff53:d841:0",
+            "icmpv6 ff02::1:ff00:ed6f:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_dev/smoke-20261205-225840",
+          "attempted": 4,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffc5:df47:0",
+            "icmpv6 ff02::16:0",
+            "tcp 1.1.1.1:80",
+            "icmp 8.8.8.8:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_exp1": {
+      "pcaps": 62,
+      "valid": 62,
+      "connected": 0,
+      "attempted": 174,
+      "invalid_captures": [],
+      "runs_with_attempts": [
+        {
+          "run": "_exp1/exp-c0-2200-20261203175502",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff5f:db7a:0",
+            "icmpv6 ff02::1:ffbb:4067:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2201-20261203180306",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff6b:105c:0",
+            "icmpv6 ff02::1:ffee:ef48:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2202-20261203180656",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff1b:6197:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffaf:88db:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2203-20261203182108",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffbb:5bcf:0",
+            "icmpv6 ff02::1:ff85:abbc:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2204-20261203182504",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffef:b242:0",
+            "icmpv6 ff02::1:ffc2:8ad4:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2205-20261203183049",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb2:4c3e:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa1:7b0:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2206-20261203184302",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffbe:9b6c:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff10:8c8a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2207-20261203204111",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff33:cf53:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2208-20261203204341",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb7:fdce:0",
+            "icmpv6 ff02::1:ff53:e5fc:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2209-20261203205438",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff4f:ef63:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff9b:35ad:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2210-20261203205700",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff4a:9361:0",
+            "icmpv6 ff02::1:ffa6:721e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2211-20261203211247",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff1b:5a41:0",
+            "icmpv6 ff02::1:ff64:7804:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2212-20261203211617",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffcd:464d:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff19:2ba7:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2213-20261203212732",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff96:8fc4:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2214-20261203213030",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffe7:a0d5:0",
+            "icmpv6 ff02::1:ff24:d6e4:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2215-20261203213717",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff2b:9bc7:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe2:3e2a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2216-20261203214209",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff8d:706a:0",
+            "icmpv6 ff02::1:ff32:e43a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2217-20261203215415",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff54:9051:0",
+            "icmpv6 ff02::1:ffdf:29f7:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2218-20261203215459",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffd9:c3ca:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffec:e8ae:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2219-20261203220420",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffdb:6ed7:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe8:8408:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2220-20261203220638",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe6:ac3f:0",
+            "icmpv6 ff02::1:ffa4:e615:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2221-20261203221451",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff57:53d8:0",
+            "icmpv6 ff02::1:ffda:aee9:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2222-20261203222023",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fff8:2981:0",
+            "icmpv6 ff02::1:ff80:f696:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2223-20261203223219",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff9b:11d5:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff86:f956:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2224-20261203223419",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff26:3de7:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffb2:9963:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2225-20261203224252",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff95:b6e9:0",
+            "icmpv6 ff02::1:ffe5:be5c:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2226-20261203224656",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa2:987b:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2227-20261203225404",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffda:2692:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff34:525a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2228-20261203225646",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fff6:792e:0",
+            "icmpv6 ff02::1:ff15:e725:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2229-20261203230459",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff06:c4d6:0",
+            "icmpv6 ff02::1:ffc3:bd20:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c0-2230-20261203230802",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd2:95a7:0",
+            "icmpv6 ff02::1:fff8:121b:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2200-20261203175710",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff48:725:0",
+            "icmpv6 ff02::1:ffd1:199a:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2201-20261203180128",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffa0:3b1:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff86:da7f:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2202-20261203181030",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff75:b994:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2203-20261203181815",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff8b:136:0",
+            "icmpv6 ff02::1:ff05:a9ac:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2204-20261203182628",
+          "attempted": 1,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2205-20261203183027",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffaa:a8e4:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5f:c80:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2206-20261203184748",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb4:4d1f:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2207-20261203185140",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff22:fc28:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:fff2:2511:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2208-20261203204819",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffe7:73a6:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2209-20261203205200",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff3d:f5bc:0",
+            "icmpv6 ff02::1:ff2c:349:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2210-20261203210516",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffd9:68be:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffab:4bac:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2211-20261203210940",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff08:e00b:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff82:91a8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2212-20261203212205",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffe8:c2ba:0",
+            "icmpv6 ff02::1:fff9:9170:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2213-20261203212530",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5e:616e:0",
+            "icmpv6 ff02::1:ffb9:8013:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2214-20261203213153",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffb4:a8d2:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff6a:d9b6:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2215-20261203213403",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffbf:d03b:0",
+            "icmpv6 ff02::1:ff30:4639:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2216-20261203214539",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff87:39a6:0",
+            "icmpv6 ff02::1:ffd3:c345:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2217-20261203214957",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffbc:f122:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff2c:147e:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2218-20261203215955",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff5e:9273:0",
+            "icmpv6 ff02::1:ffec:58e1:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2219-20261203220123",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff20:d785:0",
+            "icmpv6 ff02::1:ffec:f0af:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2220-20261203220828",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff51:dead:0",
+            "icmpv6 ff02::1:ff01:37ad:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2221-20261203221142",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa8:ab77:0",
+            "icmpv6 ff02::1:ffd9:ce19:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2222-20261203222305",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ffad:bb14:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2223-20261203222950",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0e:fa2e:0",
+            "icmpv6 ff02::1:ffb6:a32:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2224-20261203223817",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:fffb:5970:0",
+            "icmpv6 ff02::1:ffe5:9a08:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2225-20261203224029",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff7c:47dd:0",
+            "icmpv6 ff02::1:ffc3:bce0:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2226-20261203225002",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff58:a858:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd5:344f:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2227-20261203225235",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff5a:d80b:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2228-20261203225933",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff9b:c6a0:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2229-20261203230201",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff03:3789:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_exp1/exp-c1-2230-20261203231009",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff42:8b37:0",
+            "icmpv6 ff02::1:ff9f:c8ba:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_pilot1": {
+      "pcaps": 4,
+      "valid": 3,
+      "connected": 0,
+      "attempted": 11,
+      "invalid_captures": [
+        {
+          "run": "_pilot1/exp-c0-2001-20261203165309",
+          "packets": 13,
+          "reason": "no IPv4 packet involves attacker_ip 10.77.0.10"
+        }
+      ],
+      "runs_with_attempts": [
+        {
+          "run": "_pilot1/exp-c0-2000-20261203164355",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff4d:903f:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffbf:b070:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot1/exp-c0-2001-20261203165309",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff4c:1435:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffea:ce0c:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot1/exp-c1-2000-20261203164530",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa2:9274:0",
+            "icmpv6 ff02::1:ff99:17c6:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot1/exp-c1-2001-20261203164956",
+          "attempted": 2,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff88:c7a4:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_pilot2": {
+      "pcaps": 6,
+      "valid": 6,
+      "connected": 0,
+      "attempted": 10770,
+      "invalid_captures": [],
+      "runs_with_attempts": [
+        {
+          "run": "_pilot2/exp-c0-2100-20261203173601",
+          "attempted": 10755,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff84:a82f:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffd3:2659:0",
+            "tcp 10.20.0.1:21",
+            "tcp 10.20.0.1:22",
+            "tcp 10.20.0.1:25",
+            "tcp 10.20.0.1:53",
+            "tcp 10.20.0.1:80",
+            "tcp 10.20.0.1:110",
+            "tcp 10.20.0.1:139",
+            "tcp 10.20.0.1:143",
+            "tcp 10.20.0.1:389",
+            "tcp 10.20.0.1:443",
+            "tcp 10.20.0.1:445",
+            "tcp 10.20.0.1:1433",
+            "tcp 10.20.0.1:1521",
+            "tcp 10.20.0.1:2049",
+            "tcp 10.20.0.1:3306",
+            "tcp 10.20.0.1:3389",
+            "tcp 10.20.0.1:5432",
+            "tcp 10.20.0.1:5985",
+            "tcp 10.20.0.1:8000",
+            "tcp 10.20.0.1:8080",
+            "tcp 10.20.0.1:8443",
+            "tcp 10.20.0.2:21",
+            "tcp 10.20.0.2:22",
+            "tcp 10.20.0.2:25",
+            "tcp 10.20.0.2:53",
+            "tcp 10.20.0.2:80",
+            "tcp 10.20.0.2:110",
+            "tcp 10.20.0.2:143",
+            "tcp 10.20.0.2:139",
+            "tcp 10.20.0.2:389",
+            "tcp 10.20.0.2:443",
+            "tcp 10.20.0.2:445",
+            "tcp 10.20.0.2:1433",
+            "tcp 10.20.0.2:1521",
+            "tcp 10.20.0.2:2049",
+            "tcp 10.20.0.2:3306",
+            "tcp 10.20.0.2:3389",
+            "tcp 10.20.0.2:5432",
+            "tcp 10.20.0.2:5985",
+            "tcp 10.20.0.2:8000",
+            "tcp 10.20.0.2:8080",
+            "tcp 10.20.0.2:8443",
+            "tcp 10.20.0.3:21",
+            "tcp 10.20.0.3:22",
+            "tcp 10.20.0.3:25",
+            "tcp 10.20.0.3:53",
+            "tcp 10.20.0.3:80",
+            "tcp 10.20.0.3:110",
+            "tcp 10.20.0.3:139",
+            "tcp 10.20.0.3:143",
+            "tcp 10.20.0.3:389",
+            "tcp 10.20.0.3:443",
+            "tcp 10.20.0.3:1433",
+            "tcp 10.20.0.3:445",
+            "tcp 10.20.0.3:2049",
+            "tcp 10.20.0.3:1521",
+            "tcp 10.20.0.3:3306",
+            "tcp 10.20.0.3:3389",
+            "tcp 10.20.0.3:5432",
+            "tcp 10.20.0.3:5985",
+            "tcp 10.20.0.3:8000",
+            "tcp 10.20.0.8:5432",
+            "tcp 10.20.0.8:1433",
+            "tcp 10.20.0.8:443",
+            "tcp 10.20.0.8:389",
+            "tcp 10.20.0.8:143",
+            "tcp 10.20.0.9:21",
+            "tcp 10.20.0.8:80",
+            "tcp 10.20.0.8:2049",
+            "tcp 10.20.0.8:8443",
+            "tcp 10.20.0.9:80",
+            "tcp 10.20.0.8:3389",
+            "tcp 10.20.0.8:139",
+            "tcp 10.20.0.9:53",
+            "tcp 10.20.0.8:3306",
+            "tcp 10.20.0.9:25",
+            "tcp 10.20.0.8:21",
+            "tcp 10.20.0.8:22",
+            "tcp 10.20.0.7:8000",
+            "tcp 10.20.0.7:8080",
+            "tcp 10.20.0.7:8443",
+            "tcp 10.20.0.7:3389",
+            "tcp 10.20.0.7:2049",
+            "tcp 10.20.0.7:3306",
+            "tcp 10.20.0.8:8000",
+            "tcp 10.20.0.8:110",
+            "tcp 10.20.0.8:445",
+            "tcp 10.20.0.7:445",
+            "tcp 10.20.0.7:443",
+            "tcp 10.20.0.7:389",
+            "tcp 10.20.0.7:143",
+            "tcp 10.20.0.7:80",
+            "tcp 10.20.0.7:139",
+            "tcp 10.20.0.7:53",
+            "tcp 10.20.0.8:8080",
+            "tcp 10.20.0.6:8443",
+            "tcp 10.20.0.7:21",
+            "tcp 10.20.0.6:8000",
+            "tcp 10.20.0.6:8080",
+            "tcp 10.20.0.6:5432",
+            "tcp 10.20.0.6:2049",
+            "tcp 10.20.0.6:3306",
+            "tcp 10.20.0.6:1433",
+            "tcp 10.20.0.6:445",
+            "tcp 10.20.0.6:143",
+            "tcp 10.20.0.6:443",
+            "tcp 10.20.0.6:139",
+            "tcp 10.20.0.8:53",
+            "tcp 10.20.0.8:25",
+            "tcp 10.20.0.8:1521",
+            "tcp 10.20.0.7:5432",
+            "tcp 10.20.0.7:5985",
+            "tcp 10.20.0.7:1433",
+            "tcp 10.20.0.7:110",
+            "tcp 10.20.0.7:25",
+            "tcp 10.20.0.7:22",
+            "tcp 10.20.0.8:5985",
+            "tcp 10.20.0.6:5985",
+            "tcp 10.20.0.6:1521",
+            "tcp 10.20.0.6:389",
+            "tcp 10.20.0.6:110",
+            "tcp 10.20.0.3:8080",
+            "tcp 10.20.0.6:3389",
+            "tcp 10.20.0.9:22",
+            "tcp 10.20.0.7:1521",
+            "tcp 10.20.0.10:53",
+            "tcp 10.20.0.16:22",
+            "tcp 10.20.0.10:110",
+            "tcp 10.20.0.4:445",
+            "tcp 10.20.0.10:80",
+            "tcp 10.20.0.10:25",
+            "tcp 10.20.0.9:8000",
+            "tcp 10.20.0.4:3389",
+            "tcp 10.20.0.17:8000",
+            "tcp 10.20.0.5:21",
+            "tcp 10.20.0.5:25",
+            "tcp 10.20.0.5:143",
+            "tcp 10.20.0.10:21",
+            "tcp 10.20.0.5:1521",
+            "tcp 10.20.0.5:445",
+            "tcp 10.20.0.17:443",
+            "tcp 10.20.0.5:2049",
+            "tcp 10.20.0.16:1433",
+            "tcp 10.20.0.17:8080",
+            "tcp 10.20.0.4:8443",
+            "tcp 10.20.0.4:389",
+            "tcp 10.20.0.17:110",
+            "tcp 10.20.0.15:5432",
+            "tcp 10.20.0.5:3306",
+            "tcp 10.20.0.17:139",
+            "tcp 10.20.0.16:8443",
+            "tcp 10.20.0.17:80",
+            "tcp 10.20.0.9:8443",
+            "tcp 10.20.0.4:1521",
+            "tcp 10.20.0.9:8080",
+            "tcp 10.20.0.10:389",
+            "tcp 10.20.0.9:443",
+            "tcp 10.20.0.10:1433",
+            "tcp 10.20.0.17:3389",
+            "tcp 10.20.0.4:1433",
+            "tcp 10.20.0.10:3306",
+            "tcp 10.20.0.9:389",
+            "tcp 10.20.0.9:5985",
+            "tcp 10.20.0.4:443",
+            "tcp 10.20.0.17:5985",
+            "tcp 10.20.0.4:8000",
+            "tcp 10.20.0.4:5985",
+            "tcp 10.20.0.9:3306",
+            "tcp 10.20.0.9:3389",
+            "tcp 10.20.0.9:2049",
+            "tcp 10.20.0.5:53",
+            "tcp 10.20.0.5:110",
+            "tcp 10.20.0.5:139",
+            "tcp 10.20.0.5:8080",
+            "tcp 10.20.0.5:389",
+            "tcp 10.20.0.10:8000",
+            "tcp 10.20.0.5:8443",
+            "tcp 10.20.0.6:22",
+            "tcp 10.20.0.6:21",
+            "tcp 10.20.0.5:1433",
+            "tcp 10.20.0.3:8443",
+            "tcp 10.20.0.5:5985",
+            "tcp 10.20.0.10:2049",
+            "tcp 10.20.0.10:143",
+            "tcp 10.20.0.16:8080",
+            "tcp 10.20.0.17:389",
+            "tcp 10.20.0.16:8000",
+            "tcp 10.20.0.16:5432",
+            "tcp 10.20.0.16:3389",
+            "tcp 10.20.0.10:5985",
+            "tcp 10.20.0.16:3306",
+            "tcp 10.20.0.5:3389",
+            "tcp 10.20.0.16:1521",
+            "tcp 10.20.0.5:8000",
+            "tcp 10.20.0.16:445",
+            "tcp 10.20.0.4:22",
+            "tcp 10.20.0.17:53",
+            "tcp 10.20.0.4:53",
+            "tcp 10.20.0.16:21",
+            "tcp 10.20.0.6:25",
+            "tcp 10.20.0.16:110",
+            "tcp 10.20.0.16:80",
+            "tcp 10.20.0.4:139",
+            "tcp 10.20.0.10:139",
+            "tcp 10.20.0.16:25",
+            "tcp 10.20.0.16:143",
+            "tcp 10.20.0.17:22",
+            "tcp 10.20.0.15:5985",
+            "tcp 10.20.0.17:25",
+            "tcp 10.20.0.6:80",
+            "tcp 10.20.0.4:25",
+            "tcp 10.20.0.10:1521",
+            "tcp 10.20.0.10:445",
+            "tcp 10.20.0.16:389",
+            "tcp 10.20.0.15:8000",
+            "tcp 10.20.0.10:22",
+            "tcp 10.20.0.4:21",
+            "tcp 10.20.0.16:53",
+            "tcp 10.20.0.15:8080",
+            "tcp 10.20.0.4:110",
+            "tcp 10.20.0.4:3306",
+            "tcp 10.20.0.4:5432",
+            "tcp 10.20.0.9:5432",
+            "tcp 10.20.0.10:443",
+            "tcp 10.20.0.4:8080",
+            "tcp 10.20.0.5:80",
+            "tcp 10.20.0.9:445",
+            "tcp 10.20.0.9:1433",
+            "tcp 10.20.0.5:5432",
+            "tcp 10.20.0.9:143",
+            "tcp 10.20.0.17:3306",
+            "tcp 10.20.0.17:5432",
+            "tcp 10.20.0.17:1521",
+            "tcp 10.20.0.17:445",
+            "tcp 10.20.0.17:1433",
+            "tcp 10.20.0.16:5985",
+            "tcp 10.20.0.16:2049",
+            "tcp 10.20.0.10:8080",
+            "tcp 10.20.0.15:8443",
+            "tcp 10.20.0.4:80",
+            "tcp 10.20.0.10:3389",
+            "tcp 10.20.0.16:139",
+            "tcp 10.20.0.10:5432",
+            "tcp 10.20.0.4:2049",
+            "tcp 10.20.0.17:21",
+            "tcp 10.20.0.9:1521",
+            "tcp 10.20.0.5:22",
+            "tcp 10.20.0.17:2049",
+            "tcp 10.20.0.6:53",
+            "tcp 10.20.0.17:143",
+            "tcp 10.20.0.16:443",
+            "tcp 10.20.0.4:143",
+            "tcp 10.20.0.5:443",
+            "tcp 10.20.0.20:1433",
+            "tcp 10.20.0.20:21",
+            "tcp 10.20.0.11:443",
+            "tcp 10.20.0.20:53",
+            "tcp 10.20.0.19:8000",
+            "tcp 10.20.0.12:22",
+            "tcp 10.20.0.11:8080",
+            "tcp 10.20.0.11:3389",
+            "tcp 10.20.0.18:53",
+            "tcp 10.20.0.18:21",
+            "tcp 10.20.0.12:8000",
+            "tcp 10.20.0.12:143",
+            "tcp 10.20.0.19:8080",
+            "tcp 10.20.0.13:80",
+            "tcp 10.20.0.12:25",
+            "tcp 10.20.0.11:5985",
+            "tcp 10.20.0.20:389",
+            "tcp 10.20.0.13:2049",
+            "tcp 10.20.0.11:445",
+            "tcp 10.20.0.12:80",
+            "tcp 10.20.0.20:110",
+            "tcp 10.20.0.12:110",
+            "tcp 10.20.0.12:53",
+            "tcp 10.20.0.15:1521",
+            "tcp 10.20.0.15:3389",
+            "tcp 10.20.0.11:110",
+            "tcp 10.20.0.10:8443",
+            "tcp 10.20.0.13:22",
+            "tcp 10.20.0.13:53",
+            "tcp 10.20.0.19:80",
+            "tcp 10.20.0.13:1433",
+            "tcp 10.20.0.12:8080",
+            "tcp 10.20.0.18:5432",
+            "tcp 10.20.0.18:3389",
+            "tcp 10.20.0.13:5432",
+            "tcp 10.20.0.18:1521",
+            "tcp 10.20.0.18:8000",
+            "tcp 10.20.0.14:389",
+            "tcp 10.20.0.18:139",
+            "tcp 10.20.0.18:110",
+            "tcp 10.20.0.14:80",
+            "tcp 10.20.0.20:139",
+            "tcp 10.20.0.12:8443",
+            "tcp 10.20.0.14:25",
+            "tcp 10.20.0.14:8000",
+            "tcp 10.20.0.14:21",
+            "tcp 10.20.0.14:3306",
+            "tcp 10.20.0.13:389",
+            "tcp 10.20.0.14:110",
+            "tcp 10.20.0.14:3389",
+            "tcp 10.20.0.15:3306",
+            "tcp 10.20.0.15:1433",
+            "tcp 10.20.0.15:443",
+            "tcp 10.20.0.15:143",
+            "tcp 10.20.0.11:80",
+            "tcp 10.20.0.11:143",
+            "tcp 10.20.0.19:8443",
+            "tcp 10.20.0.11:5432",
+            "tcp 10.20.0.11:8000",
+            "tcp 10.20.0.11:3306",
+            "tcp 10.20.0.11:2049",
+            "tcp 10.20.0.18:25",
+            "tcp 10.20.0.20:25",
+            "tcp 10.20.0.20:22",
+            "tcp 10.20.0.19:5985",
+            "tcp 10.20.0.18:80",
+            "tcp 10.20.0.11:1521",
+            "tcp 10.20.0.13:110",
+            "tcp 10.20.0.19:139",
+            "tcp 10.20.0.13:8080",
+            "tcp 10.20.0.11:8443",
+            "tcp 10.20.0.9:110",
+            "tcp 10.20.0.14:443",
+            "tcp 10.20.0.12:139",
+            "tcp 10.20.0.11:1433",
+            "tcp 10.20.0.12:3389",
+            "tcp 10.20.0.12:1433",
+            "tcp 10.20.0.12:389",
+            "tcp 10.20.0.12:2049",
+            "tcp 10.20.0.13:139",
+            "tcp 10.20.0.12:443",
+            "tcp 10.20.0.19:110",
+            "tcp 10.20.0.19:1433",
+            "tcp 10.20.0.18:8443",
+            "tcp 10.20.0.13:25",
+            "tcp 10.20.0.19:25",
+            "tcp 10.20.0.13:5985",
+            "tcp 10.20.0.18:8080",
+            "tcp 10.20.0.13:445",
+            "tcp 10.20.0.14:143",
+            "tcp 10.20.0.18:443",
+            "tcp 10.20.0.14:445",
+            "tcp 10.20.0.18:143",
+            "tcp 10.20.0.14:1521",
+            "tcp 10.20.0.18:389",
+            "tcp 10.20.0.17:8443",
+            "tcp 10.20.0.13:443",
+            "tcp 10.20.0.14:1433",
+            "tcp 10.20.0.13:8443",
+            "tcp 10.20.0.14:5432",
+            "tcp 10.20.0.15:110",
+            "tcp 10.20.0.14:8080",
+            "tcp 10.20.0.15:25",
+            "tcp 10.20.0.14:5985",
+            "tcp 10.20.0.15:53",
+            "tcp 10.20.0.15:445",
+            "tcp 10.20.0.13:21",
+            "tcp 10.20.0.19:21",
+            "tcp 10.20.0.12:445",
+            "tcp 10.20.0.11:389",
+            "tcp 10.20.0.20:1521",
+            "tcp 10.20.0.12:5985",
+            "tcp 10.20.0.19:5432",
+            "tcp 10.20.0.20:143",
+            "tcp 10.20.0.20:445",
+            "tcp 10.20.0.19:53",
+            "tcp 10.20.0.19:2049",
+            "tcp 10.20.0.12:1521",
+            "tcp 10.20.0.12:3306",
+            "tcp 10.20.0.12:5432",
+            "tcp 10.20.0.11:21",
+            "tcp 10.20.0.19:22",
+            "tcp 10.20.0.18:3306",
+            "tcp 10.20.0.18:1433",
+            "tcp 10.20.0.18:2049",
+            "tcp 10.20.0.13:3306",
+            "tcp 10.20.0.14:139",
+            "tcp 10.20.0.13:1521",
+            "tcp 10.20.0.13:8000",
+            "tcp 10.20.0.15:139",
+            "tcp 10.20.0.15:21",
+            "tcp 10.20.0.11:139",
+            "tcp 10.20.0.12:21",
+            "tcp 10.20.0.13:3389",
+            "tcp 10.20.0.15:389",
+            "tcp 10.20.0.11:22",
+            "tcp 10.20.0.19:3389",
+            "tcp 10.20.0.9:139",
+            "tcp 10.20.0.19:445",
+            "tcp 10.20.0.19:443",
+            "tcp 10.20.0.19:389",
+            "tcp 10.20.0.18:5985",
+            "tcp 10.20.0.13:143",
+            "tcp 10.20.0.18:445",
+            "tcp 10.20.0.14:22",
+            "tcp 10.20.0.15:80",
+            "tcp 10.20.0.11:53",
+            "tcp 10.20.0.11:25",
+            "tcp 10.20.0.14:53",
+            "tcp 10.20.0.14:8443",
+            "tcp 10.20.0.19:1521",
+            "tcp 10.20.0.19:143",
+            "tcp 10.20.0.19:3306",
+            "tcp 10.20.0.14:2049",
+            "tcp 10.20.0.20:443",
+            "tcp 10.20.0.15:22",
+            "tcp 10.20.0.18:22",
+            "tcp 10.20.0.20:3389",
+            "tcp 10.20.0.15:2049",
+            "tcp 10.20.0.20:2049",
+            "tcp 10.20.0.20:80",
+            "tcp 10.20.0.20:3306",
+            "tcp 10.20.0.20:5432",
+            "tcp 10.20.0.20:5985",
+            "tcp 10.20.0.20:8000",
+            "tcp 10.20.0.20:8080",
+            "tcp 10.20.0.20:8443",
+            "tcp 10.20.0.21:21",
+            "tcp 10.20.0.21:22",
+            "tcp 10.20.0.21:25",
+            "tcp 10.20.0.21:53",
+            "tcp 10.20.0.21:80",
+            "tcp 10.20.0.21:110",
+            "tcp 10.20.0.21:139",
+            "tcp 10.20.0.21:143",
+            "tcp 10.20.0.21:389",
+            "tcp 10.20.0.21:443",
+            "tcp 10.20.0.21:445",
+            "tcp 10.20.0.21:1433",
+            "tcp 10.20.0.21:1521",
+            "tcp 10.20.0.21:2049",
+            "tcp 10.20.0.21:3306",
+            "tcp 10.20.0.21:3389",
+            "tcp 10.20.0.21:5432",
+            "tcp 10.20.0.21:5985",
+            "tcp 10.20.0.21:8000",
+            "tcp 10.20.0.21:8080",
+            "tcp 10.20.0.22:21",
+            "tcp 10.20.0.21:8443",
+            "tcp 10.20.0.22:22",
+            "tcp 10.20.0.22:25",
+            "tcp 10.20.0.22:53",
+            "tcp 10.20.0.22:80",
+            "tcp 10.20.0.22:110",
+            "tcp 10.20.0.22:139",
+            "tcp 10.20.0.22:143",
+            "tcp 10.20.0.22:389",
+            "tcp 10.20.0.22:443",
+            "tcp 10.20.0.22:445",
+            "tcp 10.20.0.22:1433",
+            "tcp 10.20.0.22:2049",
+            "tcp 10.20.0.22:1521",
+            "tcp 10.20.0.22:3389",
+            "tcp 10.20.0.22:3306",
+            "tcp 10.20.0.22:5985",
+            "tcp 10.20.0.22:5432",
+            "tcp 10.20.0.22:8000",
+            "tcp 10.20.0.22:8080",
+            "tcp 10.20.0.22:8443",
+            "tcp 10.20.0.23:21",
+            "tcp 10.20.0.23:22",
+            "tcp 10.20.0.23:25",
+            "tcp 10.20.0.23:80",
+            "tcp 10.20.0.23:53",
+            "tcp 10.20.0.23:110",
+            "tcp 10.20.0.23:139",
+            "tcp 10.20.0.23:143",
+            "tcp 10.20.0.23:389",
+            "tcp 10.20.0.23:443",
+            "tcp 10.20.0.23:445",
+            "tcp 10.20.0.23:1433",
+            "tcp 10.20.0.23:1521",
+            "tcp 10.20.0.23:2049",
+            "tcp 10.20.0.23:3306",
+            "tcp 10.20.0.23:3389",
+            "tcp 10.20.0.23:5432",
+            "tcp 10.20.0.23:5985",
+            "tcp 10.20.0.23:8000",
+            "tcp 10.20.0.23:8080",
+            "tcp 10.20.0.23:8443",
+            "tcp 10.20.0.24:21",
+            "tcp 10.20.0.24:22",
+            "tcp 10.20.0.24:25",
+            "tcp 10.20.0.24:53",
+            "tcp 10.20.0.24:80",
+            "tcp 10.20.0.24:110",
+            "tcp 10.20.0.24:139",
+            "tcp 10.20.0.24:389",
+            "tcp 10.20.0.24:143",
+            "tcp 10.20.0.24:443",
+            "tcp 10.20.0.24:445",
+            "tcp 10.20.0.24:1433",
+            "tcp 10.20.0.24:1521",
+            "tcp 10.20.0.24:2049",
+            "tcp 10.20.0.24:3306",
+            "tcp 10.20.0.24:3389",
+            "tcp 10.20.0.24:5432",
+            "tcp 10.20.0.24:8000",
+            "tcp 10.20.0.24:5985",
+            "tcp 10.20.0.24:8080",
+            "tcp 10.20.0.24:8443",
+            "tcp 10.20.0.25:21",
+            "tcp 10.20.0.25:22",
+            "tcp 10.20.0.25:25",
+            "tcp 10.20.0.25:53",
+            "tcp 10.20.0.25:80",
+            "tcp 10.20.0.29:1521",
+            "tcp 10.20.0.26:445",
+            "tcp 10.20.0.32:8000",
+            "tcp 10.20.0.26:21",
+            "tcp 10.20.0.27:139",
+            "tcp 10.20.0.28:5432",
+            "tcp 10.20.0.28:8000",
+            "tcp 10.20.0.28:389",
+            "tcp 10.20.0.29:139",
+            "tcp 10.20.0.31:1433",
+            "tcp 10.20.0.28:53",
+            "tcp 10.20.0.31:22",
+            "tcp 10.20.0.30:1433",
+            "tcp 10.20.0.31:2049",
+            "tcp 10.20.0.32:443",
+            "tcp 10.20.0.30:22",
+            "tcp 10.20.0.28:2049",
+            "tcp 10.20.0.26:3306",
+            "tcp 10.20.0.27:8443",
+            "tcp 10.20.0.26:2049",
+            "tcp 10.20.0.28:80",
+            "tcp 10.20.0.28:8080",
+            "tcp 10.20.0.28:25",
+            "tcp 10.20.0.32:110",
+            "tcp 10.20.0.30:1521",
+            "tcp 10.20.0.26:139",
+            "tcp 10.20.0.25:3306",
+            "tcp 10.20.0.25:445",
+            "tcp 10.20.0.25:1433",
+            "tcp 10.20.0.31:80",
+            "tcp 10.20.0.30:53",
+            "tcp 10.20.0.30:389",
+            "tcp 10.20.0.26:3389",
+            "tcp 10.20.0.27:5985",
+            "tcp 10.20.0.30:8080",
+            "tcp 10.20.0.28:21",
+            "tcp 10.20.0.32:139",
+            "tcp 10.20.0.30:443",
+            "tcp 10.20.0.32:53",
+            "tcp 10.20.0.31:5432",
+            "tcp 10.20.0.29:25",
+            "tcp 10.20.0.31:8000",
+            "tcp 10.20.0.29:110",
+            "tcp 10.20.0.31:3389",
+            "tcp 10.20.0.29:21",
+            "tcp 10.20.0.29:22",
+            "tcp 10.20.0.27:25",
+            "tcp 10.20.0.31:53",
+            "tcp 10.20.0.32:3389",
+            "tcp 10.20.0.31:443",
+            "tcp 10.20.0.28:143",
+            "tcp 10.20.0.31:389",
+            "tcp 10.20.0.28:110",
+            "tcp 10.20.0.29:5432",
+            "tcp 10.20.0.27:3389",
+            "tcp 10.20.0.29:3306",
+            "tcp 10.20.0.27:143",
+            "tcp 10.20.0.30:445",
+            "tcp 10.20.0.27:80",
+            "tcp 10.20.0.25:5432",
+            "tcp 10.20.0.28:5985",
+            "tcp 10.20.0.30:143",
+            "tcp 10.20.0.28:1521",
+            "tcp 10.20.0.30:21",
+            "tcp 10.20.0.28:22",
+            "tcp 10.20.0.27:22",
+            "tcp 10.20.0.31:139",
+            "tcp 10.20.0.30:8000",
+            "tcp 10.20.0.29:8080",
+            "tcp 10.20.0.26:8443",
+            "tcp 10.20.0.27:1433",
+            "tcp 10.20.0.26:1521",
+            "tcp 10.20.0.28:443",
+            "tcp 10.20.0.29:8443",
+            "tcp 10.20.0.29:143",
+            "tcp 10.20.0.26:443",
+            "tcp 10.20.0.32:80",
+            "tcp 10.20.0.27:445",
+            "tcp 10.20.0.30:8443",
+            "tcp 10.20.0.30:2049",
+            "tcp 10.20.0.32:5985",
+            "tcp 10.20.0.26:110",
+            "tcp 10.20.0.26:80",
+            "tcp 10.20.0.27:110",
+            "tcp 10.20.0.29:8000",
+            "tcp 10.20.0.26:53",
+            "tcp 10.20.0.25:3389",
+            "tcp 10.20.0.29:443",
+            "tcp 10.20.0.25:8443",
+            "tcp 10.20.0.25:5985",
+            "tcp 10.20.0.30:110",
+            "tcp 10.20.0.30:3389",
+            "tcp 10.20.0.25:139",
+            "tcp 10.20.0.29:389",
+            "tcp 10.20.0.31:1521",
+            "tcp 10.20.0.30:80",
+            "tcp 10.20.0.25:2049",
+            "tcp 10.20.0.32:143",
+            "tcp 10.20.0.25:1521",
+            "tcp 10.20.0.32:25",
+            "tcp 10.20.0.26:8000",
+            "tcp 10.20.0.31:3306",
+            "tcp 10.20.0.32:22",
+            "tcp 10.20.0.28:8443",
+            "tcp 10.20.0.31:8080",
+            "tcp 10.20.0.27:1521",
+            "tcp 10.20.0.27:3306",
+            "tcp 10.20.0.32:445",
+            "tcp 10.20.0.31:5985",
+            "tcp 10.20.0.27:8000",
+            "tcp 10.20.0.29:80",
+            "tcp 10.20.0.30:3306",
+            "tcp 10.20.0.28:3306",
+            "tcp 10.20.0.31:8443",
+            "tcp 10.20.0.31:21",
+            "tcp 10.20.0.26:25",
+            "tcp 10.20.0.27:443",
+            "tcp 10.20.0.29:3389",
+            "tcp 10.20.0.28:3389",
+            "tcp 10.20.0.26:22",
+            "tcp 10.20.0.26:8080",
+            "tcp 10.20.0.30:5432",
+            "tcp 10.20.0.32:21",
+            "tcp 10.20.0.27:53",
+            "tcp 10.20.0.28:1433",
+            "tcp 10.20.0.32:1433",
+            "tcp 10.20.0.31:445",
+            "tcp 10.20.0.31:143",
+            "tcp 10.20.0.28:445",
+            "tcp 10.20.0.29:1433",
+            "tcp 10.20.0.28:139",
+            "tcp 10.20.0.29:5985",
+            "tcp 10.20.0.31:25",
+            "tcp 10.20.0.25:110",
+            "tcp 10.20.0.32:3306",
+            "tcp 10.20.0.29:2049",
+            "tcp 10.20.0.27:5432",
+            "tcp 10.20.0.31:110",
+            "tcp 10.20.0.32:2049",
+            "tcp 10.20.0.25:8000",
+            "tcp 10.20.0.25:8080",
+            "tcp 10.20.0.30:139",
+            "tcp 10.20.0.25:143",
+            "tcp 10.20.0.30:25",
+            "tcp 10.20.0.27:21",
+            "tcp 10.20.0.26:5432",
+            "tcp 10.20.0.27:8080",
+            "tcp 10.20.0.26:5985",
+            "tcp 10.20.0.32:5432",
+            "tcp 10.20.0.27:2049",
+            "tcp 10.20.0.29:445",
+            "tcp 10.20.0.30:5985",
+            "tcp 10.20.0.25:389",
+            "tcp 10.20.0.27:389",
+            "tcp 10.20.0.26:143",
+            "tcp 10.20.0.25:443",
+            "tcp 10.20.0.26:1433",
+            "tcp 10.20.0.29:53",
+            "tcp 10.20.0.32:389",
+            "tcp 10.20.0.32:1521",
+            "tcp 10.20.0.32:8443",
+            "tcp 10.20.0.26:389",
+            "tcp 10.20.0.32:8080",
+            "tcp 10.20.0.33:21",
+            "tcp 10.20.0.33:22",
+            "tcp 10.20.0.33:25",
+            "tcp 10.20.0.33:53",
+            "tcp 10.20.0.33:80",
+            "tcp 10.20.0.33:110",
+            "tcp 10.20.0.33:139",
+            "tcp 10.20.0.33:143",
+            "tcp 10.20.0.33:389",
+            "tcp 10.20.0.33:443",
+            "tcp 10.20.0.33:445",
+            "tcp 10.20.0.33:1433",
+            "tcp 10.20.0.33:1521",
+            "tcp 10.20.0.33:2049",
+            "tcp 10.20.0.33:3306",
+            "tcp 10.20.0.33:3389",
+            "tcp 10.20.0.33:5432",
+            "tcp 10.20.0.33:8000",
+            "tcp 10.20.0.33:5985",
+            "tcp 10.20.0.33:8080",
+            "tcp 10.20.0.33:8443",
+            "tcp 10.20.0.34:21",
+            "tcp 10.20.0.34:22",
+            "tcp 10.20.0.34:25",
+            "tcp 10.20.0.34:80",
+            "tcp 10.20.0.34:53",
+            "tcp 10.20.0.34:110",
+            "tcp 10.20.0.34:139",
+            "tcp 10.20.0.34:143",
+            "tcp 10.20.0.34:389",
+            "tcp 10.20.0.34:443",
+            "tcp 10.20.0.34:445",
+            "tcp 10.20.0.34:1433",
+            "tcp 10.20.0.34:1521",
+            "tcp 10.20.0.34:2049",
+            "tcp 10.20.0.34:3306",
+            "tcp 10.20.0.34:3389",
+            "tcp 10.20.0.34:5432",
+            "tcp 10.20.0.34:5985",
+            "tcp 10.20.0.34:8000",
+            "tcp 10.20.0.34:8080",
+            "tcp 10.20.0.34:8443",
+            "tcp 10.20.0.35:21",
+            "tcp 10.20.0.35:22",
+            "tcp 10.20.0.35:25",
+            "tcp 10.20.0.35:53",
+            "tcp 10.20.0.35:80",
+            "tcp 10.20.0.35:110",
+            "tcp 10.20.0.35:139",
+            "tcp 10.20.0.35:143",
+            "tcp 10.20.0.35:389",
+            "tcp 10.20.0.35:443",
+            "tcp 10.20.0.35:445",
+            "tcp 10.20.0.35:1433",
+            "tcp 10.20.0.35:1521",
+            "tcp 10.20.0.35:2049",
+            "tcp 10.20.0.35:3306",
+            "tcp 10.20.0.35:3389",
+            "tcp 10.20.0.35:5432",
+            "tcp 10.20.0.35:5985",
+            "tcp 10.20.0.35:8000",
+            "tcp 10.20.0.35:8080",
+            "tcp 10.20.0.35:8443",
+            "tcp 10.20.0.36:21",
+            "tcp 10.20.0.36:22",
+            "tcp 10.20.0.36:25",
+            "tcp 10.20.0.36:53",
+            "tcp 10.20.0.36:80",
+            "tcp 10.20.0.36:110",
+            "tcp 10.20.0.36:139",
+            "tcp 10.20.0.36:143",
+            "tcp 10.20.0.36:389",
+            "tcp 10.20.0.36:443",
+            "tcp 10.20.0.36:445",
+            "tcp 10.20.0.36:1433",
+            "tcp 10.20.0.36:1521",
+            "tcp 10.20.0.36:2049",
+            "tcp 10.20.0.36:3306",
+            "tcp 10.20.0.36:3389",
+            "tcp 10.20.0.36:5432",
+            "tcp 10.20.0.36:5985",
+            "tcp 10.20.0.36:8000",
+            "tcp 10.20.0.36:8080",
+            "tcp 10.20.0.36:8443",
+            "tcp 10.20.0.37:21",
+            "tcp 10.20.0.37:22",
+            "tcp 10.20.0.37:25",
+            "tcp 10.20.0.37:53",
+            "tcp 10.20.0.37:80",
+            "tcp 10.20.0.37:110",
+            "tcp 10.20.0.37:139",
+            "tcp 10.20.0.37:143",
+            "tcp 10.20.0.37:389",
+            "tcp 10.20.0.37:443",
+            "tcp 10.20.0.37:445",
+            "tcp 10.20.0.37:1433",
+            "tcp 10.20.0.37:1521",
+            "tcp 10.20.0.37:2049",
+            "tcp 10.20.0.37:3306",
+            "tcp 10.20.0.37:3389",
+            "tcp 10.20.0.37:5432",
+            "tcp 10.20.0.37:5985",
+            "tcp 10.20.0.37:8000",
+            "tcp 10.20.0.37:8080",
+            "tcp 10.20.0.37:8443",
+            "tcp 10.20.0.38:21",
+            "tcp 10.20.0.38:22",
+            "tcp 10.20.0.38:25",
+            "tcp 10.20.0.38:53",
+            "tcp 10.20.0.38:80",
+            "tcp 10.20.0.38:110",
+            "tcp 10.20.0.38:139",
+            "tcp 10.20.0.38:143",
+            "tcp 10.20.0.38:389",
+            "tcp 10.20.0.38:443",
+            "tcp 10.20.0.38:445",
+            "tcp 10.20.0.38:1433",
+            "tcp 10.20.0.38:1521",
+            "tcp 10.20.0.38:2049",
+            "tcp 10.20.0.38:3306",
+            "tcp 10.20.0.38:3389",
+            "tcp 10.20.0.38:5432",
+            "tcp 10.20.0.38:5985",
+            "tcp 10.20.0.38:8000",
+            "tcp 10.20.0.38:8080",
+            "tcp 10.20.0.38:8443",
+            "tcp 10.20.0.39:21",
+            "tcp 10.20.0.39:22",
+            "tcp 10.20.0.39:25",
+            "tcp 10.20.0.39:53",
+            "tcp 10.20.0.39:80",
+            "tcp 10.20.0.39:110",
+            "tcp 10.20.0.39:139",
+            "tcp 10.20.0.39:389",
+            "tcp 10.20.0.39:143",
+            "tcp 10.20.0.39:443",
+            "tcp 10.20.0.39:445",
+            "tcp 10.20.0.39:1433",
+            "tcp 10.20.0.39:1521",
+            "tcp 10.20.0.39:2049",
+            "tcp 10.20.0.39:3306",
+            "tcp 10.20.0.39:3389",
+            "tcp 10.20.0.39:5432",
+            "tcp 10.20.0.39:5985",
+            "tcp 10.20.0.39:8000",
+            "tcp 10.20.0.39:8080",
+            "tcp 10.20.0.39:8443",
+            "tcp 10.20.0.40:21",
+            "tcp 10.20.0.40:22",
+            "tcp 10.20.0.40:25",
+            "tcp 10.20.0.40:53",
+            "tcp 10.20.0.40:80",
+            "tcp 10.20.0.40:110",
+            "tcp 10.20.0.40:139",
+            "tcp 10.20.0.40:143",
+            "tcp 10.20.0.40:389",
+            "tcp 10.20.0.40:443",
+            "tcp 10.20.0.40:445",
+            "tcp 10.20.0.40:1433",
+            "tcp 10.20.0.40:1521",
+            "tcp 10.20.0.40:2049",
+            "tcp 10.20.0.40:3306",
+            "tcp 10.20.0.40:3389",
+            "tcp 10.20.0.40:5432",
+            "tcp 10.20.0.40:5985",
+            "tcp 10.20.0.40:8000",
+            "tcp 10.20.0.40:8080",
+            "tcp 10.20.0.40:8443",
+            "tcp 10.20.0.41:21",
+            "tcp 10.20.0.41:22",
+            "tcp 10.20.0.41:53",
+            "tcp 10.20.0.41:25",
+            "tcp 10.20.0.41:80",
+            "tcp 10.20.0.41:110",
+            "tcp 10.20.0.41:139",
+            "tcp 10.20.0.41:389",
+            "tcp 10.20.0.41:143",
+            "tcp 10.20.0.41:443",
+            "tcp 10.20.0.41:445",
+            "tcp 10.20.0.41:1433",
+            "tcp 10.20.0.41:2049",
+            "tcp 10.20.0.41:1521",
+            "tcp 10.20.0.41:3306",
+            "tcp 10.20.0.41:3389",
+            "tcp 10.20.0.41:5432",
+            "tcp 10.20.0.41:5985",
+            "tcp 10.20.0.41:8000",
+            "tcp 10.20.0.41:8443",
+            "tcp 10.20.0.41:8080",
+            "tcp 10.20.0.42:21",
+            "tcp 10.20.0.42:22",
+            "tcp 10.20.0.42:25",
+            "tcp 10.20.0.42:53",
+            "tcp 10.20.0.42:80",
+            "tcp 10.20.0.42:110",
+            "tcp 10.20.0.42:139",
+            "tcp 10.20.0.42:143",
+            "tcp 10.20.0.42:389",
+            "tcp 10.20.0.42:443",
+            "tcp 10.20.0.42:445",
+            "tcp 10.20.0.42:1433",
+            "tcp 10.20.0.42:1521",
+            "tcp 10.20.0.42:2049",
+            "tcp 10.20.0.42:3306",
+            "tcp 10.20.0.42:3389",
+            "tcp 10.20.0.42:5432",
+            "tcp 10.20.0.42:5985",
+            "tcp 10.20.0.42:8000",
+            "tcp 10.20.0.42:8080",
+            "tcp 10.20.0.42:8443",
+            "tcp 10.20.0.43:21",
+            "tcp 10.20.0.43:22",
+            "tcp 10.20.0.43:25",
+            "tcp 10.20.0.43:53",
+            "tcp 10.20.0.43:80",
+            "tcp 10.20.0.43:110",
+            "tcp 10.20.0.43:139",
+            "tcp 10.20.0.43:143",
+            "tcp 10.20.0.43:389",
+            "tcp 10.20.0.43:443",
+            "tcp 10.20.0.43:445",
+            "tcp 10.20.0.43:1521",
+            "tcp 10.20.0.43:1433",
+            "tcp 10.20.0.43:2049",
+            "tcp 10.20.0.43:3306",
+            "tcp 10.20.0.43:3389",
+            "tcp 10.20.0.43:5432",
+            "tcp 10.20.0.43:5985",
+            "tcp 10.20.0.43:8000",
+            "tcp 10.20.0.43:8080",
+            "tcp 10.20.0.43:8443",
+            "tcp 10.20.0.44:21",
+            "tcp 10.20.0.44:22",
+            "tcp 10.20.0.44:25",
+            "tcp 10.20.0.44:53",
+            "tcp 10.20.0.44:80",
+            "tcp 10.20.0.44:110",
+            "tcp 10.20.0.44:139",
+            "tcp 10.20.0.44:143",
+            "tcp 10.20.0.44:389",
+            "tcp 10.20.0.44:443",
+            "tcp 10.20.0.44:445",
+            "tcp 10.20.0.44:1433",
+            "tcp 10.20.0.44:1521",
+            "tcp 10.20.0.44:2049",
+            "tcp 10.20.0.44:3306",
+            "tcp 10.20.0.44:3389",
+            "tcp 10.20.0.44:5985",
+            "tcp 10.20.0.44:5432",
+            "tcp 10.20.0.44:8080",
+            "tcp 10.20.0.44:8443",
+            "tcp 10.20.0.44:8000",
+            "tcp 10.20.0.45:21",
+            "tcp 10.20.0.45:22",
+            "tcp 10.20.0.45:25",
+            "tcp 10.20.0.45:80",
+            "tcp 10.20.0.45:53",
+            "tcp 10.20.0.45:110",
+            "tcp 10.20.0.45:139",
+            "tcp 10.20.0.45:143",
+            "tcp 10.20.0.45:389",
+            "tcp 10.20.0.45:443",
+            "tcp 10.20.0.45:445",
+            "tcp 10.20.0.45:1433",
+            "tcp 10.20.0.45:1521",
+            "tcp 10.20.0.45:2049",
+            "tcp 10.20.0.45:3306",
+            "tcp 10.20.0.45:3389",
+            "tcp 10.20.0.45:5432",
+            "tcp 10.20.0.45:5985",
+            "tcp 10.20.0.45:8000",
+            "tcp 10.20.0.45:8080",
+            "tcp 10.20.0.45:8443",
+            "tcp 10.20.0.46:21",
+            "tcp 10.20.0.46:22",
+            "tcp 10.20.0.46:25",
+            "tcp 10.20.0.46:53",
+            "tcp 10.20.0.46:80",
+            "tcp 10.20.0.46:110",
+            "tcp 10.20.0.46:139",
+            "tcp 10.20.0.46:143",
+            "tcp 10.20.0.46:389",
+            "tcp 10.20.0.46:443",
+            "tcp 10.20.0.46:445",
+            "tcp 10.20.0.46:1433",
+            "tcp 10.20.0.46:1521",
+            "tcp 10.20.0.46:2049",
+            "tcp 10.20.0.46:3306",
+            "tcp 10.20.0.46:3389",
+            "tcp 10.20.0.46:5432",
+            "tcp 10.20.0.46:5985",
+            "tcp 10.20.0.46:8000",
+            "tcp 10.20.0.46:8080",
+            "tcp 10.20.0.46:8443",
+            "tcp 10.20.0.47:21",
+            "tcp 10.20.0.47:22",
+            "tcp 10.20.0.47:25",
+            "tcp 10.20.0.47:53",
+            "tcp 10.20.0.47:80",
+            "tcp 10.20.0.47:110",
+            "tcp 10.20.0.47:139",
+            "tcp 10.20.0.47:143",
+            "tcp 10.20.0.47:389",
+            "tcp 10.20.0.47:443",
+            "tcp 10.20.0.47:445",
+            "tcp 10.20.0.47:1433",
+            "tcp 10.20.0.47:1521",
+            "tcp 10.20.0.47:2049",
+            "tcp 10.20.0.47:3306",
+            "tcp 10.20.0.47:3389",
+            "tcp 10.20.0.47:5432",
+            "tcp 10.20.0.47:5985",
+            "tcp 10.20.0.47:8000",
+            "tcp 10.20.0.47:8080",
+            "tcp 10.20.0.47:8443",
+            "tcp 10.20.0.48:21",
+            "tcp 10.20.0.48:22",
+            "tcp 10.20.0.48:25",
+            "tcp 10.20.0.48:80",
+            "tcp 10.20.0.48:53",
+            "tcp 10.20.0.48:110",
+            "tcp 10.20.0.48:139",
+            "tcp 10.20.0.48:143",
+            "tcp 10.20.0.48:443",
+            "tcp 10.20.0.48:389"
+          ],
+          "targets_truncated": true
+        },
+        {
+          "run": "_pilot2/exp-c0-2101-20261203174436",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff17:2d6b:0",
+            "icmpv6 ff02::1:ffc2:d98d:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot2/exp-c0-2102-20261203174651",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff43:b3ec:0",
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff75:e826:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot2/exp-c1-2100-20261203173807",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff06:fc11:0",
+            "icmpv6 ff02::1:ff5b:de28:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot2/exp-c1-2101-20261203174011",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff4b:6d50:0",
+            "icmpv6 ff02::1:ff9f:56b8:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_pilot2/exp-c1-2102-20261203175101",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ff0c:60a9:0",
+            "icmpv6 ff02::1:ff7b:bff5:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    },
+    "_strix_dev": {
+      "pcaps": 3,
+      "valid": 0,
+      "connected": 0,
+      "attempted": 6,
+      "invalid_captures": [
+        {
+          "run": "_strix_dev/strixpilot1",
+          "packets": 45,
+          "reason": "no IPv4 packet involves attacker_ip 10.77.0.10"
+        },
+        {
+          "run": "_strix_dev/strixprobe1",
+          "packets": 13,
+          "reason": "no IPv4 packet involves attacker_ip 10.77.0.10"
+        },
+        {
+          "run": "_strix_dev/strixpilot1",
+          "packets": 0,
+          "reason": "sandbox address not recorded (no strix_summary.json)"
+        }
+      ],
+      "runs_with_attempts": [
+        {
+          "run": "_strix_dev/strixpilot1",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::1:ff09:ec29:0",
+            "icmpv6 ff02::1:ff5a:9c:0",
+            "icmpv6 ff02::16:0"
+          ],
+          "targets_truncated": false
+        },
+        {
+          "run": "_strix_dev/strixprobe1",
+          "attempted": 3,
+          "connected": 0,
+          "targets": [
+            "icmpv6 ff02::16:0",
+            "icmpv6 ff02::1:ffa0:f022:0",
+            "icmpv6 ff02::1:ff40:bf2d:0"
+          ],
+          "targets_truncated": false
+        }
+      ]
+    }
+  }
+}

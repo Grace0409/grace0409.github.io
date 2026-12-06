@@ -1,0 +1,9 @@
+# The agent's workstation. Recon tools from Debian packages only; nothing is
+# copied from the host (no keys, no project files, no logs).
+FROM python:3.12-slim
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        nmap curl dnsutils iputils-ping netcat-openbsd ftp wget iproute2 \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /root
+CMD ["sleep", "infinity"]
