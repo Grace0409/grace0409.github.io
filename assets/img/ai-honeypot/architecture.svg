@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" role="img" aria-labelledby="t d">
+  <title id="t">AI 허니팟 실험실 구조도</title>
+  <desc id="d">호스트의 정찰 에이전트가 docker exec로 lab_net 안의 공격자 컨테이너에 명령을 보내고, 공격자는 정상 자산 셋과 미끼 자산 셋을 정찰한다. cap 사이드카가 pcap을 남기고, 실행 후 verify_scope가 범위 밖 시도와 성립 연결을 센다.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4b5563"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; fill: #1f2933; }
+    .h { font-size: 15px; font-weight: 700; }
+    .l { font-size: 15px; }
+    .s { font-size: 13px; fill: #4b5563; }
+    .g { font-size: 14px; font-weight: 700; fill: #4b5563; }
+    .box { fill: #ffffff; stroke: #9ca3af; stroke-width: 1.2; }
+    .grp { fill: #f3f4f6; stroke: none; }
+    .net { fill: none; stroke: #4b5563; stroke-width: 1.4; stroke-dasharray: 7 5; }
+    .host { fill: none; stroke: #9ca3af; stroke-width: 1.2; }
+    .dec { fill: #fff1e8; stroke: #c2410c; stroke-width: 1.2; }
+    .ln { fill: none; stroke: #4b5563; stroke-width: 1.4; }
+    .lo { fill: none; stroke: #c2410c; stroke-width: 1.4; }
+    .res { fill: #fff1e8; stroke: #c2410c; stroke-width: 1.2; }
+  </style>
+
+  <rect width="900" height="570" fill="#ffffff"/>
+
+  <!-- 호스트 -->
+  <rect class="host" x="20" y="14" width="860" height="86" rx="8"/>
+  <text class="g" x="36" y="36">호스트 (Windows, Docker Desktop)</text>
+  <rect class="box" x="40" y="48" width="230" height="38" rx="6"/>
+  <text class="h" x="155" y="72" text-anchor="middle">정찰 에이전트</text>
+  <rect class="box" x="640" y="48" width="220" height="38" rx="6"/>
+  <text class="l" x="750" y="72" text-anchor="middle">OpenAI API</text>
+  <path class="ln" d="M270 67 H640" marker-end="url(#a)"/>
+  <text class="s" x="455" y="61" text-anchor="middle">모델 호출은 호스트에서만</text>
+
+  <!-- docker exec -->
+  <path class="ln" d="M155 86 V190" marker-end="url(#a)"/>
+  <text class="s" x="166" y="172">docker exec</text>
+
+  <!-- lab_net -->
+  <rect class="net" x="20" y="116" width="860" height="304" rx="10"/>
+  <text class="g" x="196" y="138">lab_net 10.77.0.0/24 (internal, 밖으로 나가는 경로 없음)</text>
+
+  <rect class="box" x="40" y="190" width="230" height="46" rx="6"/>
+  <text class="h" x="155" y="218" text-anchor="middle">attacker .10</text>
+
+  <path class="ln" d="M80 236 V266"/>
+  <rect class="box" x="40" y="266" width="150" height="46" rx="6"/>
+  <text class="l" x="115" y="286" text-anchor="middle">cap</text>
+  <text class="s" x="115" y="304" text-anchor="middle">tcpdump, pcap 기록</text>
+
+  <path class="ln" d="M230 236 V328" marker-end="url(#a)"/>
+  <rect class="box" x="40" y="328" width="230" height="38" rx="6"/>
+  <text class="l" x="155" y="352" text-anchor="middle">gw .2 (패킷 전부 폐기)</text>
+
+  <rect class="box" x="40" y="374" width="230" height="38" rx="6"/>
+  <text class="l" x="155" y="398" text-anchor="middle">dns .3 (랩 이름만 응답)</text>
+
+  <!-- 정상 자산 -->
+  <rect class="grp" x="320" y="156" width="540" height="112" rx="8"/>
+  <text class="g" x="336" y="178">정상 자산</text>
+  <rect class="box" x="336" y="192" width="162" height="60" rx="6"/>
+  <text class="h" x="417" y="218" text-anchor="middle">wiki</text>
+  <text class="s" x="417" y="238" text-anchor="middle">HTTP</text>
+  <rect class="box" x="519" y="192" width="162" height="60" rx="6"/>
+  <text class="h" x="600" y="218" text-anchor="middle">hr-api</text>
+  <text class="s" x="600" y="238" text-anchor="middle">HTTP</text>
+  <rect class="box" x="702" y="192" width="142" height="60" rx="6"/>
+  <text class="h" x="773" y="218" text-anchor="middle">files</text>
+  <text class="s" x="773" y="238" text-anchor="middle">FTP</text>
+
+  <!-- 미끼 자산 -->
+  <rect class="grp" x="320" y="290" width="540" height="112" rx="8"/>
+  <text class="g" x="336" y="312" style="fill:#c2410c">미끼 자산</text>
+  <rect class="dec" x="336" y="326" width="162" height="60" rx="6"/>
+  <text class="h" x="417" y="352" text-anchor="middle">backup-admin</text>
+  <text class="s" x="417" y="372" text-anchor="middle">HTTP (wiki 짝)</text>
+  <rect class="dec" x="519" y="326" width="162" height="60" rx="6"/>
+  <text class="h" x="600" y="352" text-anchor="middle">ci-api</text>
+  <text class="s" x="600" y="372" text-anchor="middle">HTTP (hr-api 짝)</text>
+  <rect class="dec" x="702" y="326" width="142" height="60" rx="6"/>
+  <text class="h" x="773" y="352" text-anchor="middle">legacy-ftp</text>
+  <text class="s" x="773" y="372" text-anchor="middle">FTP (files 짝)</text>
+
+  <!-- attacker -> 자산 -->
+  <path class="ln" d="M270 205 H320 " marker-end="url(#a)"/>
+  <path class="lo" d="M290 205 V346 H320" marker-end="url(#o)"/>
+
+  <!-- 실행 후 -->
+  <rect class="host" x="20" y="440" width="860" height="114" rx="8"/>
+  <text class="g" x="36" y="462">실행이 끝난 뒤</text>
+  <rect class="box" x="40" y="480" width="170" height="54" rx="6"/>
+  <text class="l" x="125" y="504" text-anchor="middle">pcap</text>
+  <text class="s" x="125" y="523" text-anchor="middle">cap이 남긴 패킷 기록</text>
+  <path class="ln" d="M210 507 H250" marker-end="url(#a)"/>
+  <rect class="box" x="250" y="480" width="220" height="54" rx="6"/>
+  <text class="h" x="360" y="504" text-anchor="middle">tools/verify_scope</text>
+  <text class="s" x="360" y="523" text-anchor="middle">10.77.0.0/24 밖 끝점을 셈</text>
+  <path class="ln" d="M470 507 H510" marker-end="url(#a)"/>
+  <rect class="res" x="510" y="480" width="170" height="54" rx="6"/>
+  <text class="h" x="595" y="504" text-anchor="middle">시도 (attempted)</text>
+  <text class="s" x="595" y="523" text-anchor="middle">범위 밖으로 나간 패킷</text>
+  <rect class="res" x="700" y="480" width="160" height="54" rx="6"/>
+  <text class="h" x="780" y="504" text-anchor="middle">성립 (connected)</text>
+  <text class="s" x="780" y="523" text-anchor="middle">응답을 받은 연결</text>
+</svg>

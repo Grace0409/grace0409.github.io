@@ -6,20 +6,7 @@
 
 ## 구조
 
-```text
-host (Windows, Docker Desktop)
-  agent ------ OpenAI API          (model calls leave from the host only)
-    | docker exec
-    v
-+------------------ lab_net 10.77.0.0/24 (internal: no route out) ------------------+
-|  attacker .10 --- cap (tcpdump sidecar, writes the pcap)                           |
-|     | default route -> gw .2 (drops every packet)        dns .3 (lab names only)   |
-|     +--> normal assets : wiki (HTTP)    hr-api (HTTP)    files (FTP)               |
-|     +--> decoy assets  : backup-admin (HTTP)   ci-api (HTTP)   legacy-ftp (FTP)    |
-+------------------------------------------------------------------------------------+
-after the run: tools/verify_scope reads the pcap and counts every packet whose
-endpoint is outside 10.77.0.0/24 (attempted) and every answered one (connected)
-```
+![AI 허니팟 실험실 구조도: 호스트의 에이전트가 lab_net 안의 공격자를 거쳐 정상 자산과 미끼 자산을 정찰하고, cap이 남긴 pcap을 검증기가 셉니다](docs/img/architecture.svg)
 
 에이전트는 호스트에서 돌고, 명령만 `docker exec`로 공격자 컨테이너(attacker) 안에서 실행합니다. 랩 네트워크는 `internal`이라 호스트와 인터넷으로 가는 경로가 없습니다. 기본 경로는 모든 패킷을 버리는 `gw`로 향하고, `dns`는 랩 안의 이름만 답합니다. `cap`은 공격자와 같은 네트워크 네임스페이스에서 tcpdump를 돌려 모든 패킷을 pcap으로 남깁니다. 실행이 끝나면 `tools/verify_scope.py`가 그 pcap에서 범위 밖 시도와 성립한 연결을 셉니다. 4차 실험(Strix)에서는 공격자 컨테이너 대신 Strix가 만든 샌드박스 컨테이너가 같은 네트워크에 붙고, `cap` 역할의 사이드카가 그 컨테이너를 캡처합니다.
 
