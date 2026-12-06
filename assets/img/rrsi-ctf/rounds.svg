@@ -12,6 +12,7 @@
     .fresh { fill: none; stroke: #c2410c; stroke-width: 1.6; stroke-dasharray: 5 4; }
     .h0 { fill: #4b5563; }
   </style>
+  <rect x="0" y="0" width="100%" height="100%" rx="12" fill="#ffffff"/>
 
   <!-- grid: y = 360 - (v - 0.76) * 1600 -->
   <line class="grid" x1="80" y1="296" x2="870" y2="296"/>

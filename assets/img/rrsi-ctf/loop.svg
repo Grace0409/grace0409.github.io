@@ -21,6 +21,7 @@
     .lo { fill: none; stroke: #c2410c; stroke-width: 1.4; }
     .dash { fill: none; stroke: #9ca3af; stroke-width: 1.2; stroke-dasharray: 6 5; }
   </style>
+  <rect x="0" y="0" width="100%" height="100%" rx="12" fill="#ffffff"/>
 
   <rect class="grp" x="20" y="20" width="620" height="480" rx="10"/>
   <text class="g" x="40" y="48">RRSI 한 라운드 (Opus 5.5가 분석, 제안, 검사)</text>
