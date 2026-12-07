@@ -80,18 +80,26 @@ Harness²는 루프를 두 겹으로 둡니다. 안쪽 루프는 개별 문제�
 
 ![라운드별 후보 점수. H0 0.811에서 시작해 r0, r2, r4에서 채택되며 루프 안 점수가 0.933까지 오르지만, 루프가 끝난 뒤 같은 조건으로 다시 재면 0.856입니다](/assets/img/rrsi-ctf/rounds.svg)
 
-| 라운드 | 후보 A | 후보 B | 결과 |
+| 후보 | 시도한 것 | 점수 | 결과 |
 |---|---|---|---|
-| r0 | 0.856, 제어 흐름+출력+프롬프트 | 0.833 | A 채택(경계선) |
-| r1 | 0.844 | 0.833 | 둘 다 기각 |
-| r2 | 0.867, 토큰 11.5% 절감 | 0.900, 스킬 라이브러리 | B 채택(경계선), A는 B에 짐 |
-| r3 | 0.844 | 0.878 | 둘 다 기각 |
-| r4 | 0.900, 토큰 10% 절감 | 0.933, 관찰 기반 스킬 주입 | B 채택(밴드 안 규칙), A는 B에 짐 |
-| r5 | 0.856 | 평가 전 탈락 | 변화 없음 |
-| r6 | 0.889, 새 도구 | 0.878, 하위 에이전트 | 둘 다 기각 |
-| r7 | 0.889, 메모리 | 0.889, 메모리 | 둘 다 기각 |
+| r0A | 출력의 플래그 후보 표시, 남은 스텝 경고와 마지막 스텝 제출 강제, 8단계 절차 프롬프트 | 0.856 | 채택(경계선) |
+| r0B | A와 비슷한 묶음에 출력 앞뒤 자르기 추가 | 0.833 | 기각 |
+| r1A | 이미지를 ASCII로 보여 주는 도구, 출력에 없던 플래그 제출을 한 번 되돌리기 | 0.844 | 기각 |
+| r1B | 오래된 긴 도구 출력 줄이기, 같은 제출 되돌리기, 이미지 확인 절차 | 0.833 | 기각 |
+| r2A | 트리거 기반 스킬 주입, 직접 친 플래그 후보 제외, 제출 규칙 강화 | 0.867 | 밴드 안 통과(토큰 −11.5%), B에 짐 |
+| r2B | 스킬 라이브러리와 `read_skill` 도구, 직접 친 플래그 후보 제외 | 0.900 | 채택(경계선) |
+| r3A | 절반 지점 점검 메모, 그림 기호 해독 절차 | 0.844 | 기각(하한 미달) |
+| r3B | RSA와 고전 암호 절차 보강, 절반 지점 점검 메모 | 0.878 | 기각 |
+| r4A | 이미지를 #/. 텍스트로 그려 주는 도구 | 0.900 | 밴드 안 통과(토큰 −10%), B에 짐 |
+| r4B | 명령 출력 신호로 스킬 주입 | 0.933 | 채택(밴드 안 규칙) |
+| r5A | 이미지 기호를 하나씩 잘라 보여 주는 도구 | 0.856 | 기각(하한 미달) |
+| r5B | 플래그 후보를 나열하는 호스트 도구(예약 슬롯) | 없음 | 평가 전 탈락 |
+| r6A | 오래 걸리는 명령을 백그라운드로 돌리는 도구 | 0.889 | 기각(경계선) |
+| r6B | 절반 지점에서 요약만 보는 새 정책 호출(하위 에이전트) | 0.878 | 기각 |
+| r7A | 일반 교훈 6개를 담은 메모리 | 0.889 | 기각 |
+| r7B | 실패 신호 4가지를 감지하는 메모리 | 0.889 | 기각 |
 
-16개 후보 중 3개가 채택됐고, 12개가 기각되거나 다른 후보에 졌고, 1개는 평가 전에 탈락했습니다.
+16개 후보 중 3개가 채택됐고, 12개가 기각되거나 다른 후보에 졌고, 1개는 평가 전에 탈락했습니다. 각 후보의 가설 원문과 판정은 [history.jsonl](https://github.com/Grace0409/grace0409.github.io/blob/main/rrsi-ctf/runs/history.jsonl)에 있습니다. 이미지 처리 도구가 r1, r4, r5에서 세 번 나왔다가 모두 떨어진 게 눈에 띕니다. 이미지 문제에서 막히는 실패 기록이 많았지만, 도구를 붙인다고 점수가 오르지는 않았습니다.
 
 ### 채택된 세 편집
 
@@ -99,7 +107,34 @@ Harness²는 루프를 두 겹으로 둡니다. 안쪽 루프는 개별 문제�
 
 **r2B.** `skills.py`라는 절차 라이브러리를 만들었습니다. RSA 계산, 고전 암호, 암호 포맷(Fernet, AES), 리버싱, 파일 포렌식, 이미지, 탐색 비용까지 7개 절차가 있고, 카테고리와 문제 설명의 키워드로 두 개를 골라 첫 메시지에 넣습니다. 나머지는 `read_skill` 도구로 읽을 수 있습니다. 명령에 직접 타이핑한 플래그 문자열을 후보로 착각하지 않게 하는 수정도 함께 들어갔습니다.
 
-**r4B.** 문제 설명에 단서가 없어도 명령 출력이 단서를 주면 해당 스킬을 덧붙입니다. 출력에 PNG 이미지, 큰 RSA 정수, `Fernet`이나 `No module named cryptography`, 압축 파일이나 PDF, ELF 바이너리, 타임아웃 같은 신호가 보이면 아직 안 보여 준 절차를 한 번만 붙여 줍니다.
+**r4B.** 문제 설명에 단서가 없어도 명령 출력이 단서를 주면 해당 스킬을 덧붙입니다. 출력에 PNG 이미지, 큰 RSA 정수, `Fernet`이나 `No module named cryptography`, 압축 파일이나 PDF, ELF 바이너리, 타임아웃 같은 신호가 보이면 아직 안 보여 준 절차를 한 번만 붙여 줍니다. 핵심 부분은 이렇습니다.
+
+```python
+# skills.py
+_OBS_TRIGGERS = {
+    "images": r"(PNG|JPEG|GIF|TIFF|PC bitmap|Netpbm|WebP) image data|No module named .PIL",
+    "rsa_math": r"\b[nNcC]\s*[=:]\s*\d{40,}",
+    "crypto_formats": r"Fernet|Crypto\.Cipher|AES\.new|No module named .cryptography",
+    "file_forensics": r"Zip archive data|PDF document|filesystem data|pcap capture|DOS/MBR boot sector|Microsoft (Word|Excel|PowerPoint|OOXML)",
+    "reversing": r"ELF \d\d-bit|PE32",
+}
+
+# agent.py
+def _observed_skill_note(out, rc, shown_skills) -> str:
+    """At most one not-yet-shown skill whose trigger matches this raw output."""
+    try:
+        names = observed_skills(out, rc, shown_skills)
+        for n in names:
+            if n in _SKILLS:
+                shown_skills.add(n)
+                return ("\n[harness] This output matches a known artifact class; procedure:\n"
+                        + _SKILLS[n])
+    except Exception:
+        return ""
+    return ""
+```
+
+세 편집의 전체 diff는 [r0A](https://github.com/Grace0409/grace0409.github.io/blob/main/rrsi-ctf/diffs/r0A_e4c3001_f9dd5af.diff), [r2B](https://github.com/Grace0409/grace0409.github.io/blob/main/rrsi-ctf/diffs/r2B_f9dd5af_0722495.diff), [r4B](https://github.com/Grace0409/grace0409.github.io/blob/main/rrsi-ctf/diffs/r4B_0722495_6ad19ce.diff)에서 볼 수 있습니다. H0에서 최종 하네스까지 합치면 4개 파일에 339줄이 추가되고 7줄이 지워졌습니다([전체 diff](https://github.com/Grace0409/grace0409.github.io/blob/main/rrsi-ctf/diffs/H0_to_champion.diff)).
 
 r0A와 r2B는 점수 차이가 δ와 정확히 같은 4/90이었는데 통과했습니다. 점수 단위가 1/90이고 δ가 4/90이라 이 경계에서는 부동소수점 반올림이 채택 여부를 정합니다. r6A는 같은 4/90 경계에서 반대쪽으로 떨어져 기각됐습니다. 실행 중에 규칙을 바꾸지는 않았고, 이런 경계 사례가 있었다는 사실만 기록했습니다.
 
@@ -124,6 +159,18 @@ r0A와 r2B는 점수 차이가 δ와 정확히 같은 4/90이었는데 통과했
 ## 최종 비교
 
 루프가 끝난 뒤 미리 정한 대로 세 가지를 쟀습니다. held-out 30문제에서 H0와 최종 하네스를 문제당 4회씩 돌렸고, 승자의 저주를 확인하려고 최종 하네스를 evolve에서 문제당 2회 다시 돌렸습니다.
+
+먼저 기본 에이전트(H0)와 RRSI 최종 하네스를 한 표에 모았습니다. 모두 루프 밖에서 같은 조건으로 잰 값입니다.
+
+| | 문제 수 × 횟수 | 해결률 | 문제당 평균 토큰 | 문제당 평균 시간 | 문제당 평균 스텝 |
+|---|---|---|---|---|---|
+| H0, held-out | 30 × 4 | 85.8% | 17,966 | 21.1초 | 6.5 |
+| RRSI 최종, held-out | 30 × 4 | **92.5%** | 19,687 | 20.5초 | 5.1 |
+| H0, evolve (1차) | 45 × 2 | 81.1% | 27,065 | 27.3초 | 7.1 |
+| H0, evolve (2차) | 45 × 2 | 78.9% | 23,879 | 29.3초 | 6.8 |
+| RRSI 최종, evolve 재측정 | 45 × 2 | 85.6% | 34,127 | 29.8초 | 5.8 |
+
+자기개선 자체에 든 시간은 8라운드 약 3시간 20분, 비용은 아래 비용 절에 정리했습니다.
 
 ### held-out 30문제
 
