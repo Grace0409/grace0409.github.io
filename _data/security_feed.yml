@@ -76,3 +76,18 @@
 - date: 2026-12-02
   url: https://x.com/coinbureau/status/2127990908490854457
   text: '캐나다 정부가 외교부 수출 허가 시스템이 공격당해 군사, 상업 정보가 담긴 파일 12만 5,000개가 유출됐고 약 4,600명과 기관이 영향을 받았다고 확인했습니다.'
+- date: 2026-12-03
+  url: https://x.com/DarkWebInformer/status/2128190851285213667
+  text: 'Django 취약점 Django4Shell(CVE-2026-124827)은 GeoDjango RasterField를 통해 임의 파일 쓰기가 가능해 원격 코드 실행으로 이어질 수 있으며, 5.2.20, 6.0.11, 6.1.4에서 고쳐졌습니다(PoC 공개).'
+- date: 2026-12-04
+  url: https://x.com/securityLab_jp/status/2128766758484066652
+  text: '일본 라쿠텐증권에서 약 441만 건의 정보가 유출됐고, 원인은 SQL 인젝션이며 WAF 설정 미비와 검증 환경에 실제 서비스 데이터를 둔 규정 위반도 드러났습니다.'
+- date: 2026-12-05
+  url: https://x.com/TheHackersNews/status/2129091401728315455
+  text: 'CISA가 PingIDM과 Azure API Management의 치명적 취약점 3건이 실제 공격에 쓰이고 있다고 경고했고, 코드 실행과 권한 상승이 가능합니다.'
+- date: 2026-12-06
+  url: https://x.com/cvedotnow/status/2129390971284505048
+  text: 'pnpm 경로 탐색 취약점 CVE-2026-145650(CVSS 10.0)은 악성 의존성이 저장소 밖 파일을 덮어써 코드를 실행하게 하며, 기본값이 아닌 global virtual store 설정에서 해당되고 12.10.0에서 고쳐졌습니다.'
+- date: 2026-12-07
+  url: https://x.com/TheHackersNews/status/2129822818145837459
+  text: 'Microsoft Exchange 제로데이 CVE-2026-145693(CVSS 9.3)이 실제로 악용되고 있고, 악성 이메일로 Outlook Web Access 사용자의 메일을 읽고 보낼 수 있으며 아직 패치는 없습니다.'
