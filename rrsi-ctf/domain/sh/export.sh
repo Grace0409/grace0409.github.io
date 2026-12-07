@@ -6,7 +6,7 @@ OUT=$(readlink -f $SRC/../ext/blog)/rrsi-ctf
 R=$HOME/rsi/rrsi
 rm -rf "$OUT"; mkdir -p "$OUT"/{domain,harness_h0,harness_champion,diffs,runs,results,patches}
 cd $SRC
-cp adapter.py analyze.py briefs.py SKILL.md PATTERNS.md rrsi.json select_tasks.py MISSION_CHECKLIST.md "$OUT/domain/"
+cp adapter.py analyze.py briefs.py SKILL.md PATTERNS.md rrsi.json select_tasks.py CHECKLIST.md "$OUT/domain/"
 cp -r bench sh "$OUT/domain/"
 rm -f "$OUT"/domain/sh/traj.sh "$OUT"/domain/sh/gold.sh
 cp harness/*.py "$OUT/harness_h0/"
