@@ -38,7 +38,7 @@
   <text class="ax" x="840" y="384" text-anchor="middle">재측정</text>
 
   <!-- incumbent (in-loop) -->
-  <path class="inc" d="M120 278.2 H200 V206.9 H360 V136 H520 V82.7 H760"/>
+  <path class="inc" d="M120 278.2 H191 V206.9 H369 V136 H529 V82.7 H760"/>
   <path class="fresh" d="M760 82.7 L840 206.9"/>
 
   <!-- H0 runs -->
@@ -57,7 +57,7 @@
   <circle class="cand" cx="511" cy="136" r="5"/>
   <circle class="acc" cx="529" cy="82.7" r="5.5"/>
   <circle class="cand" cx="591" cy="206.9" r="5"/>
-  <path d="M604 318 l10 10 M614 318 l-10 10" stroke="#6b7280" stroke-width="1.6"/>
+  <path d="M604 340 l9 9 M613 340 l-9 9" stroke="#6b7280" stroke-width="1.6"/>
   <circle class="cand" cx="671" cy="153.8" r="5"/>
   <circle class="cand" cx="689" cy="171.5" r="5"/>
   <circle class="cand" cx="751" cy="153.8" r="5"/>
@@ -69,16 +69,18 @@
   <text class="lb" x="132" y="330">0.789</text>
   <text class="lb" x="540" y="78">0.933</text>
   <text class="lb" x="800" y="232">0.856</text>
-  <text class="ax" x="620" y="346">평가 전 탈락</text>
+  <text class="ax" x="620" y="349">r5B 평가 전 탈락(점수 없음)</text>
 
   <!-- legend -->
-  <circle class="acc" cx="96" cy="414" r="5.5"/>
-  <text class="lb" x="108" y="418">채택된 후보</text>
-  <circle class="cand" cx="216" cy="414" r="5"/>
-  <text class="lb" x="228" y="418">기각되거나 진 후보</text>
-  <line class="inc" x1="370" y1="414" x2="398" y2="414"/>
-  <text class="lb" x="406" y="418">루프 안 현재 하네스 점수</text>
-  <line class="fresh" x1="590" y1="414" x2="618" y2="414"/>
-  <text class="lb" x="626" y="418">최종 하네스를 새로 잰 값</text>
+  <circle class="h0" cx="86" cy="414" r="5"/>
+  <text class="lb" x="96" y="418">H0 두 번 측정</text>
+  <circle class="acc" cx="210" cy="414" r="5.5"/>
+  <text class="lb" x="220" y="418">채택된 후보</text>
+  <circle class="cand" cx="314" cy="414" r="5"/>
+  <text class="lb" x="324" y="418">기각되거나 진 후보</text>
+  <line class="inc" x1="462" y1="414" x2="486" y2="414"/>
+  <text class="lb" x="492" y="418">루프 안 현재 하네스</text>
+  <line class="fresh" x1="640" y1="414" x2="664" y2="414"/>
+  <text class="lb" x="670" y="418">최종 하네스 재측정</text>
   <text class="ax" x="80" y="28">evolve 45문제 × 2회 해결률</text>
 </svg>

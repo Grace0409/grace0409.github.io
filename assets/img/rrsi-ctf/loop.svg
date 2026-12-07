@@ -49,7 +49,7 @@
   <rect class="acc" x="40" y="310" width="260" height="110" rx="8"/>
   <text class="h" x="56" y="338">5. 선택 규칙</text>
   <text class="s" x="56" y="360">노이즈 하한: S' ≥ S* − δ</text>
-  <text class="s" x="56" y="380">δ 초과 향상: 토큰 증가 ≤ β0 + β1·ΔS</text>
+  <text class="s" x="56" y="380">δ 초과 향상: 토큰 증가 ≤ β0 + β1 ΔS</text>
   <text class="s" x="56" y="400">δ 안: 토큰 절감 또는 새 구조일 때만</text>
 
   <rect class="box" x="40" y="190" width="260" height="78" rx="8"/>
@@ -65,18 +65,16 @@
   <path class="ln" d="M170 190 L170 152" marker-end="url(#a)"/>
   <text class="s" x="56" y="465">이 과정을 8라운드 반복 (T=8)</text>
 
-  <rect class="box" x="670" y="70" width="210" height="118" rx="8"/>
-  <text class="h" x="686" y="98">evolve 45문제</text>
-  <text class="s" x="686" y="120">루프 안에서 점수를 매기고</text>
-  <text class="s" x="686" y="138">실패 기록을 분석가에게</text>
-  <text class="s" x="686" y="156">보여 주는 문제</text>
-
   <rect class="box" x="670" y="310" width="210" height="118" rx="8"/>
-  <text class="h" x="686" y="338">held-out 30문제</text>
-  <text class="s" x="686" y="360">루프가 끝난 뒤 H0와</text>
-  <text class="s" x="686" y="378">최종 하네스를 4회씩</text>
-  <text class="s" x="686" y="396">한 번만 비교</text>
+  <text class="h" x="686" y="338">evolve 45문제</text>
+  <text class="s" x="686" y="360">루프 안에서 점수를 매기고</text>
+  <text class="s" x="686" y="378">실패 기록을 분석가에게</text>
+  <text class="s" x="686" y="396">보여 주는 문제</text>
+  <path class="dash" d="M620 349 L670 349"/>
 
-  <path class="dash" d="M670 129 L640 129"/>
-  <path class="dash" d="M670 369 L640 369"/>
+  <rect class="box" x="670" y="70" width="210" height="118" rx="8" style="stroke-dasharray:6 5"/>
+  <text class="h" x="686" y="98">held-out 30문제</text>
+  <text class="s" x="686" y="120">루프에 보여 주지 않음.</text>
+  <text class="s" x="686" y="138">루프가 끝난 뒤 H0와 최종</text>
+  <text class="s" x="686" y="156">하네스를 4회씩 한 번 비교</text>
 </svg>
