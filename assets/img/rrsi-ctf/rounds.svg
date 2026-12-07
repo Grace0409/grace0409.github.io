@@ -1,86 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
-  <title id="t">라운드별 후보 점수와 현재 하네스 점수</title>
-  <desc id="d">evolve 45문제, 문제당 2회 기준 해결률. H0는 0.811과 0.789. 0라운드 A 0.856 채택, B 0.833. 1라운드 0.844, 0.833 기각. 2라운드 A 0.867 패배, B 0.900 채택. 3라운드 0.844, 0.878 기각. 4라운드 A 0.900 패배, B 0.933 채택. 5라운드 A 0.856 기각, B는 평가 전 탈락. 6라운드 0.889, 0.878 기각. 7라운드 0.889, 0.889 기각. 루프가 끝난 뒤 최종 하네스를 같은 조건에서 새로 재면 0.856.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d">
+  <title id="t">루프 안 점수와 루프 밖에서 다시 잰 점수</title>
+  <desc id="d">(a) 라운드별 evolve 해결률. 루프 안 최고 점수가 H0 0.811에서 r0, r2, r4에서 채택되며 0.933까지 오른다. (b) 루프가 끝난 뒤 다시 잰 점수. evolve에서 H0 0.800(두 번 평균), 최종 하네스 0.856, 루프 안 점수 0.933. held-out에서 H0 0.858, 최종 하네스 0.925.</desc>
   <style>
     text { font-family: Pretendard, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; fill: #1f2933; }
-    .ax { font-size: 13px; fill: #4b5563; }
-    .lb { font-size: 13px; }
+    .ax { font-size: 13px; fill: #6b7280; }
+    .pt { font-size: 15px; font-weight: 700; }
+    .lb { font-size: 14px; }
     .grid { stroke: #e5e7eb; stroke-width: 1; }
-    .cand { fill: #ffffff; stroke: #6b7280; stroke-width: 1.6; }
-    .acc { fill: #c2410c; stroke: #c2410c; stroke-width: 1.6; }
-    .inc { fill: none; stroke: #c2410c; stroke-width: 2.2; }
-    .fresh { fill: none; stroke: #c2410c; stroke-width: 1.6; stroke-dasharray: 5 4; }
+    .cand { fill: #ffffff; stroke: #b6bcc6; stroke-width: 1.5; }
+    .acc { fill: #c2410c; }
+    .best { fill: none; stroke: #c2410c; stroke-width: 2.4; }
+    .h0line { stroke: #4b5563; stroke-width: 1.4; stroke-dasharray: 4 4; }
     .h0 { fill: #4b5563; }
+    .link { stroke: #9ca3af; stroke-width: 2; }
+    .drop { stroke: #c2410c; stroke-width: 1.4; stroke-dasharray: 3 3; }
+    .loop { fill: #ffffff; stroke: #c2410c; stroke-width: 1.8; }
   </style>
   <rect x="0" y="0" width="100%" height="100%" rx="12" fill="#ffffff"/>
 
-  <!-- grid: y = 360 - (v - 0.76) * 1600 -->
-  <line class="grid" x1="80" y1="296" x2="870" y2="296"/>
-  <line class="grid" x1="80" y1="216" x2="870" y2="216"/>
-  <line class="grid" x1="80" y1="136" x2="870" y2="136"/>
-  <line class="grid" x1="80" y1="56" x2="870" y2="56"/>
-  <text class="ax" x="70" y="300" text-anchor="end">0.80</text>
-  <text class="ax" x="70" y="220" text-anchor="end">0.85</text>
-  <text class="ax" x="70" y="140" text-anchor="end">0.90</text>
-  <text class="ax" x="70" y="60" text-anchor="end">0.95</text>
-  <line x1="80" y1="360" x2="870" y2="360" stroke="#9ca3af" stroke-width="1"/>
+  <!-- y = 330 - (v - 0.75) * 1400 -->
+  <g>
+    <line class="grid" x1="70" y1="260" x2="870" y2="260"/>
+    <line class="grid" x1="70" y1="190" x2="870" y2="190"/>
+    <line class="grid" x1="70" y1="120" x2="870" y2="120"/>
+    <line class="grid" x1="70" y1="50" x2="870" y2="50"/>
+    <line x1="70" y1="330" x2="510" y2="330" stroke="#9ca3af"/>
+    <line x1="600" y1="330" x2="870" y2="330" stroke="#9ca3af"/>
+    <text class="ax" x="60" y="264" text-anchor="end">0.80</text>
+    <text class="ax" x="60" y="194" text-anchor="end">0.85</text>
+    <text class="ax" x="60" y="124" text-anchor="end">0.90</text>
+    <text class="ax" x="60" y="54" text-anchor="end">0.95</text>
+  </g>
 
-  <!-- x labels -->
-  <text class="ax" x="120" y="384" text-anchor="middle">H0</text>
-  <text class="ax" x="200" y="384" text-anchor="middle">r0</text>
-  <text class="ax" x="280" y="384" text-anchor="middle">r1</text>
-  <text class="ax" x="360" y="384" text-anchor="middle">r2</text>
-  <text class="ax" x="440" y="384" text-anchor="middle">r3</text>
-  <text class="ax" x="520" y="384" text-anchor="middle">r4</text>
-  <text class="ax" x="600" y="384" text-anchor="middle">r5</text>
-  <text class="ax" x="680" y="384" text-anchor="middle">r6</text>
-  <text class="ax" x="760" y="384" text-anchor="middle">r7</text>
-  <text class="ax" x="840" y="384" text-anchor="middle">재측정</text>
+  <!-- (a) in-loop -->
+  <text class="pt" x="70" y="30">(a) 루프 안 evolve 점수</text>
+  <line class="h0line" x1="70" y1="260" x2="510" y2="260"/>
+  <text class="ax" x="506" y="278" text-anchor="end">H0</text>
 
-  <!-- incumbent (in-loop) -->
-  <path class="inc" d="M120 278.2 H191 V206.9 H369 V136 H529 V82.7 H760"/>
-  <path class="fresh" d="M760 82.7 L840 206.9"/>
+  <circle class="cand" cx="107" cy="213.3" r="4.5"/>
+  <circle class="cand" cx="148" cy="197.8" r="4.5"/>
+  <circle class="cand" cx="162" cy="213.3" r="4.5"/>
+  <circle class="cand" cx="203" cy="166.7" r="4.5"/>
+  <circle class="cand" cx="258" cy="197.8" r="4.5"/>
+  <circle class="cand" cx="272" cy="151.1" r="4.5"/>
+  <circle class="cand" cx="313" cy="120" r="4.5"/>
+  <circle class="cand" cx="368" cy="182.2" r="4.5"/>
+  <circle class="cand" cx="423" cy="134.4" r="4.5"/>
+  <circle class="cand" cx="437" cy="151.1" r="4.5"/>
+  <circle class="cand" cx="478" cy="134.4" r="4.5"/>
+  <circle class="cand" cx="492" cy="134.4" r="4.5"/>
 
-  <!-- H0 runs -->
-  <circle class="h0" cx="120" cy="278.2" r="5"/>
-  <circle class="h0" cx="120" cy="313.8" r="5"/>
+  <path class="best" d="M70 244.6 H93 V182.2 H217 V120 H327 V73.3 H500"/>
+  <circle class="acc" cx="93" cy="182.2" r="5.5"/>
+  <circle class="acc" cx="217" cy="120" r="5.5"/>
+  <circle class="acc" cx="327" cy="73.3" r="5.5"/>
+  <text class="lb" x="500" y="66" text-anchor="end">0.933</text>
 
-  <!-- candidates: A at x-9, B at x+9 -->
-  <circle class="acc" cx="191" cy="206.9" r="5.5"/>
-  <circle class="cand" cx="209" cy="242.7" r="5"/>
-  <circle class="cand" cx="271" cy="224.9" r="5"/>
-  <circle class="cand" cx="289" cy="242.7" r="5"/>
-  <circle class="cand" cx="351" cy="189.3" r="5"/>
-  <circle class="acc" cx="369" cy="136" r="5.5"/>
-  <circle class="cand" cx="431" cy="224.9" r="5"/>
-  <circle class="cand" cx="449" cy="171.5" r="5"/>
-  <circle class="cand" cx="511" cy="136" r="5"/>
-  <circle class="acc" cx="529" cy="82.7" r="5.5"/>
-  <circle class="cand" cx="591" cy="206.9" r="5"/>
-  <path d="M604 340 l9 9 M613 340 l-9 9" stroke="#6b7280" stroke-width="1.6"/>
-  <circle class="cand" cx="671" cy="153.8" r="5"/>
-  <circle class="cand" cx="689" cy="171.5" r="5"/>
-  <circle class="cand" cx="751" cy="153.8" r="5"/>
-  <circle class="cand" cx="769" cy="153.8" r="5"/>
-  <circle class="fresh" cx="840" cy="206.9" r="5.5" style="stroke-dasharray:none"/>
+  <text class="ax" x="100" y="352" text-anchor="middle">0</text>
+  <text class="ax" x="155" y="352" text-anchor="middle">1</text>
+  <text class="ax" x="210" y="352" text-anchor="middle">2</text>
+  <text class="ax" x="265" y="352" text-anchor="middle">3</text>
+  <text class="ax" x="320" y="352" text-anchor="middle">4</text>
+  <text class="ax" x="375" y="352" text-anchor="middle">5</text>
+  <text class="ax" x="430" y="352" text-anchor="middle">6</text>
+  <text class="ax" x="485" y="352" text-anchor="middle">7</text>
+  <text class="ax" x="290" y="372" text-anchor="middle">라운드</text>
 
-  <!-- annotations -->
-  <text class="lb" x="132" y="270">0.811</text>
-  <text class="lb" x="132" y="330">0.789</text>
-  <text class="lb" x="540" y="78">0.933</text>
-  <text class="lb" x="800" y="232">0.856</text>
-  <text class="ax" x="620" y="349">r5B 평가 전 탈락(점수 없음)</text>
+  <!-- (b) re-measured outside the loop -->
+  <text class="pt" x="600" y="30">(b) 루프 밖에서 다시 잰 점수</text>
+
+  <line class="link" x1="670" y1="260" x2="670" y2="182.2"/>
+  <line class="drop" x1="670" y1="73.3" x2="670" y2="176"/>
+  <circle class="loop" cx="670" cy="73.3" r="5.5"/>
+  <circle class="h0" cx="670" cy="260" r="5.5"/>
+  <circle class="acc" cx="670" cy="182.2" r="6"/>
+  <text class="lb" x="682" y="78">0.933 (루프 안)</text>
+  <text class="lb" x="682" y="187">0.856</text>
+  <text class="lb" x="682" y="265">0.800</text>
+
+  <line class="link" x1="800" y1="178.6" x2="800" y2="85"/>
+  <circle class="h0" cx="800" cy="178.6" r="5.5"/>
+  <circle class="acc" cx="800" cy="85" r="6"/>
+  <text class="lb" x="812" y="90">0.925</text>
+  <text class="lb" x="812" y="183">0.858</text>
+
+  <text class="ax" x="670" y="352" text-anchor="middle">evolve 45문제</text>
+  <text class="ax" x="800" y="352" text-anchor="middle">held-out 30문제</text>
 
   <!-- legend -->
-  <circle class="h0" cx="86" cy="414" r="5"/>
-  <text class="lb" x="96" y="418">H0 두 번 측정</text>
-  <circle class="acc" cx="210" cy="414" r="5.5"/>
-  <text class="lb" x="220" y="418">채택된 후보</text>
-  <circle class="cand" cx="314" cy="414" r="5"/>
-  <text class="lb" x="324" y="418">기각되거나 진 후보</text>
-  <line class="inc" x1="462" y1="414" x2="486" y2="414"/>
-  <text class="lb" x="492" y="418">루프 안 현재 하네스</text>
-  <line class="fresh" x1="640" y1="414" x2="664" y2="414"/>
-  <text class="lb" x="670" y="418">최종 하네스 재측정</text>
-  <text class="ax" x="80" y="28">evolve 45문제 × 2회 해결률</text>
+  <circle class="cand" cx="80" cy="402" r="4.5"/>
+  <text class="lb" x="92" y="407">후보</text>
+  <line class="best" x1="148" y1="402" x2="172" y2="402"/>
+  <circle class="acc" cx="160" cy="402" r="4.5"/>
+  <text class="lb" x="180" y="407">루프 안 최고 점수</text>
+  <circle class="h0" cx="330" cy="402" r="5"/>
+  <text class="lb" x="342" y="407">H0</text>
+  <circle class="acc" cx="392" cy="402" r="5"/>
+  <text class="lb" x="404" y="407">최종 하네스</text>
 </svg>
