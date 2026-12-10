@@ -1,12 +1,12 @@
 ---
-title: "Space Alone 10문제로 복습한 pwnable: 기본 BOF부터 PIE+FSB 풀미티게이션까지"
-description: hspace-io의 Space Alone 10챕터를 직접 붙어서 전부 클리어했습니다. ret2shellcode, ret2win, ROP, 카나리 우회, 포맷 스트링, GOT 덮어쓰기, 스택 피벗을 순서대로 짚으며 각 기법이 통하는 조건과 막히는 지점을 정리했습니다.
+title: "Space Alone 10문제 풀이"
+description: hspace-io Space Alone 10문제 풀이. ret2shellcode, ret2win, ROP, 카나리 우회, 포맷 스트링, GOT 덮어쓰기, 스택 피벗.
 date: 2026-12-07 15:00:00 +0900
 category: ctf-wargame
 tags: [pwnable, rop, format-string, got-overwrite, stack-pivot, glibc, wsl]
 ---
 
-pwnable을 공부하다 보면 기법 하나하나는 블로그로 봤는데, 막상 보호기법이 섞여 있는 바이너리 앞에 앉으면 어디부터 손을 대야 할지 막막해집니다. Space Alone은 그 간극을 메우기 좋았습니다. 10개 챕터가 기본 BOF에서 시작해 카나리, 포맷 스트링, 스택 피벗을 거쳐 마지막엔 PIE에 Full RELRO에 카나리까지 다 걸린 풀미티게이션으로 끝납니다. 보호기법을 하나씩 더 쌓으면서, 그게 켜지면 아까 쓰던 수법이 왜 막히는지 직접 겪게 하는 구성이라, 복습 삼아 열 문제를 전부 풀어 봤습니다.
+hspace-io의 Space Alone 10문제를 전부 풀었습니다. ret2shellcode, ret2win, ROP, 카나리 우회, 포맷 스트링, GOT 덮어쓰기, 스택 피벗을 챕터 순서대로 다뤘습니다.
 
 실제 서비스가 아니라 학습용으로 일부러 취약하게 짜 둔 연습 바이너리라, 아래 실습은 전부 제 로컬 WSL 안의 이 바이너리만 대상으로 합니다.
 
@@ -39,7 +39,7 @@ ASLR은 재현성을 위해 자식 프로세스에서 `personality(0x0040000)`�
 
 ![10개 바이너리 보호기법 요약](/assets/img/space-alone/checksec.png)
 
-## Chapter 01. 전역 비교값을 밀어 올리는 오버플로우
+## Chapter 01. 로직 버그
 
 첫 문제는 Full RELRO에 NX, PIE까지 걸려 있지만 카나리는 없습니다. 보호기법이 꽤 붙어 있어도 익스플로잇이랄 것조차 없이, 입력 길이 검사가 빠진 `scanf("%s")` 하나가 전부입니다.
 
@@ -65,7 +65,7 @@ payload = b"admin" + b"A"*17 + b"confirm"   # 5 + 17 + 7, 공백 없음
 
 ![Chapter 01 플래그 획득](/assets/img/space-alone/ch01.png)
 
-## Chapter 02. 셸코드를 스택에 얹기
+## Chapter 02. ret2shellcode
 
 32비트, No PIE, NX 해제, 카나리 없음입니다. `gets(serial)`에 256바이트 버퍼가 걸려 있어 길이 제한이 아예 없습니다. 저장된 EIP까지 거리는 `0x10c`, 즉 268바이트입니다.
 
@@ -86,7 +86,7 @@ payload = b"\x90"*268 + ret.to_bytes(4,"little") + b"\x90"*0x600 + sc
 
 ![Chapter 02 ret2shellcode 셸 획득](/assets/img/space-alone/ch02.png)
 
-## Chapter 03. 숨은 셸 함수로 바로 리턴
+## Chapter 03. ret2win
 
 32비트, No PIE, execstack입니다. 메뉴 중 Open Door 기능이 `scanf("%s", password)`로 20바이트 버퍼를 무제한으로 받습니다. 그리고 바이너리 안에 `system("/bin/sh")`를 실행하는 `shell()` 함수가 통째로 들어 있습니다. ret2win이 그대로 됩니다.
 
@@ -105,7 +105,7 @@ payload = b"A"*28 + p32(shell)   # 메뉴 5 선택 뒤 비밀번호로 전송
 
 ![Chapter 03 ret2win 셸 획득](/assets/img/space-alone/ch03.png)
 
-## Chapter 04. GOT에서 흘러나온 libc 주소로 ROP
+## Chapter 04. ret2libc (GOT leak)
 
 여기부터 64비트 ROP입니다. No PIE, Partial RELRO, NX, 카나리 없음입니다. 수량 입력 버퍼가 `rbp-0x50`이고 저장된 RIP까지 88바이트입니다. 카나리가 없으니 길이만 넘기면 바로 리턴 주소를 잡습니다.
 
@@ -129,7 +129,7 @@ glibc 2.34부터 `__libc_csu_init`이 사라져 바이너리 안에서 `pop rdi;
 
 ![Chapter 04 printf 유출 + ROP](/assets/img/space-alone/ch04.png)
 
-## Chapter 05. 카나리를 흘리고, 모자란 공간은 피벗으로
+## Chapter 05. canary leak + stack pivot
 
 No RELRO, NX, 카나리가 처음 등장합니다. 인증 함수에서 `username[50]`과 `passwd[50]`을 각각 `read(0, buf, sizeof(struct auth))`로 100바이트씩 받습니다. 버퍼는 50인데 100을 읽으니 오버플로우입니다.
 
@@ -156,7 +156,7 @@ pay = rop + b"B"*(56-len(rop)) + p64(canary) + p64(pass_addr-8) + p64(libc+0x4da
 
 ![Chapter 05 카나리 유출 + 스택 피벗](/assets/img/space-alone/ch05.png)
 
-## Chapter 06. puts로 카나리를 흘리고 ret2libc
+## Chapter 06. canary leak + ret2libc
 
 Partial RELRO, NX, 카나리입니다. 일기장 포인터 배열을 두고, 쓰기 메뉴가 `read(0, diary[i], 0x100)`으로 0x100바이트를 받습니다. rbp에 가장 가까운 버퍼(page5)가 `rbp-0xa0`이라, 여기를 넘기면 카나리와 리턴 주소에 닿습니다.
 
@@ -179,7 +179,7 @@ pay += p64(libc+0x2a3e5)+p64(libc+0x1d8678)+p64(libc+0x2a3e6)+p64(libc+0x50d70)
 
 ![Chapter 06 카나리 유출 + ret2libc](/assets/img/space-alone/ch06.png)
 
-## Chapter 07. 카나리 검사를 GOT로 흘려보내기
+## Chapter 07. __stack_chk_fail GOT overwrite
 
 Partial RELRO, NX, 카나리입니다. 제목이 알려 주듯 GOT 덮어쓰기가 핵심입니다. 메뉴 하나가 `scanf("%d", &idx)`로 받은 인덱스에 `scanf("%llu", &wire[idx])`로 값을 쓰는데, 인덱스 검증이 없어 전역 배열 기준 임의 쓰기가 됩니다. 값은 64비트 그대로라 어떤 주소든 넣을 수 있지만, 인덱스는 int라 배열에서 ±16GB 안쪽, 사실상 바이너리 자신의 GOT 정도만 닿습니다.
 
@@ -202,7 +202,7 @@ one_gadget을 GOT에 얹어 보려고 후보를 한참 던졌지만 제약이 �
 
 ![Chapter 07 stack_chk_fail GOT 덮어쓰기](/assets/img/space-alone/ch07.png)
 
-## Chapter 08. 포맷 스트링으로 분기 변수 한 글자 바꾸기
+## Chapter 08. format string
 
 Partial RELRO, NX, 카나리이고 포맷 스트링 버그가 핵심입니다. 사용자 입력이 그대로 `fprintf`의 포맷 문자열로 들어갑니다. 바이너리 안에는 플래그를 읽어 주는 `open_emergency_medicine` 함수가 있고, 특정 분기 변수(`exitst_or_not`) 값이 맞으면 그쪽으로 빠집니다.
 
@@ -225,7 +225,7 @@ payload = b"%4694c%10$hn" + b"    " + p64(exitst_addr)
 
 ![Chapter 08 포맷 스트링으로 분기 변수 덮기](/assets/img/space-alone/ch08.png)
 
-## Chapter 09. 가젯은 다 주는 ret2libc
+## Chapter 09. ret2libc
 
 Full RELRO, NX, 카나리 없음입니다. `read(0, buf, 0x70)`이 0x30 버퍼를 넘겨 리턴 주소까지 닿고, 저장된 RIP 뒤로 7칸이나 남습니다. 게다가 `gadget` 함수가 `pop rdi`, `pop rsi; pop r15`, `pop rdx`를 그대로 제공합니다. 카나리도 없습니다.
 
@@ -246,7 +246,7 @@ pay = b"A"*56 + p64(0x4011e5) + p64(libc+0x1d8678) + p64(0x40101a) + p64(libc+0x
 
 ![Chapter 09 ret2libc](/assets/img/space-alone/ch09.png)
 
-## Chapter 10. 풀미티게이션, 결국 버퍼 주소가 관건
+## Chapter 10. format string + stack pivot (풀미티게이션)
 
 마지막은 PIE에 Full RELRO에 NX에 카나리까지 다 걸린 풀미티게이션입니다. ID가 아무 분류에도 안 맞으면 `printf(id_number)`로 그대로 출력하는 표준 출력 포맷 스트링이 있고, 비밀번호 쪽은 `read(0, password, 100)`이 0x40 버퍼를 넘깁니다.
 
@@ -272,8 +272,6 @@ pay = rop + b"B"*(72-len(rop)) + p64(canary) + p64(pass_addr-8) + p64(libc+0x4da
 
 ![Chapter 10 FSB 유출 + 피벗으로 풀미티게이션 돌파](/assets/img/space-alone/ch10.png)
 
-## 열 문제를 지나며
+## 마치며
 
-처음 네 문제는 기법을 떠올리면 바로 손이 갔는데, 카나리가 끼면서부터는 먼저 뭘 흘려야 하는지를 묻는 문제로 바뀌었습니다. 카나리를 흘리는 통로가 `%s`든 `puts`든 포맷 스트링이든, 또는 아예 검사를 `leave; ret`으로 흘려보내든, 보호기법 하나를 무력화할 수단을 먼저 찾아야 했습니다.
-
-마지막 두 문제는 공간과 주소 문제였습니다. 리턴 공간이 한 칸뿐일 때 버퍼에 체인을 깔고 피벗으로 꺾는 패턴은 ch5에서 익혀 ch10에서 그대로 썼습니다. 그 ch10에서 막판에 애를 먹인 건 버퍼 주소였습니다. 익스플로잇은 다 짜 놓고 주소를 추측으로 때우려다 막혔고, `/proc`로 정확히 읽자 한 번에 풀렸습니다. 이번 세트에서 얻은 교훈은, 흘릴 수 있는 값은 흘려서 정확히 쓰라는 것이었습니다.
+ch1~4는 보호기법이 약해 기법만 맞추면 풀렸습니다. ch5부터는 카나리를 먼저 유출해야 했고, ch7은 `__stack_chk_fail` GOT를 `leave; ret`으로 덮어 카나리 검사를 우회했습니다. ch10은 password 버퍼 주소를 `/proc`로 직접 읽어야 했습니다.
