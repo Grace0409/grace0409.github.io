@@ -109,7 +109,7 @@ glibc 2.34부터 `__libc_csu_init`이 사라져 바이너리 안에서 `pop rdi;
 
 No RELRO, NX, 카나리가 처음 등장합니다. 인증 함수가 `username[50]`과 `passwd[50]`을 각각 `read(0, buf, sizeof(struct auth))`로 100바이트씩 받습니다. 버퍼는 50인데 100을 읽으니 오버플로우입니다.
 
-문제는 공간입니다. `passwd`에서 저장된 RIP까지 72바이트, read가 100바이트니 리턴 주소 뒤로 28바이트(3칸)밖에 안 남습니다. `pop rdi; binsh; ret; system`에 정렬용 `ret`까지 넣으면 4칸이 필요한데 1칸이 모자라고, 바이너리에는 `ret`, `leave; ret`, `pop rbp` 말고 쓸 가젯이 없습니다.
+문제는 공간입니다. `passwd`에서 저장된 RIP까지 72바이트, read가 100바이트니 리턴 주소 뒤로 20바이트밖에 안 남습니다. `pop rdi`, `/bin/sh`, 정렬용 `ret`, `system`을 뒤에 올리려면 32바이트가 필요한데 그 공간이 안 나오고, 바이너리에는 `ret`, `leave; ret`, `pop rbp` 말고 쓸 가젯이 없습니다.
 
 먼저 카나리를 릭합니다. 코드가 `username`을 `%s`로 출력하는데, `passwd` 오버플로우로 카나리 최하위 널 바이트를 덮으면 `%s`가 카나리까지 읽어 함께 출력합니다. 같은 출력에 저장된 rbp도 따라 나옵니다.
 
